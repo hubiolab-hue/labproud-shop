@@ -1,0 +1,1814 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0E4B8A" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#08111C" media="(prefers-color-scheme: dark)">
+<title>랩프라우드 labproud | 42개 브랜드 실험실 소모품·장비 견적 카탈로그</title>
+<style>
+/* 랩프라우드(labproud) — 42개 브랜드 실험·연구소모품/장비/병리·진단/안전·보호용품/바이오·생명과학 견적 카탈로그
+   톤: lab-mate.com 한국형 종합쇼핑몰 벤치마킹. 딥네이비·로얄블루(#0E4B8A / #1A6CC4) + 화이트 카드 + 오렌지 포인트(#FF7F00).
+   모든 품목은 규격·사양만 표시하고 금액(가격·할인·적립)은 어디에도 두지 않는다. */
+:root{
+  --brand:#0E4B8A; --brand-2:#1A6CC4; --brand-deep:#0A3566;
+  --brand-soft:#E7F0FB; --brand-tint:#F3F8FE;
+  --accent:#FF7F00; --accent-2:#E86E00; --accent-soft:#FFF1E0;
+  --ok:#0E7A4A; --ok-soft:#E3F5EC;
+  --ground:#F4F7FB; --card:#FFFFFF; --fill:#EEF3F9; --fill-2:#E1EAF5;
+  --text:#0D1B2A; --quiet:#4E6178; --faint:#7C8FA3; --line:#D8E3F0;
+  --shadow:0 16px 40px rgb(8 40 78 / .22);
+  --shadow-card:0 4px 14px rgb(14 60 110 / .07);
+  --r:18px; --r-sm:12px;
+  color-scheme:light dark;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --brand:#6FB3F0; --brand-2:#4A94E0; --brand-deep:#9CC9F5;
+    --brand-soft:#10263D; --brand-tint:#0C1B2B;
+    --accent:#FF9A33; --accent-2:#FFB25E; --accent-soft:#3A2610;
+    --ok:#5CD69C; --ok-soft:#123226;
+    --ground:#08111C; --card:#101E2E; --fill:#182B3F; --fill-2:#20384F;
+    --text:#EAF2FB; --quiet:#A7B9CC; --faint:#7E93A8; --line:#223A52;
+    --shadow:0 18px 44px rgb(0 0 0 / .55);
+    --shadow-card:0 4px 16px rgb(0 0 0 / .32);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth; -webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--ground); color:var(--text);
+  font-family:Pretendard, system-ui, -apple-system, "Apple SD Gothic Neo", sans-serif;
+  font-variant-numeric:tabular-nums; font-size:15px; line-height:1.5;
+  word-break:keep-all; overflow-wrap:break-word;
+  -webkit-tap-highlight-color:transparent;
+}
+@media (max-width:819px){ body{ padding-bottom:calc(70px + env(safe-area-inset-bottom)); } }
+img{max-width:100%; display:block}
+button{font-family:inherit; cursor:pointer; color:inherit}
+a{color:inherit}
+h1,h2,h3,h4{margin:0; letter-spacing:-.02em; text-wrap:balance}
+p{margin:0}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.ico{width:18px;height:18px;flex:0 0 auto;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.wrap{width:100%; max-width:1240px; margin:0 auto; padding:0 14px}
+.muted{color:var(--quiet)}
+:focus-visible{outline:2px solid var(--brand-2); outline-offset:2px; border-radius:6px}
+
+/* ───────── 상단 유틸바 ───────── */
+.topbar{background:var(--brand); color:#fff; font-size:12px}
+.topbar .wrap{display:flex; justify-content:space-between; align-items:center; gap:14px; height:32px; white-space:nowrap; overflow:hidden}
+.topbar .tb-left{display:flex; gap:10px; align-items:center; min-width:0; overflow:hidden; text-overflow:ellipsis}
+.topbar .tb-left b{font-weight:800}
+.topbar .tb-right{display:flex; gap:12px; align-items:center; flex:0 0 auto}
+@media (prefers-color-scheme: dark){ .topbar{background:#0F2B46; color:#DCEBFA} }
+@media (max-width:720px){ .topbar .tb-right span:first-child{display:none} .topbar .tb-left span:nth-child(2){display:none} }
+
+/* ───────── 헤더 ───────── */
+.hdr{background:var(--card); border-bottom:1px solid var(--line)}
+.hdr-main{display:grid; grid-template-columns:auto 1fr auto; grid-template-areas:"logo search actions"; align-items:center; gap:10px 16px; padding:13px 14px; max-width:1240px; margin:0 auto}
+@media (max-width:860px){
+  .hdr-main{grid-template-columns:auto 1fr; grid-template-areas:"logo actions" "search search"; gap:9px 10px; padding:10px 14px}
+}
+.logo{grid-area:logo; display:inline-flex; align-items:center; gap:9px; text-decoration:none; background:none; border:0; padding:0; min-height:44px}
+.logo svg{width:38px; height:38px; flex:0 0 auto}
+.logo .lt{display:flex; flex-direction:column; line-height:1.05}
+.logo .lt b{font-size:19px; font-weight:800; letter-spacing:-.04em}
+.logo .lt small{font-size:11px; font-weight:800; letter-spacing:.09em; color:var(--brand-2); text-transform:lowercase}
+.search{grid-area:search; position:relative; display:flex; align-items:center; gap:6px; background:var(--fill); border:1.5px solid transparent; border-radius:999px; padding:0 4px 0 14px; height:46px; min-width:0}
+.search:focus-within{box-shadow:0 0 0 2px var(--brand-2); border-color:var(--brand-2); background:var(--card)}
+.search .ico{color:var(--brand-2)}
+.search input{flex:1; min-width:0; border:0; background:transparent; height:42px; padding:0; font:inherit; font-size:14.5px; color:var(--text); outline:none}
+.search input::placeholder{color:var(--faint)}
+.search input::-webkit-search-cancel-button{display:none}
+.sclear{display:none; width:30px; height:30px; border:0; background:var(--fill-2); color:var(--quiet); border-radius:50%; align-items:center; justify-content:center; padding:0}
+.sclear.show{display:inline-flex}
+.sgo{height:38px; padding:0 18px; border:0; border-radius:999px; background:var(--brand); color:#fff; font-weight:800; font-size:13.5px; flex:0 0 auto}
+@media (prefers-color-scheme: dark){ .sgo{color:#07121A} }
+.sresults{position:absolute; left:0; right:0; top:calc(100% + 6px); background:var(--card); border:1px solid var(--line); border-radius:16px; box-shadow:var(--shadow); z-index:80; overflow:hidden; max-height:min(70vh, 520px); overflow-y:auto}
+.sresults[hidden]{display:none}
+.sr-head{display:flex; justify-content:space-between; align-items:center; gap:8px; padding:10px 14px; font-size:12px; color:var(--quiet); border-bottom:1px solid var(--line)}
+.sr-head button{border:0; background:none; color:var(--brand-2); font-weight:800; font-size:12px; padding:6px 4px}
+.sr-item{display:flex; align-items:center; gap:10px; width:100%; text-align:left; padding:10px 14px; border:0; background:none; border-bottom:1px solid var(--line)}
+.sr-item:last-child{border-bottom:0}
+.sr-item:active{background:var(--fill)}
+.sr-item img{width:46px; height:46px; border-radius:10px; object-fit:cover; background:#fff; flex:0 0 auto}
+.sr-item .sri-txt{min-width:0; flex:1}
+.sr-item .sri-name{font-size:13.5px; font-weight:700; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+.sr-item .sri-sub{font-size:11.5px; color:var(--quiet); overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+.sr-empty{padding:18px 14px; font-size:13px; color:var(--quiet); text-align:center}
+.hdr-actions{grid-area:actions; display:flex; align-items:center; gap:8px; justify-self:end}
+.bshort{display:inline-flex; align-items:center; gap:5px; height:44px; padding:0 12px; border-radius:12px; border:1px solid var(--line); background:var(--card); text-decoration:none; font-size:12.5px; font-weight:800; color:var(--text); white-space:nowrap}
+@media (max-width:600px){ .bshort{display:none} }
+.quote-btn{display:inline-flex; align-items:center; gap:6px; height:44px; padding:0 14px; border-radius:12px; background:var(--brand); color:#fff; border:0; font-size:13px; font-weight:800; white-space:nowrap; transition:transform .12s ease-out}
+.quote-btn:active{transform:scale(.96)}
+.quote-btn .badge{background:var(--accent); color:#fff; border-radius:999px; font-size:11.5px; padding:1px 7px; font-weight:800; min-width:22px; text-align:center}
+@media (prefers-color-scheme: dark){ .quote-btn{color:#07121A} .quote-btn .badge{color:#1A0F00} }
+
+/* ───────── 내비게이션 ───────── */
+.mainnav{border-top:1px solid var(--line); background:var(--card)}
+.mainnav .wrap{display:flex; align-items:center; gap:2px; overflow-x:auto; scrollbar-width:none; -webkit-overflow-scrolling:touch}
+.mainnav .wrap::-webkit-scrollbar{display:none}
+.mega-btn{flex:0 0 auto; display:inline-flex; align-items:center; gap:7px; height:44px; padding:0 18px; margin-right:6px; border:0; border-radius:12px; background:var(--brand); color:#fff; font-weight:800; font-size:14px}
+@media (prefers-color-scheme: dark){ .mega-btn{color:#07121A} }
+.mega-btn .chev{transition:transform .18s ease}
+.mega-btn[aria-expanded="true"] .chev{transform:rotate(180deg)}
+.nav-link{flex:0 0 auto; display:inline-flex; align-items:center; height:44px; padding:0 15px; border:0; background:none; font-size:14px; font-weight:700; color:var(--text); text-decoration:none; white-space:nowrap; position:relative}
+.nav-link.active{color:var(--brand-2)}
+.nav-link.active::after{content:""; position:absolute; left:15px; right:15px; bottom:0; height:3px; border-radius:3px 3px 0 0; background:var(--accent)}
+.nav-spacer{flex:1 1 auto}
+.nav-note{flex:0 0 auto; font-size:11.5px; color:var(--quiet); padding-right:6px; white-space:nowrap}
+@media (max-width:760px){ .nav-note{display:none} }
+
+/* 전체 카테고리 메가 패널 */
+.mega{background:var(--card); border-top:1px solid var(--line); border-bottom:3px solid var(--brand); box-shadow:var(--shadow-card)}
+.mega[hidden]{display:none}
+.mega-in{max-width:1240px; margin:0 auto; padding:16px 14px 18px; display:grid; grid-template-columns:repeat(5, minmax(0,1fr)); gap:16px 18px}
+@media (max-width:1000px){ .mega-in{grid-template-columns:repeat(3, minmax(0,1fr))} }
+@media (max-width:640px){ .mega-in{grid-template-columns:1fr 1fr; gap:14px 12px} }
+.mega-col h4{display:flex; align-items:center; gap:6px; font-size:14px; margin-bottom:8px; color:var(--brand-2)}
+.mega-col h4 button{border:0; background:none; padding:0; font:inherit; color:inherit; text-align:left; min-height:32px}
+.mega-col ul{list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:1px}
+.mega-col li button{border:0; background:none; padding:6px 4px; font-size:12.5px; color:var(--quiet); text-align:left; width:100%; border-radius:8px; min-height:32px}
+.mega-col li button:hover, .mega-col li button:active{background:var(--brand-soft); color:var(--brand-2)}
+
+/* ───────── 공통 섹션 ───────── */
+main{display:block}
+.sec{padding:28px 0 6px}
+.sec-head{margin-bottom:14px}
+.sec-head h2{font-size:22px; font-weight:800; display:flex; align-items:center; gap:9px; flex-wrap:wrap}
+.sec-head h2 .en{font-size:12px; font-weight:800; letter-spacing:.05em; color:var(--brand-2); text-transform:uppercase}
+.sec-head p{margin-top:5px; font-size:13px; color:var(--quiet); max-width:760px}
+.sec-more{border:0; background:var(--fill); color:var(--brand-2); font-weight:800; font-size:12.5px; border-radius:999px; height:34px; padding:0 14px; display:inline-flex; align-items:center; gap:4px}
+.sec-head-row{display:flex; justify-content:space-between; align-items:flex-end; gap:10px; flex-wrap:wrap}
+
+/* ───────── HERO ───────── */
+.hero{padding:14px 0 4px}
+.hero-in{max-width:1240px; margin:0 auto; padding:0 14px}
+.hslide{display:none; grid-template-columns:1.05fr .95fr; border-radius:22px; overflow:hidden; background:linear-gradient(135deg, var(--brand-deep) 0%, var(--brand) 46%, var(--brand-2) 100%); color:#fff; min-height:250px}
+.hslide.active{display:grid}
+@media (max-width:760px){ .hslide.active{grid-template-columns:1fr} }
+.hs-txt{padding:26px 26px 24px; display:flex; flex-direction:column; gap:10px; justify-content:center; min-width:0}
+@media (max-width:760px){ .hs-txt{padding:18px 18px 16px; order:2} }
+.hs-kicker{font-size:12px; font-weight:800; color:#FFD9AE; letter-spacing:.02em}
+.hs-title{font-size:26px; line-height:1.24; font-weight:800; letter-spacing:-.03em}
+@media (max-width:480px){ .hs-title{font-size:21px} }
+.hs-title .hen{display:block; font-size:12px; letter-spacing:.12em; font-weight:800; color:#BFDDFB; margin-bottom:4px; text-transform:uppercase}
+.hs-sub{font-size:13.5px; color:#DCEBFA; max-width:430px}
+.hs-chips{display:flex; flex-wrap:wrap; gap:6px}
+.hs-chips span{font-size:11.5px; font-weight:700; padding:4px 9px; border-radius:999px; background:rgb(255 255 255 / .14); border:1px solid rgb(255 255 255 / .22); white-space:nowrap}
+.hs-cta{align-self:flex-start; margin-top:4px; display:inline-flex; align-items:center; gap:6px; height:44px; padding:0 18px; border:0; border-radius:12px; background:var(--accent); color:#fff; font-weight:800; font-size:13.5px}
+.hs-img{min-width:0; position:relative; background:#fff}
+.hs-img img{width:100%; height:100%; object-fit:cover; position:absolute; inset:0}
+@media (max-width:760px){ .hs-img{height:170px; position:relative} .hs-img img{position:absolute} }
+.htabs{display:flex; gap:8px; margin-top:10px; overflow-x:auto; scrollbar-width:none; padding-bottom:2px}
+.htabs::-webkit-scrollbar{display:none}
+.htab{flex:0 0 auto; display:inline-flex; align-items:center; gap:7px; min-height:42px; padding:0 14px; border-radius:12px; border:1px solid var(--line); background:var(--card); font-size:12.5px; font-weight:700; color:var(--quiet)}
+.htab.active{background:var(--brand-soft); border-color:var(--brand-2); color:var(--brand-2)}
+.htab .dot{width:8px; height:8px; border-radius:50%; background:var(--faint)}
+.htab.active .dot{background:var(--accent)}
+
+/* ───────── 빠른 혜택/안내 스트립 ───────── */
+.strip{display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:10px; margin-top:12px}
+@media (max-width:760px){ .strip{grid-template-columns:1fr 1fr} }
+.strip-item{display:flex; align-items:center; gap:10px; background:var(--card); border:1px solid var(--line); border-radius:14px; padding:11px 12px; min-width:0}
+.strip-item .si-ico{width:36px; height:36px; border-radius:11px; display:flex; align-items:center; justify-content:center; flex:0 0 auto; background:var(--brand-soft); color:var(--brand-2)}
+.strip-item:nth-child(2) .si-ico{background:var(--accent-soft); color:var(--accent-2)}
+.strip-item:nth-child(3) .si-ico{background:var(--ok-soft); color:var(--ok)}
+.strip-item .si-txt{min-width:0}
+.strip-item b{display:block; font-size:12.5px; font-weight:800; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.strip-item span{display:block; font-size:11px; color:var(--quiet); white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+
+/* ───────── 5대 카테고리 카드 ───────── */
+.cat-grid{display:grid; grid-template-columns:repeat(auto-fit, minmax(215px, 1fr)); gap:12px}
+@media (max-width:520px){ .cat-grid{grid-template-columns:1fr 1fr; gap:10px} }
+.cat-card{background:var(--card); border:1px solid var(--line); border-radius:18px; overflow:hidden; display:flex; flex-direction:column; box-shadow:var(--shadow-card); min-width:0}
+.cc-top{border:0; background:none; padding:0; text-align:left; display:block; width:100%}
+.cc-img{display:block; position:relative; aspect-ratio:16/9; background:#fff; overflow:hidden}
+.cc-img img{width:100%; height:100%; object-fit:cover}
+.cc-count{position:absolute; right:8px; bottom:8px; background:rgb(14 75 138 / .9); color:#fff; font-size:10.5px; font-weight:800; padding:4px 8px; border-radius:999px}
+.cc-body{padding:11px 12px 13px; display:flex; flex-direction:column; gap:6px; min-width:0}
+.cc-body .cc-title{display:block; font-size:15px; font-weight:800; letter-spacing:-.02em; line-height:1.3}
+.cc-body .cc-en{display:block; font-size:10.5px; font-weight:800; letter-spacing:.05em; color:var(--brand-2); text-transform:uppercase}
+.cc-body .cc-desc{display:block; font-size:11.5px; color:var(--quiet); line-height:1.45}
+.cc-subs{display:flex; flex-wrap:wrap; gap:4px; margin-top:2px}
+.cc-subs button{border:1px solid var(--line); background:var(--fill); color:var(--quiet); font-size:10.5px; font-weight:700; padding:4px 7px; border-radius:8px; line-height:1.25; min-height:28px}
+.cc-subs button:active{background:var(--brand-soft); color:var(--brand-2)}
+
+/* ───────── 상품 카드 ───────── */
+.pgrid{display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:10px}
+@media (min-width:640px){ .pgrid{grid-template-columns:repeat(auto-fill, minmax(205px, 1fr)); gap:14px} }
+.pcard{background:var(--card); border:1px solid var(--line); border-radius:16px; overflow:hidden; display:flex; flex-direction:column; box-shadow:var(--shadow-card); min-width:0; cursor:pointer; transition:transform .14s ease, box-shadow .14s ease}
+.pcard:active{transform:scale(.985)}
+@media (hover:hover){ .pcard:hover{transform:translateY(-2px); box-shadow:0 10px 26px rgb(14 60 110 / .13)} }
+.pimg{position:relative; aspect-ratio:4/3; background:#fff; overflow:hidden}
+.pimg img{width:100%; height:100%; object-fit:cover}
+.pimg .cmark{position:absolute; left:8px; bottom:8px; width:28px; height:28px; border-radius:9px; background:rgb(255 255 255 / .92); color:var(--brand); display:flex; align-items:center; justify-content:center; border:1px solid rgb(14 75 138 / .14)}
+.pimg .cmark .ico{width:16px; height:16px}
+.tbadge{position:absolute; right:8px; top:8px; font-size:10px; font-weight:800; padding:3px 6px; border-radius:6px; line-height:1.2; white-space:nowrap}
+.t-online{background:var(--accent); color:#fff}
+.t-direct{background:#E7F0FB; color:#0E4B8A; border:1px solid #B9D3F2}
+.t-seller{background:#0E7A4A; color:#fff}
+@media (prefers-color-scheme: dark){
+  .t-direct{background:#14304C; color:#9CC9F5; border-color:#2A4C6E}
+  .t-online{color:#1F1200}
+  .t-seller{color:#04140C}
+}
+.pbody{padding:10px 11px 12px; display:flex; flex-direction:column; gap:5px; flex:1; min-width:0}
+.bbadge{display:inline-block; align-self:flex-start; max-width:100%; background:var(--brand); color:#fff; font-size:10.5px; font-weight:800; letter-spacing:.01em; padding:3px 7px; border-radius:7px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; line-height:1.3}
+@media (prefers-color-scheme: dark){ .bbadge{background:#1A6CC4; color:#fff} }
+.pname{font-size:13.5px; font-weight:800; line-height:1.35; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; min-height:2.7em}
+.pen{font-size:10.5px; color:var(--faint); white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.pspec{font-size:11px; color:var(--quiet); display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; line-height:1.4}
+.pfoot{display:flex; gap:5px; margin-top:auto; padding-top:8px}
+.pbtn{flex:1; min-height:42px; border-radius:10px; font-size:11.5px; font-weight:800; border:1px solid var(--line); background:var(--fill); color:var(--text); padding:0 4px; display:inline-flex; align-items:center; justify-content:center; white-space:nowrap}
+.pbtn.padd{background:var(--brand); border-color:var(--brand); color:#fff; flex:1.1}
+@media (prefers-color-scheme: dark){ .pbtn.padd{color:#07121A} }
+.pbtn:active{transform:scale(.97)}
+
+/* ───────── 브랜드관 ───────── */
+.brand-wrap{display:flex; flex-direction:column; gap:12px}
+.bidx{display:flex; flex-wrap:wrap; gap:5px; background:var(--card); border:1px solid var(--line); border-radius:16px; padding:10px}
+.bidx button{min-width:38px; height:38px; padding:0 8px; border-radius:10px; border:1px solid transparent; background:var(--fill); font-size:12.5px; font-weight:800; color:var(--quiet)}
+.bidx button.active{background:var(--brand); border-color:var(--brand); color:#fff}
+@media (prefers-color-scheme: dark){ .bidx button.active{color:#07121A} }
+.bidx button[disabled]{opacity:.32; cursor:default}
+.bgrid{display:grid; grid-template-columns:repeat(auto-fill, minmax(190px, 1fr)); gap:9px}
+@media (max-width:520px){ .bgrid{grid-template-columns:1fr 1fr} }
+.bcard{display:flex; flex-direction:column; gap:4px; text-align:left; border:1px solid var(--line); background:var(--card); border-radius:14px; padding:11px 12px; min-height:92px; min-width:0}
+.bcard .bn{font-size:13px; font-weight:800; line-height:1.25; display:flex; align-items:center; gap:5px; min-width:0}
+.bcard .bn .bname{overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+.bcard .bo{font-size:10.5px; font-weight:800; color:var(--brand-2); background:var(--brand-soft); align-self:flex-start; padding:2px 6px; border-radius:6px; white-space:nowrap}
+.bcard .bf{font-size:11px; color:var(--quiet); line-height:1.35; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden}
+.bcard .bcnt{font-size:10.5px; color:var(--faint); font-weight:700; margin-top:auto}
+.bcard.active{border-color:var(--brand-2); box-shadow:0 0 0 2px var(--brand-soft)}
+.bdetail{background:var(--card); border:1px solid var(--line); border-radius:18px; padding:16px 14px 16px; box-shadow:var(--shadow-card)}
+.bdetail[hidden]{display:none}
+.bd-head{display:flex; flex-wrap:wrap; gap:8px 16px; align-items:flex-start; justify-content:space-between; margin-bottom:10px}
+.bd-title{display:flex; flex-direction:column; gap:5px; min-width:0}
+.bd-title .bd-name{font-size:20px; font-weight:800; line-height:1.2}
+.bd-meta{display:flex; flex-wrap:wrap; gap:6px; align-items:center; font-size:11.5px; color:var(--quiet)}
+.bd-meta .bd-origin{background:var(--brand); color:#fff; font-weight:800; padding:3px 8px; border-radius:7px; font-size:11px}
+.bd-meta .bd-focus{background:var(--fill); padding:3px 8px; border-radius:7px; font-weight:700}
+.bd-intro{font-size:13px; color:var(--quiet); line-height:1.6; margin-bottom:12px; max-width:900px}
+.bd-actions{display:flex; gap:8px; flex-wrap:wrap; margin-bottom:12px}
+.bd-actions .btn{min-height:42px}
+
+/* ───────── 카탈로그 ───────── */
+.cat-tabs{display:flex; gap:6px; overflow-x:auto; scrollbar-width:none; padding-bottom:4px; margin-bottom:10px}
+.cat-tabs::-webkit-scrollbar{display:none}
+.ctab{flex:0 0 auto; display:inline-flex; align-items:center; gap:6px; height:44px; padding:0 15px; border-radius:999px; border:1px solid var(--line); background:var(--card); font-size:13px; font-weight:800; color:var(--quiet); white-space:nowrap}
+.ctab.active{background:var(--brand); border-color:var(--brand); color:#fff}
+@media (prefers-color-scheme: dark){ .ctab.active{color:#07121A} }
+.ctab .cnt{font-size:10.5px; font-weight:800; opacity:.75}
+.subchips{display:flex; flex-wrap:wrap; gap:5px; margin-bottom:12px}
+.subchips[hidden]{display:none}
+.subchip{min-height:34px; padding:0 11px; border-radius:999px; border:1px solid var(--line); background:var(--fill); font-size:12px; font-weight:700; color:var(--quiet)}
+.subchip.active{background:var(--brand-soft); border-color:var(--brand-2); color:var(--brand-2)}
+.ctools{display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin-bottom:12px; background:var(--card); border:1px solid var(--line); border-radius:14px; padding:9px 10px}
+.ctools .result-note{font-size:12.5px; color:var(--quiet); margin-right:auto}
+.ctools .result-note b{color:var(--text)}
+.ctools select{height:40px; max-width:100%; border-radius:10px; border:1px solid var(--line); background:var(--card); color:var(--text); font:inherit; font-size:12.5px; font-weight:700; padding:0 8px}
+.ctools select#fBrand{max-width:190px}
+.ctools .creset{height:40px; padding:0 12px; border-radius:10px; border:0; background:var(--fill); color:var(--brand-2); font-weight:800; font-size:12px}
+.empty{display:none; text-align:center; padding:36px 14px; color:var(--quiet); font-size:13.5px; background:var(--card); border:1px dashed var(--line); border-radius:16px}
+.empty.show{display:block}
+.empty .btn{margin-top:12px}
+.btn{display:inline-flex; align-items:center; justify-content:center; gap:6px; min-height:46px; padding:0 18px; border-radius:12px; border:1px solid var(--line); background:var(--card); color:var(--text); font-weight:800; font-size:13.5px; text-decoration:none; text-align:center}
+.btn-primary{background:var(--brand); border-color:var(--brand); color:#fff}
+@media (prefers-color-scheme: dark){ .btn-primary{color:#07121A} }
+.btn-accent{background:var(--accent); border-color:var(--accent); color:#fff}
+@media (prefers-color-scheme: dark){ .btn-accent{color:#1F1200} }
+.btn-ghost{background:var(--fill)}
+.btn:active{transform:scale(.98)}
+
+/* ───────── 고객센터/안내 ───────── */
+.cs-grid{display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:12px}
+.cs-card{background:var(--card); border:1px solid var(--line); border-radius:16px; padding:15px 14px; display:flex; flex-direction:column; gap:7px; box-shadow:var(--shadow-card)}
+.cs-card .cs-ico{width:36px; height:36px; border-radius:11px; background:var(--brand-soft); color:var(--brand-2); display:flex; align-items:center; justify-content:center}
+.cs-card h3{font-size:14.5px; font-weight:800}
+.cs-card p{font-size:12.5px; color:var(--quiet); line-height:1.55}
+.cs-card ol{margin:0; padding-left:18px; font-size:12.5px; color:var(--quiet); line-height:1.7}
+.cs-band{margin-top:12px; background:linear-gradient(135deg, var(--brand-deep), var(--brand) 60%, var(--brand-2)); color:#fff; border-radius:20px; padding:20px 18px; display:flex; flex-wrap:wrap; gap:14px; align-items:center; justify-content:space-between}
+.cs-band h2{font-size:19px; font-weight:800; color:#fff}
+.cs-band p{font-size:12.5px; color:#DCEBFA; margin-top:4px}
+.cs-band .cs-contact{display:flex; flex-wrap:wrap; gap:8px}
+.cs-band a.btn{min-height:44px}
+.notice-list{list-style:none; margin:12px 0 0; padding:0; background:var(--card); border:1px solid var(--line); border-radius:14px; overflow:hidden}
+.notice-list li{display:flex; gap:10px; padding:10px 13px; border-bottom:1px solid var(--line); font-size:12px; color:var(--quiet); align-items:flex-start}
+.notice-list li:last-child{border-bottom:0}
+.notice-list li b{color:var(--brand-2); flex:0 0 auto; font-weight:800}
+
+/* ───────── 푸터 ───────── */
+footer{background:#0A2038; color:#C7D8EA; margin-top:30px; padding:26px 0 24px}
+@media (prefers-color-scheme: dark){ footer{background:#060E18} }
+.foot-grid{display:grid; grid-template-columns:1.4fr 1fr 1fr 1fr; gap:20px}
+@media (max-width:860px){ .foot-grid{grid-template-columns:1fr 1fr} }
+@media (max-width:520px){ .foot-grid{grid-template-columns:1fr} }
+.foot-brand{display:flex; align-items:center; gap:8px; color:#fff}
+.foot-brand svg{width:34px; height:34px}
+.foot-brand b{font-size:17px; font-weight:800}
+.foot-brand small{font-size:11px; letter-spacing:.08em; color:#8FB8E0; font-weight:800}
+.foot-about{font-size:12px; line-height:1.65; color:#9FB6CC; margin-top:8px}
+.foot-col h4{font-size:12.5px; font-weight:800; color:#fff; margin-bottom:8px}
+.foot-col a, .foot-col button{display:block; background:none; border:0; padding:6px 0; font-size:12px; color:#AFC4D9; text-decoration:none; text-align:left; min-height:32px}
+.foot-col .row{display:flex; gap:8px; font-size:12px; padding:3px 0; color:#AFC4D9}
+.foot-col .row span:first-child{flex:0 0 44px; color:#7E9AB5}
+.foot-bottom{border-top:1px solid rgb(255 255 255 / .12); margin-top:20px; padding-top:14px; font-size:11px; color:#7E9AB5; line-height:1.6}
+
+/* ───────── 플로팅 바(모바일) ───────── */
+.fbar{position:fixed; left:0; right:0; bottom:0; z-index:60; display:flex; gap:6px; padding:8px 10px calc(8px + env(safe-area-inset-bottom)); background:var(--card); border-top:1px solid var(--line); box-shadow:0 -6px 20px rgb(8 40 78 / .12)}
+@media (min-width:820px){ .fbar{display:none} }
+.fb-btn{flex:1; min-height:48px; border-radius:12px; border:1px solid var(--line); background:var(--fill); font-size:12px; font-weight:800; display:inline-flex; align-items:center; justify-content:center; gap:5px; text-decoration:none; color:var(--text)}
+.fb-btn.fb-primary{flex:1.25; background:var(--brand); border-color:var(--brand); color:#fff}
+@media (prefers-color-scheme: dark){ .fb-btn.fb-primary{color:#07121A} }
+.fb-cnt{background:var(--accent); color:#fff; border-radius:999px; font-size:11px; padding:0 6px; min-width:20px; text-align:center; line-height:18px}
+@media (prefers-color-scheme: dark){ .fb-cnt{color:#1F1200} }
+
+/* ───────── 오버레이/모달 ───────── */
+.overlay{position:fixed; inset:0; z-index:90; background:rgb(4 18 34 / .58); backdrop-filter:blur(3px); -webkit-backdrop-filter:blur(3px); display:flex; align-items:flex-end; justify-content:center; padding:0}
+@media (min-width:760px){ .overlay{align-items:center; padding:20px} }
+.overlay[hidden]{display:none}
+.modal{position:relative; background:var(--card); width:100%; max-width:920px; max-height:92vh; overflow-y:auto; border-radius:22px 22px 0 0; box-shadow:var(--shadow); -webkit-overflow-scrolling:touch}
+@media (min-width:760px){ .modal{border-radius:22px} }
+.xbtn{width:44px; height:44px; border-radius:50%; border:0; background:var(--fill); color:var(--text); display:inline-flex; align-items:center; justify-content:center; flex:0 0 auto}
+.modal > .xbtn{position:sticky; top:8px; margin:8px 8px 0 auto; z-index:5; background:var(--card); box-shadow:0 2px 8px rgb(0 0 0 / .12)}
+.detail-grid{display:grid; grid-template-columns:1fr; gap:0; margin-top:-44px}
+@media (min-width:760px){ .detail-grid{grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr); margin-top:0} }
+.detail-img{background:#fff; position:relative; min-height:230px}
+@media (min-width:760px){ .detail-img{min-height:100%} }
+.detail-img img{width:100%; height:100%; max-height:380px; object-fit:cover}
+@media (min-width:760px){ .detail-img img{max-height:none; position:absolute; inset:0} }
+.detail-info{padding:16px 16px 22px; display:flex; flex-direction:column; gap:8px; min-width:0}
+.detail-info .d-topline{display:flex; flex-wrap:wrap; gap:6px; align-items:center}
+.d-brand{display:inline-flex; align-items:center; gap:5px; background:var(--brand); color:#fff; font-size:13px; font-weight:800; padding:5px 10px; border-radius:8px}
+.d-cat{font-size:11.5px; color:var(--quiet); font-weight:700}
+.d-model{font-size:11.5px; font-weight:800; color:var(--brand-2); letter-spacing:.02em}
+.d-title{font-size:21px; font-weight:800; line-height:1.3}
+.d-en{font-size:12.5px; color:var(--faint)}
+.d-desc{font-size:13.5px; color:var(--quiet); line-height:1.65}
+.d-block{border-top:1px solid var(--line); padding-top:10px; margin-top:2px}
+.d-block h4{font-size:12px; font-weight:800; color:var(--brand-2); margin-bottom:6px}
+.d-use{font-size:13px; color:var(--text); line-height:1.55}
+.spec-table{width:100%; border-collapse:collapse; font-size:12.5px}
+.spec-table th{width:36%; text-align:left; color:var(--quiet); font-weight:700; padding:7px 8px 7px 0; vertical-align:top; border-bottom:1px solid var(--line)}
+.spec-table td{padding:7px 0; font-weight:600; border-bottom:1px solid var(--line); color:var(--text)}
+.spec-table tr:last-child th, .spec-table tr:last-child td{border-bottom:0}
+.d-optrow{display:flex; flex-wrap:wrap; gap:8px}
+.d-optrow label{display:flex; flex-direction:column; gap:4px; font-size:11px; color:var(--quiet); font-weight:700; flex:1 1 120px}
+.d-optrow select{height:42px; border-radius:10px; border:1px solid var(--line); background:var(--card); color:var(--text); font:inherit; font-size:13px; font-weight:700; padding:0 8px}
+.d-badges{display:flex; flex-wrap:wrap; gap:5px}
+.d-badges span{font-size:11px; font-weight:800; padding:4px 8px; border-radius:7px; background:var(--fill); color:var(--quiet)}
+.d-badges span.b-on{background:var(--accent-soft); color:var(--accent-2)}
+.d-actions{display:flex; gap:8px; align-items:center; margin-top:6px; position:sticky; bottom:0; background:var(--card); padding:8px 0 2px}
+.qty{display:inline-flex; align-items:center; border:1px solid var(--line); border-radius:12px; height:46px; overflow:hidden; flex:0 0 auto}
+.qty button{width:40px; height:100%; border:0; background:var(--fill); font-size:18px; font-weight:800; color:var(--text); display:flex; align-items:center; justify-content:center}
+.qty span{min-width:34px; text-align:center; font-weight:800; font-size:14px}
+.d-actions .btn{flex:1; min-height:46px}
+
+/* 견적함 드로어 */
+.overlay.quote{align-items:stretch; padding:0; justify-content:flex-end}
+@media (min-width:760px){ .overlay.quote{padding:0} }
+.drawer{background:var(--card); width:min(480px, 100%); height:100%; max-height:100%; display:flex; flex-direction:column; box-shadow:var(--shadow); border-radius:0}
+@media (max-width:759px){ .drawer{width:100%; padding-bottom:env(safe-area-inset-bottom)} }
+.drw-head{display:flex; justify-content:space-between; align-items:flex-start; gap:10px; padding:16px 16px 12px; border-bottom:1px solid var(--line)}
+.drw-head h2{font-size:19px; font-weight:800}
+.drw-head .sub{font-size:12px; color:var(--quiet); margin-top:3px}
+.drw-body{flex:1; overflow-y:auto; padding:12px 16px; -webkit-overflow-scrolling:touch}
+.drw-foot{padding:12px 16px calc(14px + env(safe-area-inset-bottom)); border-top:1px solid var(--line); display:flex; flex-direction:column; gap:8px; background:var(--card)}
+.drw-foot .btn{width:100%}
+.q-empty{text-align:center; padding:34px 10px; color:var(--quiet); font-size:13.5px}
+.q-empty .btn{margin-top:14px}
+.q-items{display:flex; flex-direction:column; gap:9px; margin-bottom:14px}
+.q-item{display:flex; gap:10px; border:1px solid var(--line); border-radius:14px; padding:9px; background:var(--card)}
+.q-item img{width:64px; height:64px; border-radius:10px; object-fit:cover; background:#fff; flex:0 0 auto}
+.q-item .qi-main{flex:1; min-width:0; display:flex; flex-direction:column; gap:3px}
+.q-item .bbadge{font-size:10px}
+.q-item .qi-name{font-size:12.5px; font-weight:800; line-height:1.35}
+.q-item .qi-meta{font-size:11px; color:var(--quiet); white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.q-item .qi-row{display:flex; align-items:center; justify-content:space-between; gap:6px; margin-top:4px}
+.q-item .qqty{display:inline-flex; align-items:center; border:1px solid var(--line); border-radius:9px; height:34px; overflow:hidden}
+.q-item .qqty button{width:32px; height:100%; border:0; background:var(--fill); font-weight:800; font-size:15px; color:var(--text)}
+.q-item .qqty span{min-width:28px; text-align:center; font-size:12.5px; font-weight:800}
+.q-item .qdel{border:0; background:none; color:var(--faint); width:36px; height:36px; display:inline-flex; align-items:center; justify-content:center; border-radius:9px; padding:0}
+.q-form{display:flex; flex-direction:column; gap:8px; border-top:1px solid var(--line); padding-top:12px}
+.q-form h3{font-size:13.5px; font-weight:800}
+.q-form label{display:flex; flex-direction:column; gap:4px; font-size:11.5px; font-weight:700; color:var(--quiet)}
+.q-form input, .q-form textarea{width:100%; border-radius:10px; border:1px solid var(--line); background:var(--ground); color:var(--text); font:inherit; font-size:13.5px; padding:10px 11px; min-height:44px}
+.q-form textarea{min-height:74px; resize:vertical}
+.q-form .req{color:var(--accent-2)}
+.q-hint{font-size:11px; color:var(--faint); line-height:1.5}
+.q-err{font-size:11.5px; color:#C0392B; font-weight:700; min-height:0}
+.receipt{display:flex; flex-direction:column; gap:10px}
+.receipt .rc-top{background:var(--brand-soft); border-radius:14px; padding:14px; text-align:center}
+.receipt .rc-top .ic{width:44px; height:44px; margin:0 auto 6px; border-radius:50%; background:var(--brand); color:#fff; display:flex; align-items:center; justify-content:center}
+.receipt .rc-top h3{font-size:16px; font-weight:800}
+.receipt .rc-top p{font-size:12px; color:var(--quiet); margin-top:4px}
+.receipt .rc-no{font-size:13px; font-weight:800; color:var(--brand-2); margin-top:6px; letter-spacing:.02em}
+.receipt .rc-list{border:1px solid var(--line); border-radius:12px; overflow:hidden}
+.receipt .rc-list div{display:flex; justify-content:space-between; gap:10px; padding:8px 11px; font-size:12px; border-bottom:1px solid var(--line)}
+.receipt .rc-list div:last-child{border-bottom:0}
+.receipt .rc-list span:last-child{font-weight:800; flex:0 0 auto}
+
+/* 토스트 */
+.toast{position:fixed; left:50%; transform:translateX(-50%); bottom:calc(84px + env(safe-area-inset-bottom)); z-index:110; background:#0D1B2A; color:#fff; border-radius:999px; padding:11px 16px; font-size:13px; font-weight:700; display:flex; align-items:center; gap:10px; box-shadow:0 10px 28px rgb(0 0 0 / .32); max-width:calc(100vw - 28px)}
+@media (min-width:820px){ .toast{bottom:26px} }
+.toast[hidden]{display:none}
+.toast button{border:0; background:var(--accent); color:#fff; font-weight:800; font-size:12px; padding:6px 10px; border-radius:999px}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="lglogo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1A6CC4"/><stop offset="1" stop-color="#0E4B8A"/>
+    </linearGradient>
+    <symbol id="ic-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></symbol>
+    <symbol id="ic-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="ic-quote" viewBox="0 0 24 24"><path d="M7 4h10l1 16H6z"/><path d="M9 9h6M9 13h6M9 17h4"/></symbol>
+    <symbol id="ic-cart" viewBox="0 0 24 24"><path d="M4 5h2l2.2 10.5h9.6L20 8H7"/><circle cx="10" cy="19" r="1.4"/><circle cx="17" cy="19" r="1.4"/></symbol>
+    <symbol id="ic-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="ic-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="ic-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="ic-chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+    <symbol id="ic-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V5h6v2M6.5 7l1 12.5h9l1-12.5M10 11v5M14 11v5"/></symbol>
+    <symbol id="ic-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+    <symbol id="ic-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></symbol>
+    <symbol id="ic-tag" viewBox="0 0 24 24"><path d="M4 12V5a1 1 0 0 1 1-1h7l8 8-8 8z"/><circle cx="8.5" cy="8.5" r="1.3"/></symbol>
+    <symbol id="ic-star" viewBox="0 0 24 24"><path d="M12 4l2.4 5.1 5.6.7-4.1 3.9 1 5.6L12 16.6 7.1 19.3l1-5.6L4 9.8l5.6-.7z"/></symbol>
+    <symbol id="ic-headset" viewBox="0 0 24 24"><path d="M4 13a8 8 0 0 1 16 0"/><rect x="3" y="13" width="4" height="6" rx="1.6"/><rect x="17" y="13" width="4" height="6" rx="1.6"/><path d="M20 19a3 3 0 0 1-3 2h-2"/></symbol>
+    <symbol id="ic-truck" viewBox="0 0 24 24"><path d="M3 6h11v10H3zM14 9h4l3 3v4h-7z"/><circle cx="7" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/></symbol>
+    <symbol id="ic-shield" viewBox="0 0 24 24"><path d="M12 3l7.5 3v5.5c0 4.5-3 8-7.5 9.5-4.5-1.5-7.5-5-7.5-9.5V6z"/><path d="M8.8 12l2.2 2.2 4.2-4.4"/></symbol>
+    <symbol id="ic-doc" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></symbol>
+    <symbol id="ic-flask" viewBox="0 0 24 24"><path d="M9 3h6M10.5 3v5.4L5.6 18a2 2 0 0 0 1.7 3h9.4a2 2 0 0 0 1.7-3l-4.9-9.6V3"/><path d="M7.5 15h9"/></symbol>
+    <symbol id="ic-microscope" viewBox="0 0 24 24"><path d="M6 20h12M9 20v-3h6v3M12 17V9"/><circle cx="12" cy="6" r="2.4"/><path d="M8 12l4-3 4 3M17 17a5 5 0 0 0-1-8"/></symbol>
+    <symbol id="ic-blood" viewBox="0 0 24 24"><path d="M12 3c3 4 5.5 7 5.5 10.2A5.5 5.5 0 0 1 12 18.7a5.5 5.5 0 0 1-5.5-5.5C6.5 10 9 7 12 3z"/></symbol>
+    <symbol id="ic-shield2" viewBox="0 0 24 24"><path d="M12 3l7.5 3v5.5c0 4.5-3 8-7.5 9.5-4.5-1.5-7.5-5-7.5-9.5V6z"/></symbol>
+    <symbol id="ic-dna" viewBox="0 0 24 24"><path d="M7 4c0 4 10 4 10 8s-10 4-10 8M17 4c0 4-10 4-10 8s10 4 10 8M8 7h8M8 17h8M9.5 12h5"/></symbol>
+    <symbol id="ic-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol>
+  </defs>
+</svg>
+
+<header class="hdr" id="top">
+  <div class="topbar">
+    <div class="wrap">
+      <div class="tb-left">
+        <span><b>랩프라우드 labproud</b> · 42개 브랜드 실험실 종합몰</span>
+        <span>견적 전용 카탈로그 — 규격·사양 확인 후 견적함 담기</span>
+      </div>
+      <div class="tb-right">
+        <span>고객센터 02-1234-5678</span>
+        <span>평일 10:00–18:00</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="hdr-main">
+    <a class="logo" href="#top" aria-label="랩프라우드 labproud 홈">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="url(#lglogo)"/><path d="M16.5 9.5h7M18.8 9.5v7.2L12.4 29.4c-.8 1.4.2 3 1.8 3h11.6c1.6 0 2.6-1.6 1.8-3l-6.4-12.7V9.5" fill="none" stroke="#fff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="17.2" cy="26.4" r="1.5" fill="#fff"/><circle cx="22.6" cy="22.6" r="1.1" fill="#fff"/></svg>
+      <span class="lt"><b>랩프라우드</b><small>labproud</small></span>
+    </a>
+
+    <div class="search" role="search">
+      <svg class="ico" aria-hidden="true"><use href="#ic-search"/></svg>
+      <input id="searchInput" type="search" autocomplete="off" enterkeyhint="search" placeholder="브랜드명 · 제품명 · 규격 검색 (예: MARIENFELD, Slide Glass, 500 mL)" aria-label="브랜드명, 제품명 또는 규격 검색">
+      <button class="sclear" id="searchClear" type="button" aria-label="검색어 지우기"><svg class="ico" style="width:14px;height:14px" aria-hidden="true"><use href="#ic-close"/></svg></button>
+      <button class="sgo" id="searchGo" type="button">검색</button>
+      <div class="sresults" id="searchResults" role="listbox" aria-label="검색 결과" hidden></div>
+    </div>
+
+    <div class="hdr-actions">
+      <a class="bshort" href="#brands"><svg class="ico" style="width:16px;height:16px" aria-hidden="true"><use href="#ic-tag"/></svg>브랜드관</a>
+      <button class="quote-btn" id="hdrQuote" type="button" aria-label="견적함 열기">
+        <svg class="ico" aria-hidden="true"><use href="#ic-quote"/></svg>견적함 <span class="badge" id="cartCount">0</span>
+      </button>
+    </div>
+  </div>
+
+  <nav class="mainnav" aria-label="주요 메뉴">
+    <div class="wrap">
+      <button class="mega-btn" id="megaBtn" type="button" aria-expanded="false" aria-controls="megaPanel">
+        <svg class="ico" aria-hidden="true"><use href="#ic-grid"/></svg>전체 카테고리
+        <svg class="ico chev" style="width:14px;height:14px" aria-hidden="true"><use href="#ic-chev"/></svg>
+      </button>
+      <a class="nav-link" href="#brands" data-nav="brands">브랜드</a>
+      <a class="nav-link" href="#best" data-nav="best">베스트</a>
+      <a class="nav-link" href="#categories" data-nav="categories">카테고리별</a>
+      <a class="nav-link" href="#catalog" data-nav="catalog">전체 상품</a>
+      <a class="nav-link" href="#cs" data-nav="cs">고객센터</a>
+      <span class="nav-spacer"></span>
+      <span class="nav-note">A~V · ㄱ 42개 브랜드 · 5대 카테고리</span>
+    </div>
+  </nav>
+
+  <div class="mega" id="megaPanel" hidden>
+    <div class="mega-in" id="megaIn"></div>
+  </div>
+</header>
+
+<main>
+  <h1 class="sr-only">랩프라우드 labproud — 42개 브랜드 실험실 소모품·장비·병리·안전·바이오 견적 카탈로그</h1>
+
+  <!-- ───────── HERO ───────── -->
+  <section class="hero" aria-label="주요 안내 배너">
+    <div class="hero-in">
+      <div id="heroSlides"></div>
+      <div class="htabs" id="heroTabs" role="tablist" aria-label="배너 선택"></div>
+      <div class="strip" aria-label="쇼핑 안내">
+        <div class="strip-item"><span class="si-ico"><svg class="ico" aria-hidden="true"><use href="#ic-tag"/></svg></span><span class="si-txt"><b>42개 브랜드 구분</b><span>브랜드 뱃지·브랜드관 필터</span></span></div>
+        <div class="strip-item"><span class="si-ico"><svg class="ico" aria-hidden="true"><use href="#ic-quote"/></svg></span><span class="si-txt"><b>견적함 담기</b><span>여러 품목 한 번에 문의</span></span></div>
+        <div class="strip-item"><span class="si-ico"><svg class="ico" aria-hidden="true"><use href="#ic-doc"/></svg></span><span class="si-txt"><b>규격·사양 상세</b><span>용량·포장단위·모델 확인</span></span></div>
+        <div class="strip-item"><span class="si-ico"><svg class="ico" aria-hidden="true"><use href="#ic-truck"/></svg></span><span class="si-txt"><b>영업일 1일 회신</b><span>담당자 견적 안내</span></span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────── 5대 카테고리 ───────── -->
+  <section class="sec" id="categories">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>5대 카테고리 <span class="en">Categories</span></h2>
+        <p>실험·연구소모품부터 실험·연구장비, 병리·진단, 안전·보호용품, 바이오·생명과학까지. 세부 분류를 누르면 해당 품목만 바로 모아서 보여드립니다.</p>
+      </div>
+      <div class="cat-grid" id="catGrid"></div>
+    </div>
+  </section>
+
+  <!-- ───────── 베스트 ───────── -->
+  <section class="sec" id="best">
+    <div class="wrap">
+      <div class="sec-head sec-head-row">
+        <div>
+          <h2>베스트 상품 <span class="en">Best</span></h2>
+          <p>연구실·검사실에서 꾸준히 찾는 42개 브랜드 대표 품목입니다. 카드를 누르면 상세 사양을, 버튼을 누르면 견적함에 담깁니다.</p>
+        </div>
+        <button class="sec-more" type="button" id="bestMore">전체 상품 보기 <svg class="ico" style="width:15px;height:15px" aria-hidden="true"><use href="#ic-arrow"/></svg></button>
+      </div>
+      <div class="pgrid" id="bestGrid"></div>
+    </div>
+  </section>
+
+  <!-- ───────── 브랜드관 ───────── -->
+  <section class="sec" id="brands">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>브랜드별 상품 <span class="en">Brands</span></h2>
+        <p>42개 브랜드를 알파벳 인덱스(ALL · A~V · ㄱ)와 브랜드 칩으로 찾아보세요. 브랜드를 누르면 원산지·주력 분야 소개와 해당 브랜드 제품만 모아 보여드립니다.</p>
+      </div>
+      <div class="brand-wrap">
+        <div class="bidx" id="brandIndex" role="tablist" aria-label="브랜드 알파벳 인덱스"></div>
+        <div class="bdetail" id="brandDetail" hidden>
+          <div class="bd-head">
+            <div class="bd-title">
+              <div class="bd-name" id="bdName"></div>
+              <div class="bd-meta"><span class="bd-origin" id="bdOrigin"></span><span class="bd-focus" id="bdFocus"></span><span id="bdCount"></span></div>
+            </div>
+            <div class="bd-actions">
+              <button class="btn btn-ghost" type="button" id="bdClose">브랜드 선택 해제</button>
+              <button class="btn btn-primary" type="button" id="bdCatalog">전체 카탈로그에서 보기</button>
+            </div>
+          </div>
+          <p class="bd-intro" id="bdIntro"></p>
+          <div class="pgrid" id="bdGrid"></div>
+        </div>
+        <div class="bgrid" id="brandGrid"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────── 카탈로그 ───────── -->
+  <section class="sec" id="catalog">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>전체 상품 <span class="en">All Products</span></h2>
+        <p>모든 품목은 견적 문의로 공급됩니다. 화면에는 규격·용량·포장단위와 상세 사양만 표시하며, 견적함에 담아 문의하시면 담당자가 영업일 기준 1일 이내 회신드립니다.</p>
+      </div>
+      <div class="cat-tabs" id="catTabs" role="tablist" aria-label="카테고리 선택"></div>
+      <div class="subchips" id="subChips" aria-label="세부 분류 선택"></div>
+      <div class="ctools">
+        <span class="result-note" id="resultNote"></span>
+        <select id="fBrand" aria-label="브랜드 필터"></select>
+        <select id="fSort" aria-label="정렬">
+          <option value="rec">추천순</option>
+          <option value="name">이름순</option>
+          <option value="brand">브랜드순</option>
+          <option value="new">신규순</option>
+        </select>
+        <button class="creset" type="button" id="filterReset">필터 초기화</button>
+      </div>
+      <div class="pgrid" id="productGrid"></div>
+      <div class="empty" id="emptyState">
+        <p>선택한 조건에 맞는 제품이 없습니다.<br>검색어나 카테고리·브랜드 필터를 바꿔 보세요.</p>
+        <button class="btn btn-primary" type="button" id="emptyReset">전체 조건 초기화</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────── 고객센터 ───────── -->
+  <section class="sec" id="cs">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>고객센터 <span class="en">Customer Service</span></h2>
+        <p>품목 선정부터 견적·납기·A/S까지 담당자가 함께 안내합니다. 기관·기업 구매 및 대량 견적도 환영합니다.</p>
+      </div>
+      <div class="cs-grid">
+        <div class="cs-card">
+          <span class="cs-ico"><svg class="ico" aria-hidden="true"><use href="#ic-quote"/></svg></span>
+          <h3>견적 문의 절차</h3>
+          <ol>
+            <li>카테고리·브랜드·검색으로 품목 찾기</li>
+            <li>상세 사양 확인 후 견적함에 담기</li>
+            <li>기관명·연락처·요청사항 입력 후 접수</li>
+            <li>담당자가 영업일 1일 이내 견적 회신</li>
+          </ol>
+        </div>
+        <div class="cs-card">
+          <span class="cs-ico"><svg class="ico" aria-hidden="true"><use href="#ic-truck"/></svg></span>
+          <h3>배송·납기 안내</h3>
+          <p>재고 품목은 접수 후 2–3영업일 내 출고되며, 제조·수입 품목은 브랜드와 수량에 따라 납기가 달라집니다. 납기 옵션은 견적 회신 시 함께 안내드립니다.</p>
+        </div>
+        <div class="cs-card">
+          <span class="cs-ico"><svg class="ico" aria-hidden="true"><use href="#ic-doc"/></svg></span>
+          <h3>기관·대량 구매</h3>
+          <p>대학·연구소·병원·제약·식품기업의 정기 구매와 대량 발주를 지원합니다. 사업자 정보와 구매 내역을 기준으로 담당자가 맞춤 견적을 안내드립니다.</p>
+        </div>
+        <div class="cs-card">
+          <span class="cs-ico"><svg class="ico" aria-hidden="true"><use href="#ic-shield"/></svg></span>
+          <h3>A/S·교환 안내</h3>
+          <p>장비류는 공급사 기준 A/S 기간을 적용하며, 개봉 전 제품에 한해 7일 이내 교환이 가능합니다. 시약·배지 등 냉장 보관 품목은 개봉 후 반품이 제한됩니다.</p>
+        </div>
+      </div>
+      <div class="cs-band">
+        <div>
+          <h2>찾으시는 품목이 없으신가요?</h2>
+          <p>42개 브랜드 외의 품목도 견적 문의로 안내해 드립니다. 채팅으로 품목명·규격을 알려주시면 담당자가 확인해 드립니다.</p>
+        </div>
+        <div class="cs-contact">
+          <a class="btn btn-accent" href="tel:0212345678"><svg class="ico" aria-hidden="true"><use href="#ic-phone"/></svg>02-1234-5678</a>
+          <button class="btn" type="button" id="csQuote">견적함 열기</button>
+        </div>
+      </div>
+      <ul class="notice-list">
+        <li><b>안내</b>본 카탈로그는 견적 전용으로, 모든 품목은 규격·사양만 표시합니다. 수량과 납기 조건은 견적 회신 시 함께 안내드립니다.</li>
+        <li><b>안내</b>브랜드 표기는 공급사 정책에 따라 변경될 수 있으며, 일부 품목은 수입·제조 일정에 따라 납기가 달라질 수 있습니다.</li>
+        <li><b>안내</b>온라인전용·본사직송·입점사 배지는 발송 및 공급 창고를 구분하기 위한 표시입니다.</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">
+          <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="rgb(255 255 255 / .14)"/><path d="M16.5 9.5h7M18.8 9.5v7.2L12.4 29.4c-.8 1.4.2 3 1.8 3h11.6c1.6 0 2.6-1.6 1.8-3l-6.4-12.7V9.5" fill="none" stroke="#fff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <b>랩프라우드</b><small>labproud</small>
+        </div>
+        <p class="foot-about">랩프라우드(labproud)는 실험실 소모품·장비·병리·안전·바이오 품목을 42개 브랜드로 구분해 소개하는 견적 전용 카탈로그입니다. 모든 품목은 견적 문의로 공급되며, 화면에는 규격과 사양만 표시합니다.</p>
+        <p class="foot-about">5대 카테고리 · 42개 브랜드 · 85개 품목</p>
+      </div>
+      <div class="foot-col">
+        <h4>고객센터</h4>
+        <a class="tel" href="tel:0212345678">02-1234-5678</a>
+        <div class="row"><span>이메일</span><span>sales@labproud.co.kr</span></div>
+        <div class="row"><span>운영</span><span>평일 10:00–18:00</span></div>
+        <div class="row"><span>점심</span><span>12:00–13:00</span></div>
+        <div class="row"><span>주소</span><span>서울시 강남구 테헤란로 152</span></div>
+      </div>
+      <div class="foot-col">
+        <h4>5대 카테고리</h4>
+        <button type="button" data-gocat="supplies">실험·연구소모품</button>
+        <button type="button" data-gocat="equip">실험·연구장비</button>
+        <button type="button" data-gocat="patho">병리·진단</button>
+        <button type="button" data-gocat="safety">안전·보호용품</button>
+        <button type="button" data-gocat="bio">바이오·생명과학</button>
+      </div>
+      <div class="foot-col">
+        <h4>바로가기</h4>
+        <a href="#brands">브랜드관 (42개 브랜드)</a>
+        <a href="#best">베스트 상품</a>
+        <a href="#catalog">전체 상품</a>
+        <a href="#cs">고객센터</a>
+        <button type="button" id="footQuote">견적함 열기</button>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      © 2026 Labproud Scientific. All rights reserved. · 본 사이트의 제품 정보는 견적 문의용으로 제공되며, 사양은 사전 고지 없이 변경될 수 있습니다.
+    </div>
+  </div>
+</footer>
+
+<!-- ───────── 모바일 플로팅 바 ───────── -->
+<div class="fbar" role="navigation" aria-label="빠른 메뉴">
+  <a class="fb-btn" href="tel:0212345678"><svg class="ico" style="width:16px;height:16px" aria-hidden="true"><use href="#ic-phone"/></svg>전화 상담</a>
+  <a class="fb-btn" href="#brands"><svg class="ico" style="width:16px;height:16px" aria-hidden="true"><use href="#ic-tag"/></svg>브랜드</a>
+  <button class="fb-btn fb-primary" type="button" id="fbQuote"><svg class="ico" style="width:16px;height:16px" aria-hidden="true"><use href="#ic-quote"/></svg>견적함 <span class="fb-cnt" id="fbCnt">0</span></button>
+</div>
+
+<!-- ───────── 상세 모달 ───────── -->
+<div class="overlay" id="detailOverlay" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="dTitle">
+    <button class="xbtn" type="button" id="dClose" aria-label="상세 사양 닫기"><svg class="ico" aria-hidden="true"><use href="#ic-close"/></svg></button>
+    <div class="detail-grid">
+      <div class="detail-img"><img id="dImg" src="img/lab-supplies.jpg" alt=""></div>
+      <div class="detail-info">
+        <div class="d-topline">
+          <span class="d-brand" id="dBrand"></span>
+          <span class="d-cat" id="dCat"></span>
+        </div>
+        <div class="d-model" id="dModel"></div>
+        <h2 class="d-title" id="dTitle"></h2>
+        <div class="d-en" id="dEn"></div>
+        <p class="d-desc" id="dDesc"></p>
+        <div class="d-block">
+          <h4>주요 용도</h4>
+          <p class="d-use" id="dUse"></p>
+        </div>
+        <div class="d-block">
+          <h4>상세 사양 · SPECIFICATIONS</h4>
+          <table class="spec-table" id="dSpecs"></table>
+        </div>
+        <div class="d-block" id="dOptWrap" hidden>
+          <h4>전원 옵션 · 전압 / 주파수</h4>
+          <div class="d-optrow">
+            <label>전압 <select id="dVolt"></select></label>
+            <label>주파수 <select id="dFreq"></select></label>
+          </div>
+        </div>
+        <div class="d-badges" id="dBadges"></div>
+        <div class="d-actions">
+          <div class="qty">
+            <button type="button" id="dMinus" aria-label="수량 줄이기">−</button>
+            <span id="dQty">1</span>
+            <button type="button" id="dPlus" aria-label="수량 늘리기">+</button>
+          </div>
+          <button class="btn btn-primary" type="button" id="dAdd">견적함에 담기</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ───────── 견적함 드로어 ───────── -->
+<div class="overlay quote" id="quoteOverlay" hidden>
+  <aside class="drawer" role="dialog" aria-modal="true" aria-labelledby="qTitle">
+    <div class="drw-head">
+      <div>
+        <h2 id="qTitle">견적함</h2>
+        <div class="sub" id="qSub">담긴 제품이 없습니다</div>
+      </div>
+      <button class="xbtn" type="button" id="qClose" aria-label="견적함 닫기"><svg class="ico" aria-hidden="true"><use href="#ic-close"/></svg></button>
+    </div>
+    <div class="drw-body" id="qBody"></div>
+    <div class="drw-foot" id="qFoot"></div>
+  </aside>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden>
+  <span id="toastMsg"></span>
+  <button type="button" id="toastAct" hidden></button>
+</div>
+
+<script>
+/* ───────────── 데이터 ───────────── */
+const CATS = [
+  {id:'supplies', name:'실험·연구소모품', en:'Lab Supplies', img:'img/lab-supplies.jpg', ico:'ic-flask',
+   desc:'피펫·팁·디스펜서·바틀·필터·초자·튜브·큐벳·필름까지 일상 실험 소모품 전반',
+   subs:['피펫에이드/피펫/팁','디스펜서/분주기','바틀/바이알','필터/여과','비커/플라스크','실린더','실린지/니들','카운팅챔버/커버글라스','튜브/시험관','큐벳/플레이트','파라필름/필름']},
+  {id:'equip', name:'실험·연구장비', en:'Lab Equipment', img:'img/centrifuge.jpg', ico:'ic-microscope',
+   desc:'원심분리기·교반기·항온수조·핫플레이트·볼텍스·호모지나이저·로테이터·UV램프',
+   subs:['원심분리기','오버헤드교반기','항온수조','핫플레이트','볼텍스믹서','호모지나이저','로테이터','UV램프']},
+  {id:'patho', name:'병리·진단', en:'Pathology & Diagnostics', img:'img/freezer.jpg', ico:'ic-blood',
+   desc:'블레이드·슬라이드글라스·라벨러·염색자/랙·카세트/몰드·파라핀/OCT·크라이오스프레이',
+   subs:['블레이드/블레이드홀더','슬라이드글라스/라벨러','염색자/랙','카세트/몰드','파라핀/OCT/크라이오스프레이']},
+  {id:'safety', name:'안전·보호용품', en:'Safety & PPE', img:'img/bsc.jpg', ico:'ic-shield2',
+   desc:'니트릴·라텍스·크린룸 글러브, 스티키매트, 안전보호구',
+   subs:['니트릴 글러브','라텍스 글러브','크린룸 글러브','스티키매트','안전보호구']},
+  {id:'bio', name:'바이오·생명과학', en:'Bio & Life Science', img:'img/incubator.jpg', ico:'ic-dna',
+   desc:'배양/배지, DPBS 버퍼, 미생물 배지(TSA·TBX·BG Sulfa·TSB)',
+   subs:['배양/배지','DPBS 버퍼','미생물 배지']}
+];
+const CAT = Object.fromEntries(CATS.map(c=>[c.id,c]));
+
+/* 42개 브랜드 — lab-mate.com/goods/brand_main 실측 목록 기준 */
+const BRANDS = [
+  {name:'Avantor(VWR)', letter:'A', origin:'미국', focus:'생명과학·화학 시약, 실험실 소모품·장비',
+   intro:'글로벌 생명과학·첨단소재 기업 Avantor의 실험실 브랜드 VWR입니다. 멸균 필터와 글러브를 비롯해 유리·플라스틱 랩웨어까지 폭넓은 라인업을 공급합니다.'},
+  {name:'AXYGEN', letter:'A', origin:'미국', focus:'PCR·분자생물학 소모품',
+   intro:'PCR 튜브·팁·마이크로튜브 등 분자생물학 실험에 특화된 일회용 소모품 브랜드입니다. DNase/RNase free 품질로 널리 사용됩니다.'},
+  {name:'BIOSAN', letter:'B', origin:'라트비아', focus:'벤치탑 실험장비(교반·셰이커·원심·수조)',
+   intro:'교반기·셰이커·원심분리기·항온수조 등 컴팩트한 실험실 장비를 전문 제조하는 라트비아 브랜드입니다.'},
+  {name:'CELLPATH', letter:'C', origin:'영국', focus:'병리·조직학 소모품',
+   intro:'조직처리 카세트와 바이옵시 패드 등 병리·조직학 검사실용 소모품을 전문으로 공급하는 영국 브랜드입니다.'},
+  {name:'CITOTEST', letter:'C', origin:'중국', focus:'일회용 실험실 플라스틱·병리 소모품',
+   intro:'파스퇴르 피펫·페트리디쉬 등 일회용 플라스틱 랩웨어와 병리 소모품을 생산합니다.'},
+  {name:'COWIE', letter:'C', origin:'영국', focus:'PTFE(테플론) 실험장비·교반기구',
+   intro:'1965년부터 PTFE 소재 실험실 용기와 교반 장비를 전문 제조하는 영국 브랜드입니다. 불산을 포함한 강산·유기용매에 강한 제품을 공급합니다.'},
+  {name:'DLAB', letter:'D', origin:'중국', focus:'피펫·교반기·원심분리기·핫플레이트',
+   intro:'액체취급 기기와 벤치탑 장비를 폭넓게 갖춘 글로벌 실험실 장비 브랜드입니다.'},
+  {name:'DRUMMOND', letter:'D', origin:'미국', focus:'전동 피펫에이드·정밀 소모품',
+   intro:'Pipet-Aid® 시리즈로 잘 알려진 미국의 액체취급·정밀 소모품 제조사입니다.'},
+  {name:'DWK LIFE SCIENCES', letter:'D', origin:'미국·독일', focus:'DURAN·KIMBLE 초자·바이알',
+   intro:'DURAN® 붕규산염 초자와 KIMBLE® 바이알 등 프리미엄 실험실 초자 브랜드를 보유한 기업입니다.'},
+  {name:'EAGLE', letter:'E', origin:'영국', focus:'붕규산염 초자·실험 소모품',
+   intro:'붕규산염 3.3 초자 비커·플라스크 등 실험실 기초 초자를 공급하는 브랜드입니다.'},
+  {name:'FEATHER', letter:'F', origin:'일본', focus:'마이크로톰·수술용 블레이드',
+   intro:'정밀 블레이드 전문 제조사로, 병리용 마이크로톰 블레이드와 수술용 블레이드를 공급합니다.'},
+  {name:'GLASSCO', letter:'G', origin:'인도', focus:'붕규산염 초자·플라스틱 랩웨어',
+   intro:'ISO·DIN 규격의 붕규산염 초자와 플라스틱 랩웨어를 55년 이상 제조·수출해 온 인도 브랜드입니다.'},
+  {name:'HALYARD', letter:'H', origin:'미국', focus:'의료·검사용 글러브, 위생용품',
+   intro:'Purple Nitrile® 등 의료·검사용 글러브와 위생 보호용품을 공급하는 글로벌 헬스케어 브랜드입니다.'},
+  {name:'HILGENBERG', letter:'H', origin:'독일', focus:'실험실 초자·시약병',
+   intro:'붕규산염 3.3 유리 시약병·용기 등 독일 정밀 초자를 공급하는 브랜드입니다.'},
+  {name:'HTL', letter:'H', origin:'폴란드', focus:'마이크로피펫·액체취급',
+   intro:'Discovery Comfort® 시리즈 마이크로피펫과 전용 팁을 제조하는 폴란드 액체취급 브랜드입니다.'},
+  {name:'JENCONS(VWR)', letter:'J', origin:'영국', focus:'실험실 소모품·여과지·플라스틱',
+   intro:'여과지·플라스틱 랩웨어 등 실험실 기초 소모품을 공급하는 VWR 계열 브랜드입니다.'},
+  {name:'KIKKOMAN', letter:'K', origin:'일본', focus:'생화학·미생물 배양 원료',
+   intro:'발효 기술을 바탕으로 효모엑기스 등 미생물 배양·생화학 원료를 공급하는 일본 브랜드입니다.'},
+  {name:'KIRGEN', letter:'K', origin:'중국', focus:'분자생물학·PCR 소모품',
+   intro:'팁·튜브 등 분자생물학 실험용 일회용 소모품을 전문 생산하는 브랜드입니다.'},
+  {name:'LABCON', letter:'L', origin:'미국', focus:'일회용 랩웨어·팁·원심분리 튜브',
+   intro:'Eclipse® 팁과 원심분리 튜브 등 미국산 일회용 실험실 플라스틱을 공급하는 브랜드입니다.'},
+  {name:'LABRYDAY', letter:'L', origin:'한국', focus:'자체 브랜드(라텍스 글러브·슬라이드 박스)',
+   intro:'현일랩메이트의 자체 실험실 소모품 브랜드로, 라텍스 글러브와 슬라이드 박스 등을 공급합니다.'},
+  {name:'LABTRON', letter:'L', origin:'한국', focus:'오버헤드교반기·항온수조·핫플레이트·호모지나이저',
+   intro:'교반기·항온수조·호모지나이저 등 벤치탑 실험장비를 제조하는 국내 브랜드입니다.'},
+  {name:'LEICA', letter:'L', origin:'독일', focus:'병리·조직처리·파라핀',
+   intro:'병리·조직학 장비와 Paraplast® 파라핀 등 임베딩 소재를 공급하는 독일 정밀광학·병리 브랜드입니다.'},
+  {name:'MARIENFELD', letter:'M', origin:'독일', focus:'병리·조직학 초자·소모품',
+   intro:'슬라이드글라스·카운팅챔버 등 병리·조직학용 정밀 초자를 제조하는 독일 브랜드입니다.'},
+  {name:'MARLIJU', letter:'M', origin:'한국', focus:'세포배양 버퍼(DPBS)·미생물 배지(TSB)',
+   intro:'MABuff™ DPBS 버퍼와 TSB 액체배지 등 세포배양·미생물 배양용 시약을 공급하는 국내 브랜드입니다.'},
+  {name:'MATSUNAMI', letter:'M', origin:'일본', focus:'슬라이드글라스·커버글라스',
+   intro:'현미경용 슬라이드글라스와 커버글라스를 정밀 제조하는 일본 브랜드입니다.'},
+  {name:'MEDION', letter:'M', origin:'한국', focus:'미생물 배지(TSA·TBX·BG Sulfa)',
+   intro:'주식회사 마이크로진의 미생물 검사 전문 브랜드로 TSA·TBX·BG Sulfa 등 한천배지를 공급합니다.'},
+  {name:'MicroGiene', letter:'M', origin:'한국', focus:'미생물 배지·위생 검사',
+   intro:'식품·환경 미생물 검사용 멸균 희석액(PBS)과 배지, 위생 모니터링 제품을 공급하는 국내 기업입니다.'},
+  {name:'PROPPER', letter:'P', origin:'미국', focus:'멸균 모니터링·멸균 포장',
+   intro:'멸균 포장 파우치와 화학 지시약 등 감염관리·멸균 모니터링 제품을 제조하는 미국 브랜드입니다.'},
+  {name:'RATIOLAB', letter:'R', origin:'독일', focus:'일회용 큐벳·플레이트',
+   intro:'분광용 큐벳과 마이크로플레이트 등 일회용 실험실 소모품을 공급하는 독일 브랜드입니다.'},
+  {name:'SaintGobain', letter:'S', origin:'프랑스', focus:'고성능 튜빙·소재(Tygon)',
+   intro:'Tygon® 브랜드의 실험실용 튜빙 등 고기능성 소재를 공급하는 프랑스 기업입니다.'},
+  {name:'SAKURA', letter:'S', origin:'일본', focus:'병리·조직학 장비·소모품(Tissue-Tek)',
+   intro:'Tissue-Tek® 브랜드로 조직 임베딩·크라이오몰드 등 병리 시스템을 공급하는 일본 브랜드입니다.'},
+  {name:'SANPLATEC', letter:'S', origin:'일본', focus:'플라스틱 실험기구',
+   intro:'워시보틀·용기 등 정밀 플라스틱 실험기구를 제조하는 일본 브랜드입니다.'},
+  {name:'SCIGEN', letter:'S', origin:'미국', focus:'병리·조직학 임베딩 소재(O.C.T.)',
+   intro:'O.C.T. Compound 등 냉동조직 임베딩·병리 소모품을 미국에서 제조하는 브랜드입니다.'},
+  {name:'SIMPORT', letter:'S', origin:'캐나다', focus:'병리·조직학 소모품',
+   intro:'조직 카세트·염색 랙 등 병리·조직학 실험실용 소모품을 공급하는 캐나다 브랜드입니다.'},
+  {name:'SolarBio', letter:'S', origin:'중국', focus:'생화학 시약·투석막·PBS',
+   intro:'투석막 튜브와 PBS 버퍼 등 생화학·분자생물학용 시약과 소모품을 공급하는 브랜드입니다.'},
+  {name:'SP BELART', letter:'S', origin:'미국', focus:'실험실 안전·플라스틱 기구',
+   intro:'안전고글 등 실험실 안전용품과 플라스틱 기구를 제조하는 미국 Scienceware® 브랜드입니다.'},
+  {name:'SURGICRAFTS', letter:'S', origin:'파키스탄', focus:'수술·해부용 기구',
+   intro:'1961년 설립된 수술·해부용 스테인리스 기구 전문 제조사입니다. 해부용 가위·조직 핀셋 등을 공급합니다.'},
+  {name:'SWABON', letter:'S', origin:'한국', focus:'표면·손 검사용 스왑 키트',
+   intro:'표면·손 검사용 멸균 스왑 키트(M-Swab) 등 미생물 모니터링 제품을 공급하는 국내 브랜드입니다.'},
+  {name:'TBS', letter:'T', origin:'미국', focus:'병리·조직학 소모품·라벨러·염색',
+   intro:'Triangle Biomedical Sciences의 병리·조직학 브랜드로 슬라이드 라벨러와 염색 랙 등을 공급합니다.'},
+  {name:'VITLAB', letter:'V', origin:'독일', focus:'부피측정·디스펜서·뷰렛·실린더',
+   intro:'보틀탑 디스펜서·디지털 뷰렛·PMP 실린더 등 플라스틱 부피측정 기구를 제조하는 독일 브랜드입니다.'},
+  {name:'고려에이스과학', letter:'ㄱ', origin:'한국', focus:'실험실 종합 소모품·초자·주사기·플레이트',
+   intro:'주사기·ELISA 플레이트·염색자·UV램프 등 실험실 기초 소모품을 폭넓게 공급하는 국내 브랜드입니다.'},
+  {name:'기타', letter:'ㄱ', origin:'기타', focus:'실험실 부자재·필름·크린룸·UV',
+   intro:'Parafilm®·알루미늄 호일·크린룸 글러브·스티키매트·UV램프 등 기타 실험실 소모품을 모아 소개합니다.'}
+];
+const BRAND = Object.fromEntries(BRANDS.map(b=>[b.name,b]));
+
+const LETTERS = ['ALL','A','B','C','D','E','F','G','H','I','J','K','L','M','N','O','P','Q','R','S','T','U','V','ㄱ'];
+
+const HERO = [
+  {cat:'supplies', en:'Lab Supplies', ko:'42개 브랜드 실험·연구소모품', sub:'피펫·팁·디스펜서·바틀·필터·초자·튜브·큐벳·필름까지 한 곳에서 브랜드별로 찾아보세요.', img:'img/lab-supplies.jpg',
+   alt:'실험·연구소모품 — 피펫, 팁, 튜브, 글러브', chips:['42개 브랜드','11개 세부 분류','브랜드 뱃지 표시']},
+  {cat:'equip', en:'Lab Equipment', ko:'실험·연구장비 벤치탑 라인업', sub:'원심분리기·오버헤드교반기·항온수조·핫플레이트·볼텍스·호모지나이저·로테이터·UV램프.', img:'img/hero-autoclave.jpg',
+   alt:'실험·연구장비 라인업', chips:['LABTRON · DLAB','BIOSAN','전압·주파수 옵션']},
+  {cat:'patho', en:'Pathology & Diagnostics', ko:'병리·진단 — 블레이드부터 OCT까지', sub:'마이크로톰 블레이드, 슬라이드글라스, 염색자/랙, 카세트/몰드, 파라핀/OCT·크라이오스프레이.', img:'img/freezer.jpg',
+   alt:'병리·진단 소모품', chips:['FEATHER · LEICA','MARIENFELD · SAKURA','SCIGEN O.C.T.']},
+  {cat:'safety', en:'Safety & PPE', ko:'안전·보호용품 — 글러브부터 스티키매트까지', sub:'니트릴·라텍스·크린룸 글러브, 스티키매트, 안전고글 등 작업자를 지키는 보호용품.', img:'img/bsc.jpg',
+   alt:'안전·보호용품', chips:['HALYARD · Avantor(VWR)','LABRYDAY','SP BELART']},
+  {cat:'bio', en:'Bio & Life Science', ko:'바이오·생명과학 — 배지·버퍼·미생물 배지', sub:'DPBS 버퍼, TSA·TBX·BG Sulfa·TSB 등 미생물 배지와 배양 원료를 견적으로 공급합니다.', img:'img/incubator.jpg',
+   alt:'바이오·생명과학 배지와 버퍼', chips:['MARLIJU · MicroGiene','MEDION','SolarBio']}
+];
+
+/* badge: online[온라인전용] · direct[본사직송] · seller[입점사] */
+const PRODUCTS = [
+  /* ══════════ 실험·연구소모품 (supplies) ══════════ */
+  {id:'pipet-aid-xpress', c:'supplies', s:'피펫에이드/피펫/팁', b:'DRUMMOND', m:'XP-5000', n:'Portable Pipet-Aid XPress', e:'Portable Pipet-Aid XPress',
+   u:'세포배양·시약 분주 등 대용량 액체 취급', d:'충전식 전동 피펫에이드로 1–100 mL 피펫을 빠르게 분주합니다. 0.2 µm 소수성 필터가 시료 오염을 막아 주며 전용 거치대와 함께 공급됩니다.',
+   sp:[['적용 피펫','1–100 mL'],['디스플레이','디지털 속도 표시'],['필터','0.2 µm 소수성'],['전원','충전식 리튬이온 (110–240V)'],['사용 시간','최대 8시간'],['구성','본체 · 충전기 · 거치대']], badge:'online', best:true},
+  {id:'pipet-aid-xp', c:'supplies', s:'피펫에이드/피펫/팁', b:'DRUMMOND', m:'XP', n:'Pipet-Aid XP 전동 피펫에이드', e:'Pipet-Aid XP',
+   u:'일반 실험실 액체 흡입·분주', d:'가볍고 견고한 DRUMMOND 대표 전동 피펫에이드입니다. 넓은 피펫 호환성과 손쉬운 속도 조절로 일상적인 분주 작업에 적합합니다.',
+   sp:[['적용 피펫','1–50 mL'],['속도 조절','2단계'],['필터','0.45 µm'],['전원','NiMH 충전식'],['충전 시간','약 4시간'],['구성','본체 · 충전 거치대']], badge:'direct'},
+  {id:'htl-micropipet', c:'supplies', s:'피펫에이드/피펫/팁', b:'HTL', m:'Discovery Comfort', n:'MicroPipet Discovery Comfort (0.5–1000 µL)', e:'MicroPipet Discovery Comfort',
+   u:'정밀 미량 분주·시료 계량', d:'인체공학적 그립과 가벼운 플런저 압력이 특징인 오토클레이브 가능 마이크로피펫입니다. 0.5–1000 µL 전 구간 모델을 공급합니다.',
+   sp:[['용량 범위','0.5–1000 µL'],['정확도','용량별 ±0.6–2.5 (ISO 8655)'],['멸균','오토클레이브 가능'],['채널','싱글채널'],['보정','ISO 8655 기준'],['구성','전용 팁 10개 포함']], badge:'direct'},
+  {id:'labcon-eclipse-tips', c:'supplies', s:'피펫에이드/피펫/팁', b:'LABCON', m:'Eclipse 1250 µL', n:'1250 µL Eclipse Tips (96개입)', e:'1250 µL Eclipse Tips',
+   u:'대용량 마이크로피펫 분주', d:'LABCON Eclipse 시리즈 1250 µL 랙 팁입니다. 매끄러운 내벽과 균일한 구경으로 정확한 분주를 돕고 유기용매에도 강합니다.',
+   sp:[['용량','1250 µL'],['구성','랙 96개입'],['소재','폴리프로필렌'],['순도','DNase/RNase free'],['멸균','멸균'],['호환','LABCON · Eclipse 피펫']], badge:'online', best:true},
+  {id:'axygen-10ul-tips', c:'supplies', s:'피펫에이드/피펫/팁', b:'AXYGEN', m:'T-300 10 µL', n:'10 µL Universal Fit Tips (96개입)', e:'10 µL Universal Fit Tips',
+   u:'PCR·미량 시료 분주', d:'대부분의 10 µL 마이크로피펫에 호환되는 유니버설 핏 랙 팁입니다. DNase/RNase free·비발열원 사양입니다.',
+   sp:[['용량','10 µL'],['구성','랙 96개입'],['호환','유니버설 핏'],['순도','DNase/RNase free'],['멸균','멸균'],['포장','10랙 / 박스']], badge:'direct'},
+  {id:'kirgen-200ul-tips', c:'supplies', s:'피펫에이드/피펫/팁', b:'KIRGEN', m:'KG-1232 200 µL', n:'200 µL Beveled Rack Tips (96개입)', e:'200 µL Beveled Rack Tips',
+   u:'일반 실험 분주·시료 옮김', d:'사선형(beveled) 끝단 설계로 점도 있는 시료의 흡입이 편리한 200 µL 랙 팁입니다. 멸균·DNase/RNase free 사양입니다.',
+   sp:[['용량','200 µL'],['구성','랙 96개입'],['끝단','사선형 (Beveled)'],['순도','DNase/RNase free'],['멸균','멸균'],['포장','10랙 / 박스']], badge:'online'},
+  {id:'citotest-transfer-pipettes', c:'supplies', s:'피펫에이드/피펫/팁', b:'CITOTEST', m:'CT-3mL', n:'Transfer Pipettes 3 mL (500개입)', e:'Transfer Pipettes 3 mL',
+   u:'시료 옮김·염색·세포배양 보조', d:'눈금이 표시된 일회용 파스퇴르형 전사 피펫입니다. 부드러운 압착으로 소량 액체를 깔끔하게 옮길 수 있습니다.',
+   sp:[['용량','3 mL'],['눈금','0.5 mL 단위'],['소재','LDPE'],['포장','500개입 / 박스'],['멸균','비멸균'],['길이','160 mm']], badge:'online'},
+  {id:'vitlab-simplex2', c:'supplies', s:'디스펜서/분주기', b:'VITLAB', m:'Simplex II', n:'Simplex II Bottle-Top Dispenser (0.2–2 mL)', e:'Simplex II Bottle-Top Dispenser',
+   u:'시약병에서 직접 정량 분주', d:'시약병 입구에 장착해 반복 분주를 손쉽게 할 수 있는 보틀탑 디스펜서입니다. 부식성 시약에 강한 PTFE·붕규산염 유리 접액부를 사용했습니다.',
+   sp:[['분주 범위','0.2–2 mL'],['최소 눈금','0.05 mL'],['접액부','PTFE · 붕규산염 유리'],['병 나사','GL 45'],['멸균','오토클레이브 가능'],['부속','사용 설명서 포함']], badge:'direct', best:true},
+  {id:'vitlab-burette', c:'supplies', s:'디스펜서/분주기', b:'VITLAB', m:'Digital Burette 50 mL', n:'Digital Burette 50 mL', e:'Digital Burette 50 mL',
+   u:'적정·정밀 정량 분주', d:'디지털 디스플레이로 분주량을 확인할 수 있는 전자식 뷰렛입니다. 버튼 조작으로 미세 분주와 미세 적정이 가능합니다.',
+   sp:[['용량','50 mL'],['분해능','0.01 mL'],['정확도','±0.05 (ISO 8655)'],['접액부','PTFE · 붕규산염 유리'],['전원','버튼형 리튬 배터리'],['장착','GL 45']], badge:'direct'},
+  {id:'dwk-duran-bottle', c:'supplies', s:'바틀/바이알', b:'DWK LIFE SCIENCES', m:'DURAN 500 mL', n:'DURAN Laboratory Bottle 500 mL', e:'DURAN Laboratory Bottle 500 mL',
+   u:'시약·배지 보관 및 멸균', d:'DURAN® 붕규산염 3.3 유리로 제작된 투명 시약병입니다. 내열·내화학 성능이 우수하고 GL 45 나사산으로 밀폐가 안정적입니다.',
+   sp:[['용량','500 mL'],['재질','붕규산염 3.3 (DURAN)'],['마개','GL 45 PP 캡'],['내열','140 °C까지'],['눈금','100 mL'],['포장','10개 / 박스']], badge:'direct'},
+  {id:'dwk-kimble-vial', c:'supplies', s:'바틀/바이알', b:'DWK LIFE SCIENCES', m:'KIMBLE 4 mL', n:'KIMBLE Sample Vial 4 mL (100개입)', e:'KIMBLE Sample Vial 4 mL',
+   u:'크로마토그래피·자동시료 주입', d:'투명 붕규산염 유리 4 mL 샘플 바이알입니다. PTFE/실리콘 캡과 함께 공급됩니다.',
+   sp:[['용량','4 mL'],['재질','붕규산염 유리 (Type I)'],['캡','15-425 · PTFE/실리콘'],['외경×높이','15×45 mm'],['포장','100개 / 박스'],['색상','투명']], badge:'online'},
+  {id:'hilgenberg-bottle', c:'supplies', s:'바틀/바이알', b:'HILGENBERG', m:'HG-500', n:'Reagent Bottle 500 mL (붕규산염 3.3)', e:'Reagent Bottle 500 mL',
+   u:'시약 보관·배지 분주', d:'독일 HILGENBERG의 붕규산염 3.3 유리 시약병입니다. 두꺼운 벽면과 내화학 마개로 장기 보관에 적합합니다.',
+   sp:[['용량','500 mL'],['재질','붕규산염 3.3'],['마개','PP 나사 마개'],['외경×높이','86×176 mm'],['내열','내열 · 내화학'],['포장','10개 / 박스']], badge:'direct'},
+  {id:'sanplatec-wash-bottle', c:'supplies', s:'바틀/바이알', b:'SANPLATEC', m:'SP-500', n:'Wash Bottle 500 mL (LDPE)', e:'Wash Bottle 500 mL',
+   u:'세척액·용매·증류수 분사', d:'유연한 LDPE 소재의 워시보틀입니다. 곡선형 노즐로 목적 부위에 정확하게 분사됩니다.',
+   sp:[['용량','500 mL'],['재질','LDPE · PP 노즐'],['노즐','곡선형'],['내화학','일반 용매용'],['멸균','비멸균'],['포장','1개']], badge:'direct'},
+  {id:'vantor-pes-filter', c:'supplies', s:'필터/여과', b:'Avantor(VWR)', m:'PES 500 mL 0.22 µm', n:'PES Bottle-Top Filter 500 mL (0.22 µm)', e:'PES Bottle-Top Filter Unit',
+   u:'배지·버퍼·시약의 멸균 여과', d:'500 mL 여과 용량의 PES 멤브레인 보틀탑 필터입니다. 빠른 유속과 낮은 단백질 흡착으로 세포배양 배지 여과에 적합합니다.',
+   sp:[['용량','500 mL'],['멤브레인','PES 0.22 µm'],['연결','GL 45'],['적합 용액','세포배양 배지'],['멸균','감마선 멸균'],['포장','12개 / 박스']], badge:'online'},
+  {id:'jencons-filter-paper', c:'supplies', s:'필터/여과', b:'JENCONS(VWR)', m:'90 mm', n:'Filter Paper Circles 90 mm (100매)', e:'Filter Paper Circles 90 mm',
+   u:'침전물·입자 여과 등 일반 여과', d:'일반적 여과에 적합한 90 mm 원형 여과지입니다. 균일한 섬유 구조로 일관된 여과 속도를 제공합니다.',
+   sp:[['지름','90 mm'],['등급','중속 여과'],['재질','셀룰로오스'],['포장','100매 / 박스'],['두께','0.2 mm'],['적용','일반 입자 여과']], badge:'online'},
+  {id:'eagle-beaker', c:'supplies', s:'비커/플라스크', b:'EAGLE', m:'EB-250', n:'Borosilicate Beaker 250 mL', e:'Borosilicate Beaker 250 mL',
+   u:'시약 조제·혼합·가열', d:'붕규산염 3.3 소재의 250 mL 비커입니다. 25 mL 눈금과 스파우트가 있어 용액 옮김이 편리합니다.',
+   sp:[['용량','250 mL'],['재질','붕규산염 3.3'],['눈금','25 mL'],['내열','내열 · 내화학'],['외경×높이','70×95 mm'],['포장','10개 / 박스']], badge:'direct'},
+  {id:'eagle-flask', c:'supplies', s:'비커/플라스크', b:'EAGLE', m:'EF-1000', n:'Erlenmeyer Flask 1000 mL', e:'Erlenmeyer Flask 1000 mL',
+   u:'배지 조제·교반·적정', d:'붕규산염 3.3 소재의 1000 mL 삼각 플라스크입니다. 넓은 바닥으로 교반 시 안정적입니다.',
+   sp:[['용량','1000 mL'],['재질','붕규산염 3.3'],['눈금','100 mL'],['내열','내열 · 내화학'],['외경×높이','130×195 mm'],['포장','1개']], badge:'direct'},
+  {id:'cowie-ptfe-beaker', c:'supplies', s:'비커/플라스크', b:'COWIE', m:'PTFE 100 mL', n:'PTFE Beaker 100 mL', e:'PTFE Beaker 100 mL',
+   u:'강산·불산·유기용매 취급', d:'고순도 PTFE로 제작되어 불산을 포함한 강산과 유기용매에 견디는 비커입니다. 코팅이 없어 내구성이 우수합니다.',
+   sp:[['용량','100 mL'],['재질','PTFE'],['내열','−200 ~ 260 °C'],['내화학','불산 · 강산 · 유기용매'],['눈금','없음 (내화학성 우선)'],['포장','1개']], badge:'direct'},
+  {id:'glassco-volumetric', c:'supplies', s:'비커/플라스크', b:'GLASSCO', m:'GV-100', n:'Volumetric Flask 100 mL (Class A)', e:'Volumetric Flask 100 mL Class A',
+   u:'표준용액 조제·정확한 부피 계량', d:'Class A 정확도 등급의 100 mL 부피플라스크입니다. 병마개가 포함되며 ISO·DIN 규격에 따라 제조됩니다.',
+   sp:[['용량','100 mL'],['등급','Class A'],['재질','붕규산염 3.3'],['마개','PE 마개 포함'],['규격','ISO 1042 · DIN 12664'],['포장','1개']], badge:'direct'},
+  {id:'vitlab-cylinder', c:'supplies', s:'실린더', b:'VITLAB', m:'PMP 500 mL', n:'PMP Measuring Cylinder 500 mL', e:'PMP Measuring Cylinder 500 mL',
+   u:'시약·용액 부피 계량', d:'깨짐에 강한 PMP(폴리메틸펜텐) 소재의 500 mL 메스실린더입니다. 투명도가 높아 눈금 판독이 쉽습니다.',
+   sp:[['용량','500 mL'],['재질','PMP'],['눈금','5 mL'],['내열','150 °C까지'],['마개','없음'],['포장','1개']], badge:'direct'},
+  {id:'glassco-cylinder', c:'supplies', s:'실린더', b:'GLASSCO', m:'GC-100', n:'Measuring Cylinder 100 mL (Class A)', e:'Measuring Cylinder 100 mL Class A',
+   u:'소량 용액의 정밀 부피 계량', d:'Class A 등급의 100 mL 유리 메스실린더입니다. 1 mL 눈금과 PP 마개가 포함됩니다.',
+   sp:[['용량','100 mL'],['등급','Class A'],['눈금','1 mL'],['재질','붕규산염 3.3'],['마개','PP 마개 포함'],['포장','1개']], badge:'direct'},
+  {id:'korea-syringe', c:'supplies', s:'실린지/니들', b:'고려에이스과학', m:'KE-S10', n:'Disposable Syringe 10 mL (멸균, 100개입)', e:'Disposable Syringe 10 mL',
+   u:'시약 분주·시료 채취', d:'멸균 포장된 10 mL 일회용 주사기입니다. 피스톤이 부드럽고 눈금이 정확합니다.',
+   sp:[['용량','10 mL'],['구성','바늘 미포함'],['멸균','EO 멸균'],['눈금','0.5 mL'],['포장','100개입'],['재질','PP · 고무 피스톤']], badge:'direct'},
+  {id:'marienfeld-counting', c:'supplies', s:'카운팅챔버/커버글라스', b:'MARIENFELD', m:'Neubauer improved', n:'Counting Chamber (Neubauer improved)', e:'Counting Chamber Neubauer improved',
+   u:'세포 농도·혈구 계수', d:'Neubauer improved 방식의 정밀 카운팅챔버입니다. 두꺼운 특수 유리 기판에 정밀 격자가 새겨져 있습니다.',
+   sp:[['형식','Neubauer improved'],['계수 영역','1 mm² · 0.1 mm 깊이'],['재질','특수 경질유리'],['용도','세포 · 혈구 · 미생물 계수'],['포장','1개'],['부속','전용 커버글라스 별매']], badge:'direct', best:true},
+  {id:'matsunami-cover', c:'supplies', s:'카운팅챔버/커버글라스', b:'MATSUNAMI', m:'22×22 mm No.1', n:'Cover Glass 22×22 mm (No.1, 100매)', e:'Cover Glass 22×22 mm No.1',
+   u:'현미경 관찰·카운팅 보조', d:'균일한 두께의 No.1 커버글라스입니다. 광학 왜곡이 적어 현미경 관찰과 세포 계수에 적합합니다.',
+   sp:[['크기','22×22 mm'],['두께','0.13–0.17 mm (No.1)'],['재질','붕규산염 유리'],['포장','100매 / 박스'],['가장자리','연마 마감'],['용도','현미경 커버']], badge:'direct'},
+  {id:'axygen-tube', c:'supplies', s:'튜브/시험관', b:'AXYGEN', m:'MCT-150-C', n:'1.5 mL Microcentrifuge Tube (500개입)', e:'1.5 mL Microcentrifuge Tube',
+   u:'시료 보관·원심분리·PCR 반응', d:'상단 스냅 캡이 있는 1.5 mL 마이크로원심튜브입니다. 최대 25,000 × g 원심력까지 견디며 DNase/RNase free 사양입니다.',
+   sp:[['용량','1.5 mL'],['캡','스냅 캡'],['내원심력','25,000 × g'],['순도','DNase/RNase free'],['멸균','비멸균'],['포장','500개입']], badge:'direct'},
+  {id:'kirgen-tube', c:'supplies', s:'튜브/시험관', b:'KIRGEN', m:'KG-2211', n:'1.5 mL Screw Cap Tube (500개입)', e:'1.5 mL Screw Cap Tube',
+   u:'시료 냉동 보관·장기 보관', d:'누액 방지 실리콘 O-링이 있는 스크류캡 마이크로튜브입니다. 장기 보관과 냉동 시료에 적합합니다.',
+   sp:[['용량','1.5 mL'],['캡','스크류 캡 · O-링'],['내원심력','20,000 × g'],['순도','DNase/RNase free'],['멸균','멸균'],['포장','500개입']], badge:'online'},
+  {id:'labcon-centrifuge-tube', c:'supplies', s:'튜브/시험관', b:'LABCON', m:'15 mL', n:'15 mL Centrifuge Tube (500개입)', e:'15 mL Centrifuge Tube',
+   u:'세포 배양·시료 원심분리', d:'스크류 캡이 있는 15 mL 원심분리 튜브입니다. 콘형 바닥과 흰색 눈금 패널이 있어 시료 확인이 편리합니다.',
+   sp:[['용량','15 mL'],['바닥','콘형'],['캡','스크류 캡 (PP)'],['내원심력','6,000 × g'],['멸균','멸균'],['포장','500개입']], badge:'online'},
+  {id:'stgobain-tygon', c:'supplies', s:'튜브/시험관', b:'SaintGobain', m:'Tygon S3 E-3603', n:'Tygon S3 E-3603 Laboratory Tubing', e:'Tygon S3 E-3603 Tubing',
+   u:'배지 이송·펌프·실험장비 연결', d:'유연하고 투명한 Tygon® S3 E-3603 실험실용 튜빙입니다. 내부가 매끄러워 흐름이 일정하고 산화·노화에 강합니다.',
+   sp:[['재질','Tygon S3 (PVC계)'],['내경','6.35 mm (1/4 in)'],['외경','9.5 mm'],['사용 온도','−46 ~ 74 °C'],['길이','15 m / 롤'],['적용','배지 이송 · 펌프']], badge:'direct'},
+  {id:'solarbio-dialysis', c:'supplies', s:'튜브/시험관', b:'SolarBio', m:'MWCO 14 kDa', n:'Dialysis Tubing (투석막 튜브, MWCO 14 kDa)', e:'Dialysis Tubing MWCO 14 kDa',
+   u:'단백질 정제·염 교환·투석', d:'셀룰로오스 소재의 투석막 튜브입니다. MWCO 14 kDa로 단백질·핵산 용액의 탈염과 버퍼 교환에 사용합니다.',
+   sp:[['재질','재생 셀룰로오스'],['MWCO','14 kDa'],['평폭','25 mm'],['용량','100 mL / cm'],['사용 온도','4–60 °C'],['포장','1 m · 5 m 선택']], badge:'online', best:true},
+  {id:'ratiolab-cuvette', c:'supplies', s:'큐벳/플레이트', b:'RATIOLAB', m:'1.5 mL PS', n:'Disposable Cuvettes 1.5 mL (100개입)', e:'Disposable Cuvettes 1.5 mL',
+   u:'분광광도계 흡광 측정', d:'일회용 PMMA 큐벳으로 340–900 nm 파장대에서 사용합니다. 세척 없이 한 번에 측정해 교차오염을 막습니다.',
+   sp:[['용량','1.5 mL'],['재질','PMMA'],['광로 길이','10 mm'],['파장 범위','340–900 nm'],['포장','100개입'],['사이즈','표준 큐벳']], badge:'online'},
+  {id:'citotest-petri', c:'supplies', s:'큐벳/플레이트', b:'CITOTEST', m:'90 mm', n:'Petri Dish 90 mm (멸균, 500개입)', e:'Petri Dish 90 mm Sterile',
+   u:'미생물 배양·콜로니 확인', d:'감마선 멸균된 90 mm 페트리디쉬입니다. 뚜껑과 바닥의 결합이 안정적이며 투명도가 뛰어납니다.',
+   sp:[['지름','90 mm'],['높이','15 mm'],['재질','PS'],['멸균','감마선 멸균'],['포장','500개입 (10개 스택 × 50)'],['용도','미생물 배양']], badge:'online'},
+  {id:'korea-elisa-plate', c:'supplies', s:'큐벳/플레이트', b:'고려에이스과학', m:'KE-P96', n:'96-Well ELISA Plate (F-bottom)', e:'96-Well ELISA Plate F-bottom',
+   u:'ELISA·면역분석·흡광 측정', d:'투명 평저(F-bottom) 96웰 ELISA 플레이트입니다. 웰 간 균일도가 높아 정량 분석에 적합합니다.',
+   sp:[['웰 수','96웰 (8×12)'],['바닥','평저 (F-bottom)'],['형태','분리형 스트립'],['재질','PS'],['멸균','비멸균'],['포장','50판 / 박스']], badge:'direct'},
+  {id:'etc-parafilm', c:'supplies', s:'파라필름/필름', b:'기타', m:'Parafilm M 4 in', n:'Parafilm M Sealing Film (4 in × 125 ft)', e:'Parafilm M Sealing Film',
+   u:'용기 밀봉·증발 방지', d:'신축성 있는 반투명 랩 필름으로 시험관·플라스크 입구를 밀봉합니다. 물·산·알칼리에 강하고 점착제가 없습니다.',
+   sp:[['규격','4 in × 125 ft (100 mm × 38 m)'],['재질','파라핀 · 폴리올레핀 블렌드'],['투명도','반투명'],['내열','약 45 °C까지 (연화)'],['포장','1롤 / 박스'],['용도','용기 밀봉 · 증발 방지']], badge:'online'},
+  {id:'propper-pouch', c:'supplies', s:'파라필름/필름', b:'PROPPER', m:'90×230 mm', n:'Self-Seal Sterilization Pouch 90×230 mm (200매)', e:'Self-Seal Sterilization Pouch 90×230 mm',
+   u:'소형 기구 멸균 포장', d:'자체 접착식 멸균 포우치입니다. 증기·EO 멸균에 사용하며 색상 변화 지시약으로 멸균 여부를 확인할 수 있습니다.',
+   sp:[['크기','90×230 mm'],['포장','200매 / 박스'],['밀봉','자체 접착 (Self-Seal)'],['적용','증기 · EO 멸균'],['지시약','화학적 색상 변화'],['재질','의료용 종이 · 필름']], badge:'direct'},
+
+  /* ══════════ 실험·연구장비 (equip) ══════════ */
+  {id:'labtron-os1', c:'equip', s:'오버헤드교반기', b:'LABTRON', m:'OS1', n:'오버헤드교반기 OS1', e:'Overhead Stirrer OS1',
+   u:'점도 있는 시료·용액의 대용량 교반', d:'20–2,000 rpm 범위의 디지털 오버헤드교반기입니다. LCD 터치 조작과 과부하 보호 기능을 갖춰 점도 높은 용액 교반에도 안정적으로 동작합니다.',
+   sp:[['회전 속도','20–2,000 rpm'],['최대 교반량','25 L (물 기준)'],['최대 점도','70,000 mPas'],['모터','200 W (입력)'],['디스플레이','LCD 터치'],['전원','220V · 60Hz']], badge:'direct', best:true, v:['110V','220V'], f:['50Hz','60Hz']},
+  {id:'labtron-wb1', c:'equip', s:'항온수조', b:'LABTRON', m:'WB1-11', n:'항온수조 WB1-11 (11 L)', e:'Digital Water Bath WB1-11',
+   u:'시료 가온·배지 용해·반응 온도 유지', d:'SUS304 스테인리스 챔버와 디지털 PID 컨트롤러를 갖춘 11 L 항온수조입니다. 평판 스테인리스 뚜껑과 드레인 밸브가 포함됩니다.',
+   sp:[['용량','11 L'],['온도 범위','상온+5 ~ 99 °C'],['정확도','±0.2 °C (37 °C 기준)'],['챔버 재질','SUS304'],['타이머','99시간 59분'],['전원','220V · 60Hz']], badge:'direct', v:['110V','220V'], f:['50Hz','60Hz'], img:'img/waterbath.jpg'},
+  {id:'labtron-hs1', c:'equip', s:'핫플레이트', b:'LABTRON', m:'HS1', n:'핫플레이트교반기 HS1', e:'Hotplate Magnetic Stirrer HS1',
+   u:'시료 가열·자석 교반', d:'디지털 온도·속도 제어가 가능한 핫플레이트교반기입니다. 세라믹 코팅 상판으로 균일한 가열과 손쉬운 세척이 가능합니다.',
+   sp:[['상판','세라믹 코팅'],['온도 범위','상온 ~ 340 °C'],['회전 속도','100–1,500 rpm'],['최대 교반량','15 L'],['디스플레이','디지털 LCD'],['전원','220V · 60Hz']], badge:'direct', v:['110V','220V'], f:['50Hz','60Hz']},
+  {id:'labtron-hm1', c:'equip', s:'호모지나이저', b:'LABTRON', m:'HM1', n:'호모지나이저 HM1', e:'Homogenizer HM1',
+   u:'조직·세포·시료의 균질화', d:'다양한 프로브에 대응하는 벤치탑 호모지나이저입니다. 속도와 시간을 정밀하게 설정해 재현성 있는 시료 균질화를 제공합니다.',
+   sp:[['회전 속도','500–25,000 rpm'],['처리 용량','0.1–2,000 mL (프로브별)'],['디스플레이','디지털 LCD'],['프로브','별매'],['보호 기능','과부하 차단'],['전원','220V · 60Hz']], badge:'direct', v:['110V','220V'], f:['50Hz','60Hz']},
+  {id:'biosan-v32', c:'equip', s:'볼텍스믹서', b:'BIOSAN', m:'V-32', n:'볼텍스믹서 V-32', e:'Vortex Mixer V-32',
+   u:'시료 혼합·현탁·용해', d:'견고한 바디와 넓은 속도 범위를 갖춘 BIOSAN 볼텍스믹서입니다. 튜브·플레이트 등 다양한 어댑터와 호환됩니다.',
+   sp:[['회전 속도','250–3,000 rpm'],['궤도','4 mm'],['최대 용량','50 mL 튜브'],['모드','터치 · 연속'],['디스플레이','디지털'],['전원','220V · 60Hz']], badge:'direct', v:['110V','220V'], f:['50Hz','60Hz']},
+  {id:'biosan-psu20i', c:'equip', s:'로테이터', b:'BIOSAN', m:'PSU-20i', n:'궤도셰이커 PSU-20i', e:'Orbital Shaker PSU-20i',
+   u:'배양·반응 혼합·시료 세척', d:'멀티 플랫폼이 장착되는 궤도셰이커로, 넓은 속도 범위와 넉넉한 궤도로 균일한 혼합을 제공합니다.',
+   sp:[['회전 속도','30–420 rpm'],['궤도','20 mm'],['최대 하중','8 kg'],['타이머','연속 · 0–99시간'],['플랫폼','멀티 플랫폼 별매'],['전원','220V · 60Hz']], badge:'direct', v:['110V','220V'], f:['50Hz','60Hz']},
+  {id:'biosan-lmc3000', c:'equip', s:'원심분리기', b:'BIOSAN', m:'LMC-3000', n:'원심분리기 LMC-3000', e:'Centrifuge LMC-3000',
+   u:'시료·혈액·세포의 원심 분리', d:'최대 3,000 rpm의 저속 원심분리기입니다. 4×100 mL 로터를 기본 제공하며 정밀한 타이머로 안정적으로 원심 분리합니다.',
+   sp:[['최대 속도','3,000 rpm'],['최대 원심력','1,500 × g'],['로터','4×100 mL (스윙아웃)'],['타이머','0–99분'],['소음','약 55 dB'],['전원','220V · 60Hz']], badge:'direct', v:['110V','220V'], f:['50Hz','60Hz'], img:'img/centrifuge.jpg'},
+  {id:'dlab-mx-rd-pro', c:'equip', s:'로테이터', b:'DLAB', m:'MX-RD-Pro', n:'로테이터 MX-RD-Pro', e:'Rotator MX-RD-Pro',
+   u:'혈액 혼합·면역침전·시료 혼합', d:'0–80 rpm의 넓은 속도 범위를 갖춘 디지털 로테이터입니다. 디스크·튜브 등 다양한 액세서리를 교체해 사용할 수 있습니다.',
+   sp:[['회전 속도','0–80 rpm'],['모드','연속 · 타이머'],['디스플레이','디지털 LCD'],['최대 용량','5 kg'],['타이머','1–1199분'],['전원','220V · 60Hz']], badge:'online', v:['110V','220V'], f:['50Hz','60Hz']},
+  {id:'dlab-dm0412', c:'equip', s:'원심분리기', b:'DLAB', m:'DM0412', n:'원심분리기 DM0412', e:'Centrifuge DM0412',
+   u:'임상·생화학 시료의 원심 분리', d:'최대 4,500 rpm의 벤치탑 원심분리기입니다. 12×15 mL 로터와 디지털 속도·시간 제어를 제공합니다.',
+   sp:[['최대 속도','4,500 rpm'],['최대 원심력','2,500 × g'],['로터','12×15 mL'],['타이머','1–99분'],['디스플레이','디지털 LCD'],['전원','220V · 60Hz']], badge:'online', v:['110V','220V'], f:['50Hz','60Hz'], img:'img/centrifuge.jpg'},
+  {id:'dlab-ms7-h550-pro', c:'equip', s:'핫플레이트', b:'DLAB', m:'MS7-H550-Pro', n:'핫플레이트교반기 MS7-H550-Pro', e:'Hotplate Magnetic Stirrer MS7-H550-Pro',
+   u:'고온 가열·자석 교반', d:'최대 340 °C까지 가열되는 디지털 핫플레이트교반기입니다. 외부 온도 센서(PT1000)를 연결해 시료 온도를 정밀하게 제어할 수 있습니다.',
+   sp:[['상판','유리 세라믹'],['온도 범위','상온 ~ 340 °C'],['회전 속도','100–1,500 rpm'],['최대 교반량','15 L'],['센서','PT1000 외부 센서 지원'],['전원','220V · 60Hz']], badge:'online', v:['110V','220V'], f:['50Hz','60Hz']},
+  {id:'dlab-d500', c:'equip', s:'호모지나이저', b:'DLAB', m:'D-500', n:'호모지나이저 D-500', e:'Homogenizer D-500',
+   u:'조직·세포 시료의 균질화', d:'컴팩트한 핸드헬드형 호모지나이저로, 다양한 프로브를 교체하며 소량 시료부터 중량 시료까지 처리할 수 있습니다.',
+   sp:[['회전 속도','5,000–30,000 rpm'],['처리 용량','0.1–1,000 mL'],['프로브','별매'],['속도 조절','다이얼'],['보호 기능','과열 보호'],['전원','220V · 60Hz']], badge:'online', v:['110V','220V'], f:['50Hz','60Hz']},
+  {id:'etc-uvc-lamp', c:'equip', s:'UV램프', b:'기타', m:'UV-C 254 nm 15 W', n:'UV-C 살균램프 254 nm (15 W)', e:'UV-C Sterilization Lamp 254 nm',
+   u:'작업대·실험실 표면 살균', d:'254 nm 파장의 UV-C 램프로 작업대와 장비 표면을 살균합니다. 스위치·타이머가 포함된 데스크탑 거치형입니다.',
+   sp:[['파장','254 nm (UV-C)'],['출력','15 W'],['램프 수명','약 8,000시간'],['전원','220V · 60Hz'],['구성','램프 · 거치대 · 전원선'],['주의','직사광선 노출 금지']], badge:'online', v:['220V'], f:['50Hz','60Hz'], img:'img/bsc.jpg'},
+  {id:'korea-uv-lamp', c:'equip', s:'UV램프', b:'고려에이스과학', m:'KE-UV365', n:'UV 램프 365 nm (자외선 관찰용)', e:'UV Lamp 365 nm',
+   u:'형광 관찰·TLC 확인·경화 실험', d:'365 nm UV-A 램프로 형광 시료와 TLC 플레이트를 관찰합니다. 장시간 사용을 위한 방열 구조가 적용되었습니다.',
+   sp:[['파장','365 nm (UV-A)'],['출력','10 W'],['전원','220V · 60Hz'],['구성','램프 · 거치대'],['용도','형광 관찰 · TLC'],['주의','차광 고글 착용 권장']], badge:'direct', v:['220V'], f:['50Hz','60Hz'], img:'img/bsc.jpg'},
+  {id:'biosan-wb4ms', c:'equip', s:'항온수조', b:'BIOSAN', m:'WB-4MS', n:'항온수조 WB-4MS (4 L)', e:'Thermostatic Water Bath WB-4MS',
+   u:'시료 가온·반응 온도 유지', d:'디지털 제어와 스테인리스 챔버를 갖춘 컴팩트 4 L 항온수조입니다. 투명 뚜껑으로 내부 상태를 확인할 수 있습니다.',
+   sp:[['용량','4 L'],['온도 범위','상온+5 ~ 100 °C'],['정확도','±0.5 °C'],['챔버 재질','SUS304'],['디스플레이','디지털'],['전원','220V · 60Hz']], badge:'direct', v:['110V','220V'], f:['50Hz','60Hz'], img:'img/ultrasonic.jpg'},
+
+  /* ══════════ 병리·진단 (patho) ══════════ */
+  {id:'feather-microtome-blade', c:'patho', s:'블레이드/블레이드홀더', b:'FEATHER', m:'S35', n:'Microtome Blade S35', e:'Microtome Blade S35',
+   u:'파라핀·동결 조직 절편', d:'FEATHER의 스테인리스 마이크로톰 블레이드입니다. 날카로운 날과 균일한 날 두께로 얇고 깨끗한 조직 절편을 만듭니다.',
+   sp:[['재질','스테인리스 스틸'],['날 유형','프로파일형'],['포장','50개 / 박스'],['적용','파라핀 · 동결 절편'],['멸균','비멸균'],['호환','일반 마이크로톰']], badge:'direct', best:true},
+  {id:'feather-surgical-blade', c:'patho', s:'블레이드/블레이드홀더', b:'FEATHER', m:'No.21', n:'Surgical Blade No.21 (100개입)', e:'Surgical Blade No.21',
+   u:'조직 해부·절개', d:'FEATHER 수술용 블레이드 No.21입니다. 탄소강 소재로 날카로움이 오래가며 멸균 포장으로 공급됩니다.',
+   sp:[['호수','No.21'],['재질','탄소강 · 스테인리스'],['멸균','감마선 멸균'],['포장','100개입'],['호환','No.4 핸들'],['용도','조직 해부 · 절개']], badge:'direct'},
+  {id:'surgicrafts-scissors', c:'patho', s:'블레이드/블레이드홀더', b:'SURGICRAFTS', m:'SC-160', n:'Dissecting Scissors 160 mm', e:'Dissecting Scissors 160 mm',
+   u:'조직 절제·해부', d:'SURGICRAFTS의 스테인리스 해부용 가위입니다. 날카로운 날과 부드러운 개폐감으로 정밀한 조직 절제에 적합합니다.',
+   sp:[['길이','160 mm'],['재질','스테인리스 410'],['날 유형','직선 · 뾰족'],['멸균','오토클레이브 가능'],['포장','1개'],['제조','파키스탄']], badge:'direct'},
+  {id:'surgicrafts-forceps', c:'patho', s:'블레이드/블레이드홀더', b:'SURGICRAFTS', m:'TF-125', n:'Tissue Forceps 125 mm', e:'Tissue Forceps 125 mm',
+   u:'조직·시료 파지', d:'미세한 조직을 잡기 좋은 스테인리스 조직 핀셋입니다. 날 끝의 톱니가 시료를 안정적으로 고정합니다.',
+   sp:[['길이','125 mm'],['재질','스테인리스'],['팁','1×2 톱니'],['멸균','오토클레이브 가능'],['포장','1개'],['용도','조직 파지']], badge:'direct'},
+  {id:'sakura-accu-edge', c:'patho', s:'블레이드/블레이드홀더', b:'SAKURA', m:'Accu-Edge', n:'Accu-Edge Microtome Blade', e:'Accu-Edge Microtome Blade',
+   u:'파라핀 조직 절편', d:'SAKURA Accu-Edge 시리즈의 마이크로톰 블레이드입니다. 일관된 절편 두께와 깨끗한 절단면을 제공합니다.',
+   sp:[['재질','스테인리스'],['유형','하이 프로파일'],['포장','50개 / 박스'],['적용','파라핀 절편'],['멸균','비멸균'],['호환','일반 로터리 마이크로톰']], badge:'direct'},
+  {id:'marienfeld-slide-glass', c:'patho', s:'슬라이드글라스/라벨러', b:'MARIENFELD', m:'76×26 mm', n:'Slide Glass 76×26 mm (100매)', e:'Slide Glass 76×26 mm',
+   u:'병리·현미경 표본 제작', d:'MARIENFELD의 투명 현미경용 슬라이드글라스입니다. 가장자리가 연마되어 있어 안전하고 커버글라스 접착이 고르게 됩니다.',
+   sp:[['크기','76×26 mm'],['두께','약 1 mm'],['재질','붕규산염 유리'],['가장자리','연마 처리'],['포장','100매 / 박스'],['용도','병리 · 현미경 표본']], badge:'direct', best:true},
+  {id:'matsunami-slide-glass', c:'patho', s:'슬라이드글라스/라벨러', b:'MATSUNAMI', m:'76×26 mm', n:'Slide Glass 76×26 mm (100매)', e:'Slide Glass 76×26 mm',
+   u:'현미경·병리 표본 제작', d:'MATSUNAMI의 고투명 슬라이드글라스입니다. 균일한 두께로 현미경 관찰 시 초점 흔들림이 적습니다.',
+   sp:[['크기','76×26 mm'],['두께','0.9–1.1 mm'],['재질','소다석회 유리'],['가장자리','컷 에지'],['포장','100매 / 박스'],['용도','현미경 관찰']], badge:'direct'},
+  {id:'tbs-slide-labeler', c:'patho', s:'슬라이드글라스/라벨러', b:'TBS', m:'ScanPrint', n:'Slide Labeler ScanPrint', e:'Slide Labeler ScanPrint',
+   u:'병리 슬라이드 라벨 인쇄', d:'TBS의 슬라이드 라벨러로, 바코드와 시료 정보를 슬라이드에 직접 인쇄합니다. 라벨지를 대체해 판독 오류를 줄입니다.',
+   sp:[['방식','레이저 인쇄'],['인쇄 내용','텍스트 · 바코드'],['속도','최대 120매 / 시간'],['전원','220V · 60Hz'],['소모품','전용 라벨 별매'],['용도','병리 슬라이드 식별']], badge:'seller', v:['220V'], f:['50Hz','60Hz']},
+  {id:'tbs-staining-rack', c:'patho', s:'염색자/랙', b:'TBS', m:'SHURStain Rack', n:'Slide Staining Rack (20매용)', e:'Slide Staining Rack 20 Slides',
+   u:'H&E·특수염색 슬라이드 처리', d:'20매 슬라이드를 한 번에 염색하고 세척할 수 있는 스테인리스 염색 랙입니다. 손잡이가 있어 이동이 편리합니다.',
+   sp:[['수용','20매'],['재질','스테인리스 · PP'],['길이','약 100 mm'],['멸균','오토클레이브 가능'],['포장','1개'],['용도','H&E · 특수염색']], badge:'seller'},
+  {id:'simport-cassette', c:'patho', s:'카세트/몰드', b:'SIMPORT', m:'M500', n:'Tissue Embedding Cassette (500개입)', e:'Tissue Embedding Cassette',
+   u:'조직 처리·포매용 카세트', d:'조직 탈수·투명·포매 과정에 사용하는 일회용 카세트입니다. 미세한 구멍으로 시약 투과가 원활합니다.',
+   sp:[['구성','별도 뚜껑 포함'],['재질','PP'],['구멍','0.5 mm 슬롯'],['포장','500개입'],['색상','화이트'],['용도','조직 처리 · 포매']], badge:'online'},
+  {id:'cellpath-cassette', c:'patho', s:'카세트/몰드', b:'CELLPATH', m:'Histosette II', n:'Histosette II Embedding Cassette (500개입)', e:'Histosette II Embedding Cassette',
+   u:'조직 처리·포매', d:'CELLPATH의 Histosette II 조직 카세트로, 뚜껑이 일체형으로 부착되어 있어 고정이 간편합니다. 석면이 없어 안전합니다.',
+   sp:[['형태','원피스 · 부착형 뚜껑'],['재질','아세탈 수지'],['포장','500개입'],['슬롯','미세 슬롯'],['색상','화이트'],['용도','조직 처리 · 포매']], badge:'direct'},
+  {id:'cellpath-foam-pad', c:'patho', s:'카세트/몰드', b:'CELLPATH', m:'Biopsy Pad', n:'Biopsy Foam Pad (100개입)', e:'Biopsy Foam Pad',
+   u:'소형 바이옵시 시료 고정', d:'바이옵시 카세트 안에서 작은 조직이 빠지지 않도록 고정하는 스펀지 패드입니다. 시약 투과가 원활합니다.',
+   sp:[['크기','약 20×25 mm'],['재질','의료용 폴리우레탄'],['포장','100개입'],['멸균','비멸균'],['용도','바이옵시 고정'],['특징','시약 투과 우수']], badge:'direct'},
+  {id:'sakura-cryomold', c:'patho', s:'카세트/몰드', b:'SAKURA', m:'Tissue-Tek Cryomold', n:'Tissue-Tek Cryomold (100개입)', e:'Tissue-Tek Cryomold',
+   u:'동결 조직 포매', d:'Tissue-Tek® 시리즈 냉동조직 포매용 몰드입니다. 극저온에서도 견고해 O.C.T. 컴파운드와 함께 사용합니다.',
+   sp:[['크기','25×20×5 mm'],['재질','PS'],['포장','100개입'],['내저온','−80 °C까지'],['용도','동결 포매'],['호환','O.C.T. Compound']], badge:'direct'},
+  {id:'leica-paraplast', c:'patho', s:'파라핀/OCT/크라이오스프레이', b:'LEICA', m:'Paraplast', n:'Paraplast Pellet (1 kg)', e:'Paraplast Pellet',
+   u:'조직 포매용 파라핀', d:'LEICA의 고순도 파라핀 펠릿입니다. 균일한 결정 구조로 절편 시 조직 지지력이 뛰어납니다.',
+   sp:[['형태','펠릿'],['용융점','56–57 °C'],['포장','1 kg / 박스'],['순도','정제 파라핀'],['용도','조직 포매'],['적용','로터리 마이크로톰']], badge:'direct', best:true},
+  {id:'leica-paraplast-plus', c:'patho', s:'파라핀/OCT/크라이오스프레이', b:'LEICA', m:'Paraplast Plus', n:'Paraplast Plus Tissue Embedding Medium (1 kg)', e:'Paraplast Plus Embedding Medium',
+   u:'조직 포매·절편', d:'파라핀에 정제된 폴리머를 첨가해 유연성과 절편성을 높인 포매용 파라핀입니다. 단단한 조직에도 잘 침투합니다.',
+   sp:[['형태','펠릿'],['용융점','56–57 °C'],['포장','1 kg / 박스'],['첨가제','정제 폴리머'],['용도','조직 포매'],['특징','높은 절편성']], badge:'direct'},
+  {id:'scigen-oct', c:'patho', s:'파라핀/OCT/크라이오스프레이', b:'SCIGEN', m:'Tissue-Plus O.C.T.', n:'O.C.T. Compound (118 mL)', e:'O.C.T. Compound',
+   u:'동결조직 임베딩·크라이오스태트 절편', d:'SCIGEN의 Tissue-Plus® O.C.T. 컴파운드입니다. −10 °C 이하에서 동결조직을 안정적으로 지지하며 절편 후 슬라이드에 잔류물을 남기지 않습니다.',
+   sp:[['용량','118 mL'],['동결 온도','−10 ~ −80 °C'],['수용성','예'],['포장','12병 / 케이스'],['용도','동결조직 임베딩'],['특징','슬라이드 잔류물 최소']], badge:'direct', img:'img/freezer.jpg'},
+  {id:'scigen-cryospray', c:'patho', s:'파라핀/OCT/크라이오스프레이', b:'SCIGEN', m:'CryoFreeze', n:'CryoFreeze Aerosol Spray (크라이오스프레이)', e:'CryoFreeze Aerosol Spray',
+   u:'동결조직 급속 냉각·동결', d:'동결조직과 시료를 급속 냉각하는 크라이오스프레이입니다. O.C.T. 컴파운드와 함께 사용하며 시료의 형태를 보존합니다.',
+   sp:[['용량','400 mL'],['냉각 온도','약 −50 °C'],['분사 방식','에어로졸'],['용도','동결조직 급속 냉각'],['포장','1개'],['주의','화기 근처 사용 금지']], badge:'direct', img:'img/freezer.jpg'},
+  {id:'korea-staining-jar', c:'patho', s:'염색자/랙', b:'고려에이스과학', m:'KE-SJ10', n:'Slide Staining Jar 10매용', e:'Slide Staining Jar 10 Slides',
+   u:'슬라이드 염색·세척·보관', d:'10매 슬라이드를 한 번에 담을 수 있는 유리 염색 항아리입니다. 뚜껑이 포함되어 시약 증발을 줄입니다.',
+   sp:[['수용','10매'],['재질','붕규산염 유리 · PP 뚜껑'],['용량','약 250 mL'],['크기','76×26 mm 슬라이드용'],['포장','1개'],['용도','염색 · 세척']], badge:'direct'},
+  {id:'labryday-slide-box', c:'patho', s:'슬라이드글라스/라벨러', b:'LABRYDAY', m:'HIP-1021B', n:'Slide Box 100매용', e:'Slide Box 100 Slides',
+   u:'슬라이드 정리·보관', d:'LABRYDAY의 100매용 슬라이드 보관함입니다. 내부 홈이 슬라이드를 한 장씩 분리해 보관하며 뚜껑이 밀폐됩니다.',
+   sp:[['수용','100매'],['재질','ABS · PS'],['크기','약 210×80×35 mm'],['색상','블루 · 화이트'],['포장','1개'],['용도','슬라이드 보관']], badge:'direct'},
+
+  /* ══════════ 안전·보호용품 (safety) ══════════ */
+  {id:'halyard-purple-nitrile', c:'safety', s:'니트릴 글러브', b:'HALYARD', m:'Purple Nitrile 100매', n:'Purple Nitrile Exam Gloves (100매)', e:'Purple Nitrile Exam Gloves',
+   u:'검사·시료 취급·오염 방지', d:'HALYARD의 대표 니트릴 검사용 글러브입니다. 보라색 니트릴 소재로 내화학성이 우수하고 무분말·텍스처 처리되어 그립감이 좋습니다.',
+   sp:[['재질','니트릴'],['분말','무분말'],['포장','100매 / 박스'],['사이즈','S / M / L / XL'],['커프','표준'],['용도','검사 · 실험']], badge:'direct', best:true},
+  {id:'halyard-sterling-nitrile', c:'safety', s:'니트릴 글러브', b:'HALYARD', m:'Sterling Nitrile', n:'Sterling Nitrile Gloves (100매)', e:'Sterling Nitrile Gloves',
+   u:'일반 실험·위생용 글러브', d:'경제적인 니트릴 글러브로 착용감이 부드럽고 내구성이 좋습니다. 무분말·비멸균 사양입니다.',
+   sp:[['재질','니트릴'],['분말','무분말'],['포장','100매 / 박스'],['사이즈','S / M / L'],['멸균','비멸균'],['용도','일반 실험 · 위생']], badge:'online'},
+  {id:'labryday-latex-gloves', c:'safety', s:'라텍스 글러브', b:'LABRYDAY', m:'HIP-LGHT', n:'Latex Gloves, Powder Free (100매)', e:'Latex Gloves Powder Free',
+   u:'일반 실험·세척·위생용', d:'LABRYDAY 라텍스 글러브(파우더프리)입니다. 부드러운 착용감과 우수한 신축성으로 일상적인 실험 작업에 적합합니다.',
+   sp:[['재질','천연 라텍스'],['분말','파우더프리'],['포장','100매 / 팩'],['사이즈','XS / S / M / L'],['두께','0.1 mm'],['멸균','비멸균']], badge:'direct', best:true},
+  {id:'vantor-latex-gloves', c:'safety', s:'라텍스 글러브', b:'Avantor(VWR)', m:'VWR Latex 100매', n:'VWR Latex Gloves, Powder Free (100매)', e:'VWR Latex Gloves Powder Free',
+   u:'실험·위생용', d:'Avantor(VWR)의 무분말 라텍스 글러브입니다. 부드러운 착용감으로 실험실·위생 현장에서 널리 사용됩니다.',
+   sp:[['재질','천연 라텍스'],['분말','무분말'],['포장','100매 / 박스'],['사이즈','S / M / L'],['두께','0.1 mm'],['멸균','비멸균']], badge:'online'},
+  {id:'etc-cleanroom-nitrile', c:'safety', s:'크린룸 글러브', b:'기타', m:'ISO Class 5', n:'Cleanroom Nitrile Gloves (ISO Class 5)', e:'Cleanroom Nitrile Gloves',
+   u:'클린룸·반도체·제약 청정 구역', d:'ISO Class 5(Class 100) 클린룸용 니트릴 글러브입니다. 세정 처리 후 이중 포장되어 오염 입자를 최소화합니다.',
+   sp:[['재질','니트릴'],['클린룸 등급','ISO Class 5'],['포장','100매 / 박스'],['세정','초음파 세정 처리'],['사이즈','S / M / L'],['멸균','비멸균']], badge:'online'},
+  {id:'etc-sticky-mat', c:'safety', s:'스티키매트', b:'기타', m:'24×36 in 30매', n:'Cleanroom Sticky Mat 24×36 in (30매)', e:'Cleanroom Sticky Mat',
+   u:'클린룸 입구·작업실 바닥 먼지 제거', d:'점착력이 있는 폴리에틸렌 시트 30장이 겹쳐진 스티키매트입니다. 오염된 시트를 벗겨내며 먼지 유입을 차단합니다.',
+   sp:[['크기','24×36 in (610×915 mm)'],['구성','30매 / 박스'],['소재','LDPE 점착층'],['점착','중점착'],['적용','클린룸 입구'],['포장','1박스']], badge:'online'},
+  {id:'sp-belart-goggles', c:'safety', s:'안전보호구', b:'SP BELART', m:'Scienceware Goggles', n:'Safety Goggles (간접 환기형)', e:'Safety Goggles Indirect Vent',
+   u:'화학물질·비말로부터 눈 보호', d:'SP BELART Scienceware® 안전 고글입니다. 간접 통풍 구조로 증기와 파편을 막고, 렌즈에 방청 처리가 되어 있습니다.',
+   sp:[['착용','고글형'],['환기','간접 통풍'],['렌즈','폴리카보네이트'],['내충격','ANSI Z87.1 기준'],['사이즈','프리 사이즈'],['포장','1개']], badge:'direct'},
+
+  /* ══════════ 바이오·생명과학 (bio) ══════════ */
+  {id:'marliju-1x-dpbs', c:'bio', s:'DPBS 버퍼', b:'MARLIJU', m:'MABuff 1X DPBS (+Ca & Mg)', n:'1X DPBS, Dulbecco’s PBS (+ Ca & Mg) Buffer 500 mL', e:'1X DPBS (+ Ca & Mg) 500 mL',
+   u:'세포 세척·희석·배양 보조', d:'Dulbecco’s PBS 조성의 1X DPBS 버퍼입니다. 칼슘과 마그네슘을 포함하며 세포 세척과 시료 희석에 사용합니다.',
+   sp:[['농도','1X'],['칼슘·마그네슘','포함 (+ Ca & Mg)'],['용량','500 mL'],['멸균','멸균'],['보관','2–8 °C'],['원산지','한국']], badge:'seller', best:true, img:'img/freezer.jpg'},
+  {id:'marliju-10x-dpbs', c:'bio', s:'DPBS 버퍼', b:'MARLIJU', m:'MABuff 10X DPBS (w/o Ca & Mg)', n:'10X DPBS, Dulbecco’s PBS (w/o Ca & Mg) Buffer 500 mL', e:'10X DPBS (w/o Ca & Mg) 500 mL',
+   u:'버퍼 희석·세포 세척', d:'칼슘·마그네슘이 없는 10X 농축 DPBS입니다. 희석해 1X로 사용하며 EDTA 처리 등에 적합합니다.',
+   sp:[['농도','10X'],['칼슘·마그네슘','무첨가 (w/o Ca & Mg)'],['용량','500 mL'],['멸균','멸균'],['보관','2–8 °C'],['원산지','한국']], badge:'seller', img:'img/freezer.jpg'},
+  {id:'marliju-tsb', c:'bio', s:'미생물 배지', b:'MARLIJU', m:'MABuff TSB 500 mL', n:'TSB 액체배지 (Tryptic Soy Broth) 500 mL', e:'Tryptic Soy Broth 500 mL',
+   u:'미생물 증식·일반 배양', d:'대두 카제인 소화물 기반의 TSB 액체배지입니다. 일반 세균과 진균의 증식에 널리 쓰이며 멸균 상태로 공급됩니다.',
+   sp:[['조성','Tryptic Soy Broth'],['용량','500 mL'],['멸균','멸균'],['보관','2–8 °C'],['용도','일반 미생물 배양'],['원산지','한국']], badge:'seller'},
+  {id:'microgiene-dpbs', c:'bio', s:'DPBS 버퍼', b:'MicroGiene', m:'MPBS90-20B', n:'멸균인산완충용액 (PBS) 90 mL × 20병', e:'Sterile PBS 90 mL × 20 Bottles',
+   u:'식품·환경 시료의 균질화·희석', d:'식품공전 멸균인산완충희석액입니다. 90 mL 병 포장으로 시료 균질화와 단계 희석에 바로 사용할 수 있습니다.',
+   sp:[['조성','인산완충용액 (PBS)'],['용량','90 mL × 20병'],['멸균','멸균'],['보관','상온 · 직사광선 회피'],['용도','시료 희석 · 균질화'],['원산지','한국']], badge:'seller', img:'img/freezer.jpg'},
+  {id:'microgiene-tsb', c:'bio', s:'미생물 배지', b:'MicroGiene', m:'MTSB-10', n:'TSB 액체배지 10 mL (20개입)', e:'Tryptic Soy Broth 10 mL',
+   u:'미생물 증식·증균 배양', d:'멸균된 TSB 액체배지 튜브입니다. 접종 후 증균 배양과 미생물 검사에 사용합니다.',
+   sp:[['조성','Tryptic Soy Broth'],['용량','10 mL × 20개'],['멸균','멸균'],['보관','2–8 °C'],['용도','증균 · 증식 배양'],['원산지','한국']], badge:'seller'},
+  {id:'medion-tsa', c:'bio', s:'미생물 배지', b:'MEDION', m:'MTSA-10', n:'Tryptic Soy Agar (TSA) 10 plate', e:'Tryptic Soy Agar (TSA) 10 Plate',
+   u:'일반 세균의 분리·배양·생균수 측정', d:'MEDION의 TSA 한천배지입니다. 10 plate 포장으로 일반 세균 배양 및 생균수 시험에 사용합니다.',
+   sp:[['조성','Tryptic Soy Agar'],['포장','10 plate'],['접종 방식','표면 · 혼합'],['보관','2–8 °C'],['유효기간','제조일로부터 3개월'],['원산지','한국']], badge:'seller'},
+  {id:'medion-tbx', c:'bio', s:'미생물 배지', b:'MEDION', m:'MTBX-10', n:'TBX Agar 10 plate', e:'TBX Agar 10 Plate',
+   u:'대장균·대장균군 확인', d:'TBX(Tryptone Bile X-glucuronide) 한천배지로, 대장균 집락이 청록색으로 나타나 쉽게 확인할 수 있습니다.',
+   sp:[['조성','TBX Agar'],['포장','10 plate'],['대상균','대장균 · 대장균군'],['집락 색상','청록색'],['보관','2–8 °C'],['원산지','한국']], badge:'seller'},
+  {id:'medion-bg-sulfa', c:'bio', s:'미생물 배지', b:'MEDION', m:'MBGS-10', n:'BG Sulfa Agar 10 plate', e:'BG Sulfa Agar 10 Plate',
+   u:'바실러스 세레우스 검출', d:'BG Sulfa 한천배지로, 식품 등에서 바실러스 세레우스의 선택 분리에 사용합니다.',
+   sp:[['조성','BG Sulfa Agar'],['포장','10 plate'],['대상균','Bacillus cereus'],['보관','2–8 °C'],['유효기간','제조일로부터 3개월'],['원산지','한국']], badge:'seller'},
+  {id:'kikkoman-yeast-extract', c:'bio', s:'배양/배지', b:'KIKKOMAN', m:'Yeast Extract 500 g', n:'Bacteriological Yeast Extract 500 g', e:'Bacteriological Yeast Extract 500 g',
+   u:'미생물 배지 원료·발효 배양', d:'KIKKOMAN의 미생물학용 효모엑기스 분말입니다. 발효 기술로 생산해 배지의 영양 성분이 풍부합니다.',
+   sp:[['형태','분말'],['용량','500 g'],['용도','미생물 배지 원료'],['보관','건조 · 냉암소'],['용해성','수용성'],['원산지','일본']], badge:'direct'},
+  {id:'solarbio-pbs', c:'bio', s:'DPBS 버퍼', b:'SolarBio', m:'PBS Powder 1 L', n:'PBS Buffer Powder (1 L용, 10개입)', e:'PBS Buffer Powder 1 L',
+   u:'버퍼 조제·시료 세척', d:'1 L 증류수에 녹여 사용하는 PBS 분말입니다. 조제가 간편하고 여러 실험에 활용할 수 있습니다.',
+   sp:[['형태','분말'],['조성','PBS (무칼슘·무마그네슘)'],['용량','1 L용 × 10포'],['pH','7.2–7.4'],['보관','실온 · 건조'],['원산지','중국']], badge:'online', img:'img/freezer.jpg'},
+  {id:'swabon-mswab', c:'bio', s:'미생물 배지', b:'SWABON', m:'MG-SSAL-10', n:'M-Swab Kit (Saline, 10개입)', e:'M-Swab Kit Saline 10 ea',
+   u:'표면·손 위생검사 시료 채취', d:'표면과 손의 미생물 검사용 멸균 스왑 키트입니다. 식염수(saline)가 포함되어 채취 즉시 검사에 사용할 수 있습니다.',
+   sp:[['구성','스왑 · 멸균 식염수'],['수량','10개입 / 팩'],['멸균','멸균'],['용도','표면 · 손 검사'],['보관','실온'],['원산지','한국']], badge:'seller'}
+];
+/* ───────────── 상태 · 저장 ───────────── */
+const LS = {
+  org:'lpreq_org', name:'lpreq_name', contact:'lpreq_contact', memo:'lpreq_memo',
+  last:'lpreq_last', hist:'lpreq_history'
+};
+const state = {
+  cat:'all', sub:'all', brand:'all', query:'', sort:'rec',
+  brandLetter:'ALL', brandSel:null,
+  cart:{}, detail:null, dqty:1, hero:0, heroTimer:null,
+  form:{org:'', name:'', contact:'', memo:''}
+};
+const BADGE_TXT = {online:'온라인전용', direct:'본사직송', seller:'입점사'};
+
+function loadState(){
+  try{ state.form.org = localStorage.getItem(LS.org) || ''; state.form.name = localStorage.getItem(LS.name) || ''; state.form.contact = localStorage.getItem(LS.contact) || ''; state.form.memo = localStorage.getItem(LS.memo) || ''; }catch(e){}
+  try{
+    for(let i=0;i<localStorage.length;i++){
+      const k = localStorage.key(i);
+      if(k && k.indexOf('lpq_')===0){
+        const id = k.slice(4);
+        if(!PRODUCTS.some(p=>p.id===id)) continue;
+        try{ const o = JSON.parse(localStorage.getItem(k)); if(o && o.qty) state.cart[id] = {qty:Math.max(1,parseInt(o.qty,10)||1), v:o.v||null, f:o.f||null}; }catch(e){}
+      }
+    }
+  }catch(e){}
+}
+function saveCartItem(id){
+  const it = state.cart[id];
+  try{
+    if(!it){ localStorage.removeItem('lpq_'+id); }
+    else{ localStorage.setItem('lpq_'+id, JSON.stringify(it)); }
+  }catch(e){}
+}
+function saveField(k, val){ try{ localStorage.setItem(k, val); }catch(e){} }
+
+/* ───────────── 유틸 ───────────── */
+const $ = (s, r=document)=>r.querySelector(s);
+const $$ = (s, r=document)=>Array.from(r.querySelectorAll(s));
+function esc(s){ return String(s).replace(/[&<>"']/g, m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m])); }
+function prodImg(p){
+  if(p.img) return p.img;
+  if(p.c==='supplies') return 'img/lab-supplies.jpg';
+  if(p.c==='equip'){
+    if(p.s==='원심분리기') return 'img/centrifuge.jpg';
+    if(p.s==='항온수조') return 'img/waterbath.jpg';
+    if(p.s==='UV램프') return 'img/bsc.jpg';
+    return 'img/incubator.jpg';
+  }
+  if(p.c==='patho'){
+    if(p.s==='파라핀/OCT/크라이오스프레이') return 'img/freezer.jpg';
+    return 'img/lab-supplies.jpg';
+  }
+  if(p.c==='safety') return 'img/lab-supplies.jpg';
+  if(p.c==='bio'){ return p.s==='DPBS 버퍼' ? 'img/freezer.jpg' : 'img/incubator.jpg'; }
+  return 'img/lab-supplies.jpg';
+}
+function subLabel(p){ return CAT[p.c].name + ' · ' + p.s; }
+function keySpecs(p){ return p.sp.slice(0,2).map(x=>x[1]).join(' · '); }
+function matchQuery(p, q){
+  const c = CAT[p.c];
+  const hay = (p.b+' '+p.m+' '+p.n+' '+p.e+' '+p.s+' '+p.u+' '+c.name+' '+c.en+' '+p.d+' '+(c.subs||[]).join(' ')+' '+p.sp.map(x=>x[0]+' '+x[1]).join(' ')).toLowerCase();
+  return q.toLowerCase().split(/\s+/).filter(Boolean).every(t=>hay.indexOf(t)>=0);
+}
+function cartCount(){ return Object.values(state.cart).reduce((a,b)=>a+(b.qty||0),0); }
+function cartIds(){ return Object.keys(state.cart).filter(id=>PRODUCTS.some(p=>p.id===id)); }
+function brandCount(name){ return PRODUCTS.filter(p=>p.b===name).length; }
+
+let toastTimer=null;
+function toast(msg, actLabel, actFn){
+  const t=$('#toast'); $('#toastMsg').textContent=msg;
+  const b=$('#toastAct');
+  if(actLabel){ b.hidden=false; b.textContent=actLabel; b.onclick=()=>{ t.hidden=true; if(actFn) actFn(); }; }
+  else { b.hidden=true; b.onclick=null; }
+  t.hidden=false; clearTimeout(toastTimer);
+  toastTimer=setTimeout(()=>{ t.hidden=true; }, 2800);
+}
+function scrollToId(id){
+  const el = document.getElementById(id);
+  if(el) el.scrollIntoView({behavior:'smooth', block:'start'});
+}
+
+/* ───────────── HERO ───────────── */
+function renderHero(){
+  const sl = $('#heroSlides'), tb = $('#heroTabs');
+  sl.innerHTML = HERO.map((h,i)=>`
+    <div class="hslide${i===state.hero?' active':''}" role="tabpanel" aria-label="${esc(h.ko)}">
+      <div class="hs-txt">
+        <span class="hs-kicker">${esc(CAT[h.cat].name)} · ${esc(CAT[h.cat].en)}</span>
+        <h2 class="hs-title"><span class="hen">${esc(h.en)}</span>${esc(h.ko)}</h2>
+        <p class="hs-sub">${esc(h.sub)}</p>
+        <div class="hs-chips">${h.chips.map(x=>`<span>${esc(x)}</span>`).join('')}</div>
+        <button class="hs-cta" type="button" data-herocat="${h.cat}">${esc(CAT[h.cat].name)} 보기 <svg class="ico" style="width:16px;height:16px" aria-hidden="true"><use href="#ic-arrow"/></svg></button>
+      </div>
+      <div class="hs-img"><img src="${h.img}" alt="${esc(h.alt)}" ${i===0?'':'loading="lazy"'}></div>
+    </div>`).join('');
+  tb.innerHTML = HERO.map((h,i)=>`<button class="htab${i===state.hero?' active':''}" type="button" role="tab" aria-selected="${i===state.hero}" data-hero="${i}"><span class="dot"></span>${esc(CAT[h.cat].name)}</button>`).join('');
+}
+function goHero(i, reset=true){
+  state.hero = ((i % HERO.length) + HERO.length) % HERO.length;
+  renderHero();
+  if(reset) startHeroTimer();
+}
+function startHeroTimer(){
+  clearInterval(state.heroTimer);
+  state.heroTimer = setInterval(()=>{ goHero(state.hero + 1, false); }, 6500);
+}
+
+/* ───────────── 5대 카테고리 · 메가패널 ───────────── */
+function renderCatCards(){
+  $('#catGrid').innerHTML = CATS.map(c=>{
+    const n = PRODUCTS.filter(p=>p.c===c.id).length;
+    return `<article class="cat-card">
+      <button class="cc-top" type="button" data-gocate="${c.id}" aria-label="${esc(c.name)} 전체 보기">
+        <span class="cc-img"><img src="${c.img}" alt="${esc(c.name)}" loading="lazy"><span class="cc-count">${n}개 품목</span></span>
+        <span class="cc-body"><span class="cc-en">${esc(c.en)}</span><span class="cc-title">${esc(c.name)}</span><span class="cc-desc">${esc(c.desc)}</span></span>
+      </button>
+      <div class="cc-body" style="padding-top:0">
+        <div class="cc-subs">${c.subs.map(s=>`<button type="button" data-gosub="${c.id}|${esc(s)}">${esc(s)}</button>`).join('')}</div>
+      </div>
+    </article>`;
+  }).join('');
+}
+function renderMega(){
+  $('#megaIn').innerHTML = CATS.map(c=>`
+    <div class="mega-col">
+      <h4><button type="button" data-gocate="${c.id}">${esc(c.name)}</button></h4>
+      <ul>${c.subs.map(s=>`<li><button type="button" data-gosub="${c.id}|${esc(s)}">${esc(s)}</button></li>`).join('')}</ul>
+    </div>`).join('');
+}
+
+/* ───────────── 상품 카드 ───────────── */
+function badgeHtml(p){
+  if(!p.badge) return '';
+  return `<span class="tbadge t-${p.badge}">${BADGE_TXT[p.badge]}</span>`;
+}
+function cardHtml(p){
+  const c = CAT[p.c];
+  return `<article class="pcard" data-open="${p.id}" tabindex="0" role="button" aria-label="${esc(p.n)} 상세 사양 보기">
+    <div class="pimg">
+      <img src="${prodImg(p)}" alt="${esc(p.n)}" loading="lazy">
+      ${badgeHtml(p)}
+      <span class="cmark" aria-hidden="true"><svg class="ico"><use href="#${c.ico}"/></svg></span>
+    </div>
+    <div class="pbody">
+      <span class="bbadge">[${esc(p.b)}]</span>
+      <h3 class="pname">${esc(p.n)}</h3>
+      <div class="pen">${esc(p.e)}</div>
+      <div class="pspec">${esc(keySpecs(p))}</div>
+      <div class="pfoot">
+        <button class="pbtn" type="button" data-open="${p.id}">상세 사양</button>
+        <button class="pbtn padd" type="button" data-add="${p.id}">견적함 담기</button>
+      </div>
+    </div>
+  </article>`;
+}
+function renderBest(){
+  $('#bestGrid').innerHTML = PRODUCTS.filter(p=>p.best).map(cardHtml).join('');
+}
+
+/* ───────────── 브랜드관 ───────────── */
+function renderBrandIndex(){
+  $('#brandIndex').innerHTML = LETTERS.map(L=>{
+    const n = L==='ALL' ? BRANDS.length : BRANDS.filter(b=>b.letter===L).length;
+    const dis = n===0 ? ' disabled' : '';
+    return `<button type="button" role="tab" aria-selected="${state.brandLetter===L}" class="${state.brandLetter===L?'active':''}" data-letter="${L}"${dis}>${L}</button>`;
+  }).join('');
+}
+function renderBrandGrid(){
+  const list = BRANDS.filter(b=>state.brandLetter==='ALL' || b.letter===state.brandLetter);
+  $('#brandGrid').innerHTML = list.map(b=>`
+    <button type="button" class="bcard${state.brandSel===b.name?' active':''}" data-brand="${esc(b.name)}" aria-pressed="${state.brandSel===b.name}">
+      <span class="bn"><span class="bname">${esc(b.name)}</span></span>
+      <span class="bo">${esc(b.origin)}</span>
+      <span class="bf">${esc(b.focus)}</span>
+      <span class="bcnt">${brandCount(b.name)}개 품목</span>
+    </button>`).join('');
+}
+function renderBrandDetail(){
+  const box = $('#brandDetail');
+  if(!state.brandSel){ box.hidden = true; return; }
+  const b = BRAND[state.brandSel];
+  const list = PRODUCTS.filter(p=>p.b===b.name);
+  $('#bdName').textContent = b.name;
+  $('#bdOrigin').textContent = '원산지 · ' + b.origin;
+  $('#bdFocus').textContent = b.focus;
+  $('#bdCount').textContent = '제품 ' + list.length + '개';
+  $('#bdIntro').textContent = b.intro;
+  $('#bdGrid').innerHTML = list.map(cardHtml).join('');
+  box.hidden = false;
+}
+function refreshBrands(){
+  renderBrandIndex();
+  renderBrandGrid();
+  renderBrandDetail();
+}
+
+/* ───────────── 카탈로그 ───────────── */
+function populateBrandSelect(){
+  $('#fBrand').innerHTML = `<option value="all">전체 브랜드 (${BRANDS.length})</option>` +
+    BRANDS.map(b=>`<option value="${esc(b.name)}">${esc(b.name)} (${brandCount(b.name)})</option>`).join('');
+}
+function filteredProducts(){
+  const q = state.query.trim();
+  let list = PRODUCTS.filter(p=>{
+    if(state.cat!=='all' && p.c!==state.cat) return false;
+    if(state.sub!=='all' && p.s!==state.sub) return false;
+    if(state.brand!=='all' && p.b!==state.brand) return false;
+    if(q && !matchQuery(p,q)) return false;
+    return true;
+  });
+  if(state.sort==='name') list = list.slice().sort((a,b)=>a.n.localeCompare(b.n,'ko'));
+  else if(state.sort==='brand') list = list.slice().sort((a,b)=>a.b.localeCompare(b.b,'en') || a.n.localeCompare(b.n,'ko'));
+  else if(state.sort==='new') list = list.slice().reverse();
+  else list = list.slice().sort((a,b)=>(b.best?1:0)-(a.best?1:0));
+  return list;
+}
+function renderCatTabs(){
+  const all = [{id:'all', name:'전체'}, ...CATS];
+  $('#catTabs').innerHTML = all.map(c=>{
+    const n = c.id==='all' ? PRODUCTS.length : PRODUCTS.filter(p=>p.c===c.id).length;
+    return `<button type="button" role="tab" aria-selected="${state.cat===c.id}" class="ctab${state.cat===c.id?' active':''}" data-cat="${c.id}">${esc(c.name)} <span class="cnt">${n}</span></button>`;
+  }).join('');
+}
+function renderSubChips(){
+  const el = $('#subChips');
+  if(state.cat==='all'){ el.hidden = true; el.innerHTML = ''; return; }
+  const c = CAT[state.cat];
+  el.hidden = false;
+  el.innerHTML = [{id:'all', label:'전체'}, ...c.subs.map(s=>({id:s, label:s}))].map(s=>`<button type="button" class="subchip${state.sub===s.id?' active':''}" data-sub="${esc(s.id)}">${esc(s.label)}</button>`).join('');
+}
+function renderCatalogAll(){
+  renderCatTabs();
+  renderSubChips();
+  $('#fBrand').value = state.brand;
+  const list = filteredProducts();
+  $('#productGrid').innerHTML = list.map(cardHtml).join('');
+  $('#emptyState').classList.toggle('show', list.length===0);
+  const bits=[];
+  if(state.cat!=='all') bits.push(CAT[state.cat].name + (state.sub!=='all' ? ' · ' + state.sub : ''));
+  if(state.brand!=='all') bits.push('['+state.brand+']');
+  if(state.query.trim()) bits.push('검색어 ‘'+state.query.trim()+'’');
+  $('#resultNote').innerHTML = '총 <b>'+list.length+'</b>개 품목' + (bits.length ? ' · ' + esc(bits.join(' / ')) : '');
+}
+function selectCategory(cat, sub){
+  state.cat = cat || 'all';
+  state.sub = sub || 'all';
+  state.brand = 'all';
+  state.query = '';
+  state.sort = 'rec';
+  const si = $('#searchInput'); if(si) si.value = '';
+  const sc = $('#searchClear'); if(sc) sc.classList.remove('show');
+  const sr = $('#searchResults'); if(sr) sr.hidden = true;
+  const fs = $('#fSort'); if(fs) fs.value = 'rec';
+  renderCatalogAll();
+  scrollToId('catalog');
+}
+function showAllCatalog(){
+  state.cat='all'; state.sub='all'; state.brand='all'; state.query=''; state.sort='rec';
+  $('#searchInput').value=''; $('#searchClear').classList.remove('show'); $('#fSort').value='rec';
+  renderCatalogAll();
+  scrollToId('catalog');
+}
+function resetFilters(){
+  state.cat='all'; state.sub='all'; state.brand='all'; state.query=''; state.sort='rec';
+  $('#searchInput').value=''; $('#searchClear').classList.remove('show'); $('#fSort').value='rec';
+  renderCatalogAll();
+}
+
+/* ───────────── 검색 ───────────── */
+function showSearchResults(q){
+  const box = $('#searchResults');
+  const query = q.trim();
+  if(!query){ box.hidden = true; box.innerHTML = ''; return; }
+  const list = PRODUCTS.filter(p=>matchQuery(p, query));
+  if(!list.length){
+    box.hidden = false;
+    box.innerHTML = `<div class="sr-empty">‘${esc(query)}’에 해당하는 품목이 없습니다. 브랜드명 · 제품명 · 규격으로 다시 검색해 보세요.</div>`;
+    return;
+  }
+  box.hidden = false;
+  box.innerHTML = `<div class="sr-head"><span>검색 결과 ${list.length}건</span><button type="button" data-searchall="1">전체 결과 보기</button></div>` +
+    list.slice(0,8).map(p=>`
+      <button type="button" class="sr-item" data-open="${p.id}">
+        <img src="${prodImg(p)}" alt="">
+        <span class="sri-txt">
+          <span class="sri-name">${esc(p.n)}</span>
+          <span class="sri-sub"><span class="bbadge" style="font-size:9.5px;padding:2px 5px;margin-right:4px">[${esc(p.b)}]</span>${esc(p.s)} · ${esc(keySpecs(p))}</span>
+        </span>
+      </button>`).join('');
+}
+function applySearch(){
+  const q = $('#searchInput').value.trim();
+  state.query = q;
+  state.cat = 'all'; state.sub = 'all'; state.brand = 'all'; state.sort = 'rec';
+  $('#fSort').value = 'rec';
+  $('#searchResults').hidden = true;
+  renderCatalogAll();
+  scrollToId('catalog');
+}
+
+/* ───────────── 상세 모달 ───────────── */
+let lastFocus = null;
+function openOverlay(el){
+  lastFocus = document.activeElement;
+  el.hidden = false;
+  document.body.style.overflow = 'hidden';
+}
+function closeOverlay(el){
+  el.hidden = true;
+  document.body.style.overflow = '';
+  if(el.id === 'detailOverlay') state.detail = null;
+  if(lastFocus && lastFocus.focus){ try{ lastFocus.focus({preventScroll:true}); }catch(e){} }
+  lastFocus = null;
+}
+function openDetail(id){
+  const p = PRODUCTS.find(x=>x.id===id);
+  if(!p) return;
+  state.detail = p;
+  state.dqty = 1;
+  const c = CAT[p.c];
+  const b = BRAND[p.b];
+  $('#dImg').src = prodImg(p);
+  $('#dImg').alt = p.n;
+  $('#dBrand').textContent = '[' + p.b + ']' + (b ? ' · ' + b.origin : '');
+  $('#dCat').textContent = c.name + ' · ' + p.s;
+  $('#dModel').textContent = '모델 · ' + p.m;
+  $('#dTitle').textContent = p.n;
+  $('#dEn').textContent = p.e;
+  $('#dDesc').textContent = p.d;
+  $('#dUse').textContent = p.u;
+  $('#dSpecs').innerHTML = p.sp.map(x=>`<tr><th>${esc(x[0])}</th><td>${esc(x[1])}</td></tr>`).join('');
+  const optWrap = $('#dOptWrap');
+  if(p.v && p.v.length){
+    optWrap.hidden = false;
+    $('#dVolt').innerHTML = p.v.map(v=>`<option value="${esc(v)}">${esc(v)}</option>`).join('');
+    $('#dFreq').innerHTML = (p.f && p.f.length ? p.f : ['60Hz']).map(f=>`<option value="${esc(f)}">${esc(f)}</option>`).join('');
+    const saved = state.cart[p.id];
+    if(saved && saved.v && p.v.indexOf(saved.v)>=0) $('#dVolt').value = saved.v;
+    if(saved && saved.f && p.f && p.f.indexOf(saved.f)>=0) $('#dFreq').value = saved.f;
+  } else {
+    optWrap.hidden = true;
+  }
+  const origin = b ? b.origin : '';
+  $('#dBadges').innerHTML = `<span class="b-on">${esc(BADGE_TXT[p.badge] || '견적 품목')}</span><span>브랜드 [${esc(p.b)}]</span><span>원산지 ${esc(origin)}</span><span>규격·사양 확인 후 견적</span>`;
+  $('#dQty').textContent = state.dqty;
+  openOverlay($('#detailOverlay'));
+  const add = $('#dAdd'); if(add) add.focus({preventScroll:true});
+}
+function detailQty(delta){
+  state.dqty = Math.max(1, Math.min(999, state.dqty + delta));
+  $('#dQty').textContent = state.dqty;
+}
+
+/* ───────────── 견적함 ───────────── */
+function addToCart(id, qty, v, f){
+  const p = PRODUCTS.find(x=>x.id===id);
+  if(!p) return;
+  const cur = state.cart[id];
+  const q = (cur ? cur.qty : 0) + (qty || 1);
+  state.cart[id] = {qty: Math.max(1, q), v: v || (cur && cur.v) || null, f: f || (cur && cur.f) || null};
+  saveCartItem(id);
+  updateCartUI();
+  toast(`[${p.b}] ${p.n} · 견적함에 담았습니다`, '견적함 보기', ()=>openQuote());
+}
+function updateCartUI(){
+  const c = cartCount();
+  $('#cartCount').textContent = c;
+  $('#fbCnt').textContent = c;
+}
+function captureForm(){
+  const o = $('#qOrg'), n = $('#qName'), c = $('#qContact'), m = $('#qMemo');
+  if(o) state.form.org = o.value;
+  if(n) state.form.name = n.value;
+  if(c) state.form.contact = c.value;
+  if(m) state.form.memo = m.value;
+}
+function renderQuote(){
+  const ids = cartIds();
+  const count = cartCount();
+  $('#qSub').textContent = count ? (ids.length + '개 품목 · 총 ' + count + '개 수량') : '담긴 제품이 없습니다';
+  const body = $('#qBody'), foot = $('#qFoot');
+  if(!ids.length){
+    body.innerHTML = `<div class="q-empty"><p>아직 견적함에 담긴 제품이 없습니다.<br>상품 카드의 ‘견적함 담기’를 눌러 품목을 담아 보세요.</p><button class="btn btn-primary" type="button" data-closequote="1">상품 둘러보기</button></div>`;
+    foot.innerHTML = '';
+    return;
+  }
+  body.innerHTML = `<div class="q-items">${ids.map(id=>{
+      const p = PRODUCTS.find(x=>x.id===id), it = state.cart[id];
+      return `<div class="q-item">
+        <img src="${prodImg(p)}" alt="">
+        <div class="qi-main">
+          <span class="bbadge">[${esc(p.b)}]</span>
+          <div class="qi-name">${esc(p.n)}</div>
+          <div class="qi-meta">${esc(p.s)} · ${esc(p.m)}${it.v ? ' · ' + esc(it.v) : ''}${it.f ? ' / ' + esc(it.f) : ''}</div>
+          <div class="qi-row">
+            <div class="qqty"><button type="button" data-qminus="${id}" aria-label="수량 줄이기">−</button><span>${it.qty}</span><button type="button" data-qplus="${id}" aria-label="수량 늘리기">+</button></div>
+            <button class="qdel" type="button" data-qdel="${id}" aria-label="견적함에서 빼기"><svg class="ico" aria-hidden="true"><use href="#ic-trash"/></svg></button>
+          </div>
+        </div>
+      </div>`;
+    }).join('')}</div>
+    <div class="q-form" id="qForm">
+      <h3>견적 요청 정보</h3>
+      <label>기관·회사명 <span class="req">*</span><input id="qOrg" type="text" autocomplete="organization" placeholder="예: ○○대학교 실험실" value="${esc(state.form.org)}"></label>
+      <label>담당자명 <input id="qName" type="text" autocomplete="name" placeholder="예: 홍길동" value="${esc(state.form.name)}"></label>
+      <label>연락처(전화·이메일) <span class="req">*</span><input id="qContact" type="text" autocomplete="tel" placeholder="예: 010-0000-0000 / name@org.kr" value="${esc(state.form.contact)}"></label>
+      <label>요청사항 <textarea id="qMemo" placeholder="수량·납기·규격 옵션 등 요청사항을 적어 주세요.">${esc(state.form.memo)}</textarea></label>
+      <div class="q-err" id="qErr" role="alert"></div>
+      <p class="q-hint">입력한 기관명·연락처는 이 화면에만 저장되며, 접수 후 담당자가 영업일 기준 1일 이내에 회신드립니다.</p>
+    </div>`;
+  foot.innerHTML = `<button class="btn btn-primary" type="button" id="qSubmit">견적 요청 접수 (${count}개)</button>
+    <a class="btn btn-ghost" href="prompt:랩프라우드 견적함에 담은 제품으로 견적 문의하고 싶어요. 저장된 견적함과 요청사항을 확인해서 견적 요청서를 정리해 주세요.">채팅으로 견적 문의 전달</a>`;
+}
+function openQuote(){
+  captureForm();
+  $('#detailOverlay').hidden = true;
+  state.detail = null;
+  renderQuote();
+  openOverlay($('#quoteOverlay'));
+  const closeBtn = $('#qClose'); if(closeBtn) closeBtn.focus({preventScroll:true});
+}
+function submitQuote(){
+  const ids = cartIds();
+  if(!ids.length) return;
+  captureForm();
+  const org = state.form.org.trim(), contact = state.form.contact.trim();
+  const err = $('#qErr');
+  if(!org || !contact){
+    if(err) err.textContent = '기관·회사명과 연락처를 입력해 주세요.';
+    const t = (!org ? $('#qOrg') : $('#qContact'));
+    if(t) t.focus();
+    return;
+  }
+  saveField(LS.org, org);
+  saveField(LS.name, state.form.name.trim());
+  saveField(LS.contact, contact);
+  saveField(LS.memo, state.form.memo.trim());
+  const now = new Date();
+  const pad = n=>String(n).padStart(2,'0');
+  const no = 'LP-' + now.getFullYear() + pad(now.getMonth()+1) + pad(now.getDate()) + '-' + String(Math.floor(1000 + Math.random()*9000));
+  const lines = ids.map(id=>{
+    const p = PRODUCTS.find(x=>x.id===id), it = state.cart[id];
+    return {id, b:p.b, n:p.n, m:p.m, s:p.s, qty:it.qty, v:it.v||null, f:it.f||null};
+  });
+  let hist = [];
+  try{ hist = JSON.parse(localStorage.getItem(LS.hist) || '[]'); }catch(e){}
+  if(!Array.isArray(hist)) hist = [];
+  hist.unshift({no, at:now.toISOString(), org, name:state.form.name.trim(), contact, memo:state.form.memo.trim(), items:lines});
+  hist = hist.slice(0, 10);
+  try{ localStorage.setItem(LS.hist, JSON.stringify(hist)); }catch(e){}
+  saveField(LS.last, no);
+  renderReceipt({no, org, name:state.form.name.trim(), contact, memo:state.form.memo.trim(), items:lines});
+}
+function renderReceipt(r){
+  $('#qSub').textContent = '견적 요청 접수 완료 · ' + r.no;
+  $('#qBody').innerHTML = `<div class="receipt">
+    <div class="rc-top">
+      <div class="ic"><svg class="ico" style="width:22px;height:22px" aria-hidden="true"><use href="#ic-check"/></svg></div>
+      <h3>견적 요청이 접수되었습니다</h3>
+      <p>담당자가 영업일 기준 1일 이내에 회신드립니다.</p>
+      <div class="rc-no">${esc(r.no)}</div>
+    </div>
+    <div class="rc-list">
+      <div><span>기관·회사명</span><span>${esc(r.org)}</span></div>
+      <div><span>담당자</span><span>${esc(r.name || '-')}</span></div>
+      <div><span>연락처</span><span>${esc(r.contact)}</span></div>
+      <div><span>품목 · 수량</span><span>${r.items.length}개 품목 · ${r.items.reduce((a,b)=>a+b.qty,0)}개</span></div>
+    </div>
+    <div class="rc-list">${r.items.map(it=>`<div><span>[${esc(it.b)}] ${esc(it.n)} × ${it.qty}</span><span>${esc(it.m)}</span></div>`).join('')}</div>
+    ${r.memo ? `<div class="q-hint">요청사항: ${esc(r.memo)}</div>` : ''}
+  </div>`;
+  $('#qFoot').innerHTML = `<a class="btn btn-primary" href="prompt:랩프라우드 견적 요청(${esc(r.no)})을 채팅으로 전달할게요. 견적함과 요청사항을 확인해서 견적 요청서를 정리해 주세요.">채팅으로 견적 요청 전달</a>
+    <button class="btn btn-ghost" type="button" id="qDone">닫기</button>`;
+}
+function changeCartQty(id, delta){
+  const it = state.cart[id];
+  if(!it) return;
+  const q = it.qty + delta;
+  if(q <= 0){ delete state.cart[id]; }
+  else { it.qty = q; }
+  saveCartItem(id);
+  updateCartUI();
+  renderQuote();
+}
+
+/* ───────────── 이벤트 ───────────── */
+function toggleMega(force){
+  const panel = $('#megaPanel'), btn = $('#megaBtn');
+  const open = force !== undefined ? force : panel.hidden;
+  panel.hidden = !open;
+  btn.setAttribute('aria-expanded', String(open));
+}
+
+document.addEventListener('click', (e)=>{
+  const t = e.target;
+  if(!(t instanceof Element)) return;
+
+  // 1) 견적함 담기 (카드 내부)
+  const addBtn = t.closest('[data-add]');
+  if(addBtn){ e.preventDefault(); e.stopPropagation(); addToCart(addBtn.getAttribute('data-add'), 1, null, null); return; }
+
+  // 2) 상세 열기 (카드·버튼·검색결과)
+  const openEl = t.closest('[data-open]');
+  if(openEl && !t.closest('#quoteOverlay')){
+    openDetail(openEl.getAttribute('data-open'));
+    $('#searchResults').hidden = true;
+    return;
+  }
+
+  // 3) 히어로
+  const heroTab = t.closest('[data-hero]');
+  if(heroTab){ goHero(parseInt(heroTab.getAttribute('data-hero'),10) || 0, true); return; }
+  const heroCat = t.closest('[data-herocat]');
+  if(heroCat){ selectCategory(heroCat.getAttribute('data-herocat'), 'all'); return; }
+
+  // 4) 카테고리 이동
+  const goCat = t.closest('[data-gocate]');
+  if(goCat){ toggleMega(false); selectCategory(goCat.getAttribute('data-gocate'), 'all'); return; }
+  const goSub = t.closest('[data-gosub]');
+  if(goSub){
+    const v = goSub.getAttribute('data-gosub') || '';
+    const i = v.indexOf('|');
+    toggleMega(false);
+    selectCategory(i>=0 ? v.slice(0,i) : v, i>=0 ? v.slice(i+1) : 'all');
+    return;
+  }
+
+  // 5) 브랜드관
+  const letterBtn = t.closest('[data-letter]');
+  if(letterBtn && !letterBtn.disabled){ state.brandLetter = letterBtn.getAttribute('data-letter'); renderBrandIndex(); renderBrandGrid(); return; }
+  const brandBtn = t.closest('[data-brand]');
+  if(brandBtn){
+    const name = brandBtn.getAttribute('data-brand');
+    state.brandSel = (state.brandSel === name) ? null : name;
+    renderBrandGrid();
+    renderBrandDetail();
+    const box = $('#brandDetail');
+    if(state.brandSel && !box.hidden) box.scrollIntoView({behavior:'smooth', block:'nearest'});
+    return;
+  }
+
+  // 6) 카탈로그 필터
+  const catBtn = t.closest('[data-cat]');
+  if(catBtn){ state.cat = catBtn.getAttribute('data-cat'); state.sub = 'all'; renderCatalogAll(); return; }
+  const subBtn = t.closest('[data-sub]');
+  if(subBtn){ state.sub = subBtn.getAttribute('data-sub'); renderCatalogAll(); return; }
+  const searchAll = t.closest('[data-searchall]');
+  if(searchAll){ applySearch(); return; }
+
+  // 7) 견적함 조작
+  const qminus = t.closest('[data-qminus]');
+  if(qminus){ changeCartQty(qminus.getAttribute('data-qminus'), -1); return; }
+  const qplus = t.closest('[data-qplus]');
+  if(qplus){ changeCartQty(qplus.getAttribute('data-qplus'), 1); return; }
+  const qdel = t.closest('[data-qdel]');
+  if(qdel){ const id = qdel.getAttribute('data-qdel'); delete state.cart[id]; saveCartItem(id); updateCartUI(); renderQuote(); return; }
+  const closeQ = t.closest('[data-closequote]');
+  if(closeQ){ closeOverlay($('#quoteOverlay')); scrollToId('catalog'); return; }
+
+  // 8) 닫기/토글 버튼
+  if(t.closest('#dClose')){ closeOverlay($('#detailOverlay')); return; }
+  if(t.closest('#qClose')){ closeOverlay($('#quoteOverlay')); return; }
+  if(t.closest('#qDone')){ closeOverlay($('#quoteOverlay')); return; }
+  if(t.closest('#megaBtn')){ toggleMega(); return; }
+  if(t.closest('#qSubmit')){ submitQuote(); return; }
+  if(t.closest('#dMinus')){ detailQty(-1); return; }
+  if(t.closest('#dPlus')){ detailQty(1); return; }
+  if(t.closest('#dAdd')){
+    if(state.detail){
+      const p = state.detail;
+      const v = (p.v && p.v.length) ? $('#dVolt').value : null;
+      const f = (p.v && p.v.length) ? $('#dFreq').value : null;
+      addToCart(p.id, state.dqty, v, f);
+      closeOverlay($('#detailOverlay'));
+    }
+    return;
+  }
+  const qOpen = t.closest('#hdrQuote, #fbQuote, #footQuote, #csQuote');
+  if(qOpen){ openQuote(); return; }
+  if(t.closest('#bestMore')){ showAllCatalog(); return; }
+  if(t.closest('#filterReset') || t.closest('#emptyReset')){ resetFilters(); return; }
+  if(t.closest('#bdClose')){ state.brandSel = null; renderBrandGrid(); renderBrandDetail(); return; }
+  if(t.closest('#bdCatalog')){ if(state.brandSel){ const bn = state.brandSel; state.cat='all'; state.sub='all'; state.query=''; state.sort='rec'; state.brand = bn; $('#searchInput').value=''; $('#fSort').value='rec'; renderCatalogAll(); scrollToId('catalog'); } return; }
+
+  // 9) 내비 active 표시
+  const navLink = t.closest('.nav-link');
+  if(navLink){ $$('.nav-link').forEach(a=>a.classList.remove('active')); navLink.classList.add('active'); toggleMega(false); return; }
+
+  // 10) 바깥 클릭 시 닫기
+  if(!t.closest('.search')){ $('#searchResults').hidden = true; }
+  if(!t.closest('.mega') && !t.closest('#megaBtn')) toggleMega(false);
+  if(t.classList && t.classList.contains('overlay')) closeOverlay(t);
+});
+
+document.addEventListener('input', (e)=>{
+  const t = e.target;
+  if(t.id === 'searchInput'){
+    const has = t.value.trim().length > 0;
+    $('#searchClear').classList.toggle('show', has);
+    showSearchResults(t.value);
+  } else if(t.id === 'qOrg'){ state.form.org = t.value; }
+  else if(t.id === 'qName'){ state.form.name = t.value; }
+  else if(t.id === 'qContact'){ state.form.contact = t.value; }
+  else if(t.id === 'qMemo'){ state.form.memo = t.value; }
+});
+
+document.addEventListener('keydown', (e)=>{
+  if(e.key === 'Escape'){
+    if(!$('#detailOverlay').hidden){ closeOverlay($('#detailOverlay')); return; }
+    if(!$('#quoteOverlay').hidden){ closeOverlay($('#quoteOverlay')); return; }
+    if(!$('#searchResults').hidden){ $('#searchResults').hidden = true; return; }
+    toggleMega(false);
+    return;
+  }
+  if(e.key === 'Enter'){
+    if(e.target && e.target.id === 'searchInput'){ e.preventDefault(); applySearch(); return; }
+  }
+  if((e.key === 'Enter' || e.key === ' ') && e.target && e.target.matches && e.target.matches('.pcard[data-open]')){
+    e.preventDefault();
+    openDetail(e.target.getAttribute('data-open'));
+  }
+});
+
+/* ───────────── 초기화 ───────────── */
+function init(){
+  loadState();
+  renderHero();
+  startHeroTimer();
+  renderCatCards();
+  renderMega();
+  renderBest();
+  refreshBrands();
+  populateBrandSelect();
+  renderCatalogAll();
+  updateCartUI();
+
+  $('#searchGo').addEventListener('click', applySearch);
+  $('#searchClear').addEventListener('click', ()=>{
+    const inp = $('#searchInput'); inp.value=''; $('#searchClear').classList.remove('show'); $('#searchResults').hidden = true; inp.focus();
+  });
+  $('#searchInput').addEventListener('focus', ()=>{ if($('#searchInput').value.trim()) showSearchResults($('#searchInput').value); });
+  $('#fBrand').addEventListener('change', (e)=>{ state.brand = e.target.value; renderCatalogAll(); });
+  $('#fSort').addEventListener('change', (e)=>{ state.sort = e.target.value; renderCatalogAll(); });
+
+}
+init();
+</script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+# 랩프라우드 labproud — 정적 쇼핑몰 (Vercel 배포용)
+
+실험실 소모품·장비·병리·진단·안전·보호용품·바이오 품목을 **42개 브랜드**와 **5대 카테고리**로 구분한 견적 전용 정적 카탈로그입니다.  
+외부 CDN·외부 URL·빌드 도구가 전혀 없는 순수 정적 사이트(HTML 1장 + 이미지 8장)로, Vercel에 그대로 올리면 바로 배포됩니다.
+
+## 파일 구성
+
+| 파일 | 설명 |
+|---|---|
+| `index.html` | 미니앱과 동일한 완성본 (42개 브랜드 · 85개 품목 · 검색 · 브랜드관 · 견적함 · 상세 사양 모달) |
+| `img/` | 상품·카테고리용 스튜디오 이미지 8장 (`bsc.jpg`, `centrifuge.jpg`, `freezer.jpg`, `hero-autoclave.jpg`, `incubator.jpg`, `lab-supplies.jpg`, `ultrasonic.jpg`, `waterbath.jpg`) |
+| `vercel.json` | 정적 라우팅(`cleanUrls`, `trailingSlash: false`), 보안 헤더, 캐시 헤더 |
+| `package.json` | 프로젝트 메타데이터 (`labproud-shop`) |
+| `README.md` | 이 문서 |
+
+## 동작 방식
+
+- **가격·할인·적립·마일리지 표기 없음**: 모든 품목은 규격·용량·포장단위와 상세 사양만 표시하고 `견적함 담기 → 견적 요청 접수 / 채팅으로 견적 문의` 흐름으로 안내합니다.
+- **저장 값**: 견적함(`lpq_<제품ID>`)과 최근 입력한 견적 요청 정보(`lpreq_*`)는 브라우저 `localStorage`에만 저장되는 순수 정적 웹 규격입니다. 서버·백엔드가 없습니다.
+- **외부 요청 0건**: 폰트는 Pretendard를 이름으로만 지정하고, 아이콘은 인라인 SVG, 이미지는 로컬 `img/`만 사용합니다.
+- **반응형**: 모바일(360px~)·태블릿·데스크톱(1240px) 대응, `prefers-color-scheme` 다크모드 지원, `<html data-wide>` 선언.
+
+## 로컬 미리보기
+
+```bash
+cd projects/labproud-vercel
+python3 -m http.server 8000
+# 브라우저에서 http://localhost:8000 접속
+```
+
+## Vercel 배포 방법
+
+### 방법 A — GitHub 연결 후 Vercel Import (권장)
+
+이 저장소는 이미 `git init` 및 초기 커밋이 완료되어 있습니다. GitHub 연결만 하면 바로 push할 수 있습니다.
+
+```bash
+cd projects/labproud-vercel
+
+# 1) GitHub 저장소 생성 + 푸시 (gh CLI 로그인 상태 기준)
+gh repo create labproud-shop --public --source=. --remote=origin --push
+
+# 2) Vercel 대시보드(https://vercel.com/new)에서 위 저장소 Import
+#    - Framework Preset: Other
+#    - Build Command: (비움)
+#    - Output Directory: (비움 / 루트)
+#    - Deploy 클릭 → https://<프로젝트명>.vercel.app 발급
+```
+
+이후 `main` 브랜치에 push할 때마다 Vercel이 자동으로 재배포합니다.
+
+### 방법 B — Vercel CLI로 즉시 배포
+
+```bash
+cd projects/labproud-vercel
+npx vercel login
+npx vercel --prod
+```
+
+### 참고
+
+- `vercel.json`의 `cleanUrls: true`로 `/index.html` 대신 `/`로 접근됩니다.
+- 정적 사이트이므로 별도 빌드 단계·환경 변수·서버 함수가 필요 없습니다.
+- 사이트를 공개할 때는 기관·고객에게 보여줄 품목과 브랜드 정보가 최신인지 `index.html`의 `PRODUCTS` / `BRANDS` 데이터를 확인하세요.
