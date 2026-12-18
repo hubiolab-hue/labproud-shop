@@ -415,6 +415,80 @@ footer{background:#0A2038; color:#C7D8EA; margin-top:30px; padding:26px 0 24px}
 @media (min-width:820px){ .toast{bottom:26px} }
 .toast[hidden]{display:none}
 .toast button{border:0; background:var(--accent); color:#fff; font-weight:800; font-size:12px; padding:6px 10px; border-radius:999px}
+
+/* ───────── 상세 모달 보강 섹션 ───────── */
+.d-feat{list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:6px}
+.d-feat li{display:flex; gap:8px; align-items:flex-start; font-size:13px; line-height:1.55; color:var(--text)}
+.d-feat .fic{flex:0 0 auto; width:19px; height:19px; border-radius:50%; background:var(--brand-soft); color:var(--brand-2); display:inline-flex; align-items:center; justify-content:center; margin-top:1px}
+.d-feat .fic .ico{width:12px; height:12px; stroke-width:2.8}
+.d-apps{display:flex; flex-wrap:wrap; gap:6px}
+.d-apps span{font-size:12px; font-weight:700; padding:5px 9px; border-radius:9px; background:var(--brand-tint); border:1px solid var(--line); color:var(--text); line-height:1.35}
+.d-supply{border:1px solid var(--line); border-radius:12px; overflow:hidden; background:var(--ground)}
+.d-supply .ds-row{display:grid; grid-template-columns:98px minmax(0,1fr); gap:8px; padding:8px 11px; font-size:12px; line-height:1.55; border-bottom:1px solid var(--line)}
+.d-supply .ds-row:last-child{border-bottom:0}
+.d-supply .ds-k{font-weight:800; color:var(--quiet)}
+.d-supply .ds-v{color:var(--text); min-width:0}
+.ds-link{border:0; background:none; padding:0 2px; color:var(--brand-2); font:inherit; font-weight:800; font-size:12px; text-decoration:underline; text-underline-offset:2px; min-height:28px}
+.d-rel{display:flex; gap:8px; overflow-x:auto; scrollbar-width:none; padding:2px 2px 4px; margin:0 -2px}
+.d-rel::-webkit-scrollbar{display:none}
+.d-relcard{flex:0 0 150px; min-width:0; text-align:left; background:var(--card); border:1px solid var(--line); border-radius:12px; overflow:hidden; padding:0; display:flex; flex-direction:column; transition:transform .12s ease}
+.d-relcard:active{transform:scale(.98)}
+.d-relcard img{width:100%; height:82px; object-fit:cover; background:#fff}
+.d-relcard .rc-b{padding:7px 8px 9px; display:flex; flex-direction:column; gap:2px; min-width:0}
+.d-relcard .rc-brand{font-size:9.5px; font-weight:800; color:var(--brand-2); white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.d-relcard .rc-name{font-size:11.5px; font-weight:800; line-height:1.35; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; min-height:2.7em}
+.d-relcard .rc-meta{font-size:10px; color:var(--quiet); white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+
+/* ───────── 공지사항 · 랩스토리 카드 ───────── */
+.notice-grid{display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:10px}
+@media (max-width:640px){ .notice-grid{grid-template-columns:1fr} }
+.notice-card{display:flex; flex-direction:column; gap:7px; text-align:left; background:var(--card); border:1px solid var(--line); border-radius:16px; padding:14px 15px; box-shadow:var(--shadow-card); min-width:0; transition:transform .12s ease}
+.notice-card:active{transform:scale(.99)}
+.ncard-top{display:flex; align-items:center; gap:6px; flex-wrap:wrap}
+.ntag{font-size:10.5px; font-weight:800; padding:3px 7px; border-radius:6px; background:var(--brand-soft); color:var(--brand-2)}
+.ntag.guide{background:var(--accent-soft); color:var(--accent-2)}
+.ndate{font-size:11px; color:var(--faint); margin-left:auto}
+.notice-title{font-size:14px; font-weight:800; line-height:1.4; letter-spacing:-.01em}
+.notice-sub{font-size:12px; color:var(--quiet); line-height:1.55; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden}
+.nmore{font-size:11.5px; font-weight:800; color:var(--brand-2); display:inline-flex; align-items:center; gap:4px; margin-top:auto; padding-top:2px}
+
+/* ───────── FAQ 아코디언 ───────── */
+.faq-list{display:flex; flex-direction:column; gap:8px}
+.faq-item{background:var(--card); border:1px solid var(--line); border-radius:14px; overflow:hidden}
+.faq-q{width:100%; display:flex; align-items:center; gap:10px; text-align:left; min-height:52px; padding:12px 14px; border:0; background:none; font-size:13.5px; font-weight:800; line-height:1.45}
+.faq-q:active{background:var(--fill)}
+.faq-q .qmark{flex:0 0 auto; width:24px; height:24px; border-radius:8px; background:var(--brand-soft); color:var(--brand-2); display:inline-flex; align-items:center; justify-content:center; font-size:12px; font-weight:800}
+.faq-q .qchev{margin-left:auto; transition:transform .18s ease; color:var(--quiet)}
+.faq-item.open .qchev{transform:rotate(180deg)}
+.faq-item.open{border-color:var(--brand-2)}
+.faq-a{padding:0 14px 14px 48px; font-size:12.5px; color:var(--quiet); line-height:1.7}
+.faq-a[hidden]{display:none}
+.faq-a b{color:var(--text)}
+
+/* ───────── 안내 모달 ───────── */
+.info-modal{max-width:760px}
+.info-modal > .xbtn{display:flex; margin:8px 10px 0 auto}
+.im-body{padding:6px 20px 22px}
+@media (max-width:480px){ .im-body{padding:4px 16px 20px} }
+.im-kicker{display:inline-flex; align-items:center; gap:6px; font-size:11.5px; font-weight:800; color:var(--brand-2); background:var(--brand-soft); padding:4px 9px; border-radius:999px}
+.im-title{font-size:21px; font-weight:800; line-height:1.35; margin-top:10px}
+@media (max-width:480px){ .im-title{font-size:18.5px} }
+.im-lead{font-size:13.5px; color:var(--quiet); line-height:1.65; margin-top:8px}
+.im-meta{display:flex; flex-wrap:wrap; gap:6px 12px; font-size:11.5px; color:var(--faint); margin-top:8px; padding-bottom:12px; border-bottom:1px solid var(--line)}
+.im-sec{margin-top:16px}
+.im-sec h3{font-size:14.5px; font-weight:800; color:var(--brand-2); display:flex; align-items:center; gap:6px; margin-bottom:6px}
+.im-sec p{font-size:13px; color:var(--text); line-height:1.7}
+.im-sec ul, .im-sec ol{margin:6px 0 0; padding-left:20px; font-size:13px; color:var(--text); line-height:1.75}
+.im-sec li{margin-top:2px}
+.im-sec li::marker{color:var(--brand-2); font-weight:800}
+.im-kv{width:100%; border-collapse:collapse; margin-top:6px; font-size:12.5px}
+.im-kv th{width:30%; text-align:left; vertical-align:top; color:var(--quiet); font-weight:700; padding:8px 10px 8px 0; border-bottom:1px solid var(--line)}
+.im-kv td{padding:8px 0; border-bottom:1px solid var(--line); line-height:1.6; font-weight:600}
+.im-kv tr:last-child th, .im-kv tr:last-child td{border-bottom:0}
+.im-note{margin-top:14px; background:var(--accent-soft); border-radius:12px; padding:11px 13px; font-size:12.5px; line-height:1.65; color:var(--text)}
+.im-actions{display:flex; flex-wrap:wrap; gap:8px; margin-top:16px}
+.im-actions .btn{min-height:44px}
+.linkbtn{border:0; background:none; padding:0; color:var(--brand-2); font:inherit; font-weight:800; font-size:12.5px; display:inline-flex; align-items:center; gap:4px; min-height:32px}
 </style>
 </head>
 <body>
@@ -496,7 +570,11 @@ footer{background:#0A2038; color:#C7D8EA; margin-top:30px; padding:26px 0 24px}
       <a class="nav-link" href="#best" data-nav="best">베스트</a>
       <a class="nav-link" href="#categories" data-nav="categories">카테고리별</a>
       <a class="nav-link" href="#catalog" data-nav="catalog">전체 상품</a>
-      <a class="nav-link" href="#cs" data-nav="cs">고객센터</a>
+      <a class="nav-link" href="#notices" data-nav="notices">공지·가이드</a>
+      <button class="nav-link" type="button" data-info="cs" data-nav="cs">고객센터</button>
+      <button class="nav-link" type="button" data-info="as" data-nav="as">A/S</button>
+      <button class="nav-link" type="button" data-info="partner" data-nav="partner">입점문의</button>
+      <button class="nav-link" type="button" data-info="about" data-nav="about">회사소개</button>
       <span class="nav-spacer"></span>
       <span class="nav-note">A~V · ㄱ 42개 브랜드 · 5대 카테고리</span>
     </div>
@@ -605,6 +683,33 @@ footer{background:#0A2038; color:#C7D8EA; margin-top:30px; padding:26px 0 24px}
     </div>
   </section>
 
+  <!-- ───────── 공지사항 · 랩스토리 ───────── -->
+  <section class="sec" id="notices">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>공지사항 · 랩스토리 <span class="en">Notice &amp; Lab Story</span></h2>
+        <p>연구비카드 결제·세금계산서, 해외 브랜드 직수입과 성적서 요청, 딜러회원 등록, 병리·진단 소모품 취급 기준까지 — 구매 담당자가 자주 찾는 안내를 모았습니다. 카드를 누르면 전체 내용을 볼 수 있습니다.</p>
+      </div>
+      <div class="notice-grid" id="noticeGrid"></div>
+      <ul class="notice-list">
+        <li><b>안내</b>본 카탈로그는 견적 전용으로, 모든 품목은 규격·사양만 표시합니다. 수량과 납기 조건은 견적 회신 시 함께 안내드립니다.</li>
+        <li><b>안내</b>브랜드 표기는 공급사 정책에 따라 변경될 수 있으며, 일부 품목은 수입·제조 일정에 따라 납기가 달라질 수 있습니다.</li>
+        <li><b>안내</b>온라인전용·본사직송·입점사 배지는 발송 및 공급 창고를 구분하기 위한 표시입니다.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ───────── 자주 묻는 질문(FAQ) ───────── -->
+  <section class="sec" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>자주 묻는 질문 <span class="en">FAQ</span></h2>
+        <p>견적 회신, 연구비카드·법인카드 결제, 납기·수입발주, 교환·반품(수령 후 7일 이내) 등 구매 전 자주 확인하시는 내용을 정리했습니다. 질문을 누르면 답변이 펼쳐집니다.</p>
+      </div>
+      <div class="faq-list" id="faqList"></div>
+    </div>
+  </section>
+
   <!-- ───────── 고객센터 ───────── -->
   <section class="sec" id="cs">
     <div class="wrap">
@@ -622,21 +727,24 @@ footer{background:#0A2038; color:#C7D8EA; margin-top:30px; padding:26px 0 24px}
             <li>기관명·연락처·요청사항 입력 후 접수</li>
             <li>담당자가 영업일 1일 이내 견적 회신</li>
           </ol>
+          <button class="linkbtn" type="button" data-info="cs">고객센터 안내 자세히 보기 <svg class="ico" style="width:14px;height:14px" aria-hidden="true"><use href="#ic-arrow"/></svg></button>
         </div>
         <div class="cs-card">
           <span class="cs-ico"><svg class="ico" aria-hidden="true"><use href="#ic-truck"/></svg></span>
           <h3>배송·납기 안내</h3>
-          <p>재고 품목은 접수 후 2–3영업일 내 출고되며, 제조·수입 품목은 브랜드와 수량에 따라 납기가 달라집니다. 납기 옵션은 견적 회신 시 함께 안내드립니다.</p>
+          <p>재고·본사직송 품목은 평일 오후 3시 이전 접수 건 당일 출고(이후 접수는 익일 출고)되며, 입점사 품목은 2–3영업일, 해외 브랜드 수입발주 품목은 통상 2–4주가 소요됩니다. 납기 옵션은 견적 회신 시 함께 안내드립니다.</p>
         </div>
         <div class="cs-card">
           <span class="cs-ico"><svg class="ico" aria-hidden="true"><use href="#ic-doc"/></svg></span>
           <h3>기관·대량 구매</h3>
           <p>대학·연구소·병원·제약·식품기업의 정기 구매와 대량 발주를 지원합니다. 사업자 정보와 구매 내역을 기준으로 담당자가 맞춤 견적을 안내드립니다.</p>
+          <button class="linkbtn" type="button" data-info="partner">딜러회원 등록·대량 견적 안내 <svg class="ico" style="width:14px;height:14px" aria-hidden="true"><use href="#ic-arrow"/></svg></button>
         </div>
         <div class="cs-card">
           <span class="cs-ico"><svg class="ico" aria-hidden="true"><use href="#ic-shield"/></svg></span>
           <h3>A/S·교환 안내</h3>
-          <p>장비류는 공급사 기준 A/S 기간을 적용하며, 개봉 전 제품에 한해 7일 이내 교환이 가능합니다. 시약·배지 등 냉장 보관 품목은 개봉 후 반품이 제한됩니다.</p>
+          <p>장비류는 공급사 기준 A/S 기간을 적용하며, 개봉 전 제품에 한해 수령 후 7일 이내 교환이 가능합니다. 시약·배지 등 냉장 보관 품목은 개봉 후 반품이 제한됩니다.</p>
+          <button class="linkbtn" type="button" data-info="as">A/S · 교환 · 반품 안내 자세히 보기 <svg class="ico" style="width:14px;height:14px" aria-hidden="true"><use href="#ic-arrow"/></svg></button>
         </div>
       </div>
       <div class="cs-band">
@@ -649,11 +757,6 @@ footer{background:#0A2038; color:#C7D8EA; margin-top:30px; padding:26px 0 24px}
           <button class="btn" type="button" id="csQuote">견적함 열기</button>
         </div>
       </div>
-      <ul class="notice-list">
-        <li><b>안내</b>본 카탈로그는 견적 전용으로, 모든 품목은 규격·사양만 표시합니다. 수량과 납기 조건은 견적 회신 시 함께 안내드립니다.</li>
-        <li><b>안내</b>브랜드 표기는 공급사 정책에 따라 변경될 수 있으며, 일부 품목은 수입·제조 일정에 따라 납기가 달라질 수 있습니다.</li>
-        <li><b>안내</b>온라인전용·본사직송·입점사 배지는 발송 및 공급 창고를 구분하기 위한 표시입니다.</li>
-      </ul>
     </div>
   </section>
 </main>
@@ -676,6 +779,8 @@ footer{background:#0A2038; color:#C7D8EA; margin-top:30px; padding:26px 0 24px}
         <div class="row"><span>운영</span><span>평일 10:00–18:00</span></div>
         <div class="row"><span>점심</span><span>12:00–13:00</span></div>
         <div class="row"><span>주소</span><span>서울시 강남구 테헤란로 152</span></div>
+        <button type="button" data-info="cs">고객센터 안내 보기</button>
+        <button type="button" data-info="as">A/S · 교환 안내</button>
       </div>
       <div class="foot-col">
         <h4>5대 카테고리</h4>
@@ -688,9 +793,13 @@ footer{background:#0A2038; color:#C7D8EA; margin-top:30px; padding:26px 0 24px}
       <div class="foot-col">
         <h4>바로가기</h4>
         <a href="#brands">브랜드관 (42개 브랜드)</a>
-        <a href="#best">베스트 상품</a>
         <a href="#catalog">전체 상품</a>
-        <a href="#cs">고객센터</a>
+        <a href="#notices">공지사항 · 랩스토리</a>
+        <a href="#faq">자주 묻는 질문(FAQ)</a>
+        <button type="button" data-info="about">회사소개</button>
+        <button type="button" data-info="partner">입점 · 딜러 문의</button>
+        <button type="button" data-info="cs">고객센터 안내</button>
+        <button type="button" data-info="as">A/S 안내</button>
         <button type="button" id="footQuote">견적함 열기</button>
       </div>
     </div>
@@ -737,6 +846,22 @@ footer{background:#0A2038; color:#C7D8EA; margin-top:30px; padding:26px 0 24px}
             <label>주파수 <select id="dFreq"></select></label>
           </div>
         </div>
+        <div class="d-block" id="dFeatWrap">
+          <h4>주요 특징 · KEY FEATURES</h4>
+          <ul class="d-feat" id="dFeat"></ul>
+        </div>
+        <div class="d-block" id="dAppsWrap">
+          <h4>적용 분야 · APPLICATIONS</h4>
+          <div class="d-apps" id="dApps"></div>
+        </div>
+        <div class="d-block">
+          <h4>제출 서류 &amp; 공급 안내</h4>
+          <div class="d-supply" id="dSupply"></div>
+        </div>
+        <div class="d-block">
+          <h4>함께 많이 찾는 연관 품목</h4>
+          <div class="d-rel" id="dRel"></div>
+        </div>
         <div class="d-badges" id="dBadges"></div>
         <div class="d-actions">
           <div class="qty">
@@ -764,6 +889,20 @@ footer{background:#0A2038; color:#C7D8EA; margin-top:30px; padding:26px 0 24px}
     <div class="drw-body" id="qBody"></div>
     <div class="drw-foot" id="qFoot"></div>
   </aside>
+</div>
+
+<!-- ───────── 공지·안내 정보 모달 ───────── -->
+<div class="overlay" id="infoOverlay" hidden>
+  <div class="modal info-modal" role="dialog" aria-modal="true" aria-labelledby="imTitle">
+    <button class="xbtn" type="button" id="imClose" aria-label="안내 닫기"><svg class="ico" aria-hidden="true"><use href="#ic-close"/></svg></button>
+    <div class="im-body">
+      <span class="im-kicker" id="imKicker"></span>
+      <h2 class="im-title" id="imTitle"></h2>
+      <p class="im-lead" id="imLead"></p>
+      <div class="im-meta" id="imMeta"></div>
+      <div class="im-content" id="imContent"></div>
+    </div>
+  </div>
 </div>
 
 <div class="toast" id="toast" role="status" aria-live="polite" hidden>
@@ -1163,6 +1302,436 @@ const PRODUCTS = [
    u:'표면·손 위생검사 시료 채취', d:'표면과 손의 미생물 검사용 멸균 스왑 키트입니다. 식염수(saline)가 포함되어 채취 즉시 검사에 사용할 수 있습니다.',
    sp:[['구성','스왑 · 멸균 식염수'],['수량','10개입 / 팩'],['멸균','멸균'],['용도','표면 · 손 검사'],['보관','실온'],['원산지','한국']], badge:'seller', img:'img/lab-supplies.jpg'}
 ];
+/* ───────────── 품목별 상세 보강 데이터 — 주요 특징(f) · 적용 분야(a) ───────────── */
+const DETAIL = {
+  /* 실험·연구소모품 */
+  'pipet-aid-xpress': {
+    f:['1–100 mL 피펫까지 대응하는 넓은 호환 범위로 대용량 분주에 효율적','디지털 속도 표시로 점도가 다른 시료에도 일정한 흐름 유지','0.2 µm 소수성 필터가 에어로졸과 시료 교차오염 차단','충전식 리튬이온 배터리로 최대 8시간 연속 사용(110–240V 범용)'],
+    a:['세포배양 배지·버퍼 분주','대용량 시약·세척액 분주','클린벤치·생물안전작업대 내 분주','원심분리관·배지병 옮김']},
+  'pipet-aid-xp': {
+    f:['가볍고 견고한 바디로 장시간 분주에도 손목 부담이 적음','1–50 mL 피펫 폭넓게 호환','2단계 속도 조절로 소량·대량 분주에 대응','0.45 µm 필터로 흡입 시 오염 차단'],
+    a:['일반 실험실 액체 흡입·분주','시약·버퍼 옮김','세척액 분주','실험 교육·학생 실습']},
+  'htl-micropipet': {
+    f:['인체공학적 그립과 가벼운 플런저 압력으로 반복 분주 피로 감소','0.5–1000 µL 전 구간 모델로 미량·중량 시료 모두 대응','오토클레이브 멸균이 가능한 내열 구조','ISO 8655 기준 보정으로 정확도·재현성 확보'],
+    a:['분자생물학 PCR·qPCR 반응 세팅','시료 정량·희석','세포배양 배지·시약 분주','임상·진단 검사실 분주']},
+  'labcon-eclipse-tips': {
+    f:['매끄러운 내벽과 균일한 구경으로 정확한 분주','1250 µL 대용량 랙 타입(96개입)','유기용매에 강한 폴리프로필렌 소재','DNase/RNase free · 멸균 사양'],
+    a:['대용량 시료·시약 분주','유기용매 함유 시료 취급','고점도 시료 옮김','PCR·분자생물학 반응 세팅']},
+  'axygen-10ul-tips': {
+    f:['대부분의 10 µL 마이크로피펫에 맞는 유니버설 핏','DNase/RNase free · 비발열원으로 핵산 실험에 적합','랙 96개입 · 10랙 박스 포장으로 보관 편리','멸균 공급으로 오염 위험 최소화'],
+    a:['PCR·qPCR 반응 세팅','미량 시료 분주','효소 반응·시퀀싱','시료 희석']},
+  'kirgen-200ul-tips': {
+    f:['사선형(Beveled) 끝단으로 점도 있는 시료 흡입이 편리','DNase/RNase free · 멸균 사양','96개입 랙 포장으로 반복 작업 편리','폴리프로필렌 소재로 내구성·내화학성 양호'],
+    a:['점도 있는 시료 분주','일반 시약·시료 옮김','세포배양 보조','단백질·핵산 실험']},
+  'citotest-transfer-pipettes': {
+    f:['0.5 mL 눈금 표시로 옮긴 양을 확인 가능','유연한 LDPE 재질로 부드러운 압착 분주','500개입 대용량 포장으로 일회용 사용 편리','160 mm 길이로 깊은 용기에 접근 용이'],
+    a:['염색·세척 보조','세포배양 보조','소량 시료 옮김','배지·시약 분주 보조']},
+  'vitlab-simplex2': {
+    f:['시약병에 바로 장착해 반복 분주를 빠르게','PTFE·붕규산염 유리 접액부로 부식성 시약 대응','0.2–2 mL 범위·0.05 mL 최소 눈금의 정량 분주','GL 45 규격 · 오토클레이브 가능'],
+    a:['반복 분주 작업','부식성 시약·산·염기 분주','배지·버퍼 분주','QC·분석실 정량 분주']},
+  'vitlab-burette': {
+    f:['디지털 디스플레이로 분주량을 바로 확인','0.01 mL 분해능 · ±0.05 정확도','버튼 조작으로 미세 분주·미세 적정 가능','PTFE·붕규산염 유리 접액부 · GL 45 장착'],
+    a:['산염기 적정','정밀 정량 분주','표준용액 적정','QC·분석 실험실']},
+  'dwk-duran-bottle': {
+    f:['DURAN® 붕규산염 3.3 유리로 내열·내화학성 우수','GL 45 PP 캡으로 안정적인 밀폐','140 °C까지 내열로 오토클레이브 사용 가능','100 mL 눈금 · 10개 박스 포장으로 실험실 대량 활용'],
+    a:['시약·용액 보관','배지 멸균 보관','샘플 보관','시약 분주 용기']},
+  'dwk-kimble-vial': {
+    f:['Type I 붕규산염 유리로 화학적 내성 우수','PTFE/실리콘 캡으로 밀봉·재밀봉 안정','100개입 포장으로 자동시료 주입기 대량 사용','15×45 mm 표준 규격'],
+    a:['HPLC·GC 자동시료 주입','크로마토그래피 시료 보관','소량 시료 보관','분석실 시료 준비']},
+  'hilgenberg-bottle': {
+    f:['독일 HILGENBERG 붕규산염 3.3 유리로 두꺼운 벽면','PP 나사 마개로 내화학 밀폐','86×176 mm 표준 규격 · 10개 박스 포장','내열·내화학으로 장기 보관에 적합'],
+    a:['시약 장기 보관','배지·용액 분주 용기','유기용매 보관','실험실 상비 시약병']},
+  'sanplatec-wash-bottle': {
+    f:['유연한 LDPE 바디로 가벼운 압착 분사','곡선형 노즐로 목적 부위에 정확하게 분사','LDPE·PP 노즐 재질로 일반 용매 대응','500 mL 손에 쥐기 좋은 용량'],
+    a:['세척액·에탄올·증류수 분사','장비·유리기구 세척','시료 세척 보조','작업대 정리']},
+  'vantor-pes-filter': {
+    f:['PES 0.22 µm 멤브레인으로 빠른 유속·낮은 단백질 흡착','500 mL 보틀탑 형태로 대용량 일괄 여과','GL 45 연결로 배지병에 바로 여과','감마선 멸균 · 12개 박스 포장'],
+    a:['세포배양 배지 멸균 여과','버퍼·용액 멸균 여과','시약 여과','단백질 용액 여과']},
+  'jencons-filter-paper': {
+    f:['균일한 셀룰로오스 섬유 구조로 일관된 여과 속도','90 mm 원형 · 100매 박스 포장','0.2 mm 두께의 중속 여과 등급','일반 여과에 폭넓게 사용'],
+    a:['침전물·입자 여과','시약 전처리 여과','정량 분석 전 여과','일반 실험실 여과']},
+  'eagle-beaker': {
+    f:['붕규산염 3.3 소재로 내열·내화학성 우수','25 mL 눈금과 스파우트로 용액 옮김 편리','250 mL 표준 용량 · 10개 박스 포장','70×95 mm 규격의 넓은 바닥으로 안정적'],
+    a:['시약 조제·혼합','가열 실험','용액 옮김','유리기구 세척·보관']},
+  'eagle-flask': {
+    f:['붕규산염 3.3 소재 · 100 mL 눈금','넓은 바닥으로 교반 시 안정적','1000 mL 대용량','130×195 mm 표준 규격'],
+    a:['배지 조제·교반','적정 실험','배양액 조제','반응·증류 실험']},
+  'cowie-ptfe-beaker': {
+    f:['고순도 PTFE로 불산·강산·유기용매에도 견딤','−200 ~ 260 °C의 넓은 사용 온도','코팅이 없어 내구성 우수','눈금을 없애 내화학성을 우선한 설계'],
+    a:['불산·왕수·유기용매 취급','고온 반응·용해','초고순도 시료 처리','소재·반도체 분석']},
+  'glassco-volumetric': {
+    f:['Class A 정확도 등급의 100 mL 부피플라스크','붕규산염 3.3 · ISO 1042 · DIN 12664 규격','PE 마개 포함으로 밀봉·혼합 편리','표준용액 조제에 적합한 정밀 눈금'],
+    a:['표준용액 조제','정량 분석·검량선 작성','QC·밸리데이션','시료 희석']},
+  'vitlab-cylinder': {
+    f:['깨짐에 강한 PMP(폴리메틸펜텐) 소재','높은 투명도의 5 mL 눈금으로 판독 용이','150 °C까지 내열','500 mL 대용량'],
+    a:['시약·용액 부피 계량','부피 측정','시료 준비','QC 실험실 계량']},
+  'glassco-cylinder': {
+    f:['Class A 등급의 100 mL 유리 메스실린더','1 mL 눈금으로 정밀 계량','PP 마개 포함','붕규산염 3.3 소재'],
+    a:['소량 용액의 정밀 부피 계량','표준용액 조제','시약 희석','QC·분석실']},
+  'korea-syringe': {
+    f:['EO 멸균 포장된 일회용 10 mL 주사기','피스톤이 부드럽고 0.5 mL 눈금이 정확','바늘 미포함 구성으로 용도별 니들 선택 가능','100개입 포장'],
+    a:['시약 분주','시료 채취','필터 여과 보조','세척·주입 작업']},
+  'marienfeld-counting': {
+    f:['Neubauer improved 정밀 격자(1 mm² · 0.1 mm 깊이)','특수 경질유리 기판으로 내구성 우수','두꺼운 기판으로 초점 안정','세포·혈구·미생물 계수 표준 규격'],
+    a:['세포 농도·생존율 계수','혈구 계수','미생물 계수','세포 배양 관리']},
+  'matsunami-cover': {
+    f:['0.13–0.17 mm 균일 두께(No.1)로 광학 왜곡 최소','붕규산염 유리 · 연마 마감','22×22 mm 표준 크기 · 100매 포장','현미경 관찰·세포 계수에 적합'],
+    a:['현미경 관찰','세포 계수 보조','병리·조직 표본','일반 실험 표본 관찰']},
+  'axygen-tube': {
+    f:['최대 25,000 × g 원심력까지 견디는 내구성','상단 스냅 캡으로 개폐 간편','DNase/RNase free 사양','500개입 대용량 포장'],
+    a:['시료 보관','원심분리','PCR 반응 세팅','핵산·단백질 추출']},
+  'kirgen-tube': {
+    f:['스크류 캡·실리콘 O-링으로 누액 방지','20,000 × g 원심력 대응','멸균 · DNase/RNase free 사양','장기·냉동 보관에 적합'],
+    a:['시료 냉동·장기 보관','단백질·바이러스 시료 분주','원심분리','대량 시료 관리']},
+  'labcon-centrifuge-tube': {
+    f:['15 mL 콘형 바닥 · 6,000 × g 원심 대응','스크류 캡(PP)으로 밀폐 안정','흰색 눈금 패널로 시료 확인 편리','멸균 · 500개입 포장'],
+    a:['세포 배양·원심분리','세포 펠렛 수집','시료 분주','배지 준비']},
+  'stgobain-tygon': {
+    f:['유연하고 투명한 Tygon® S3 E-3603 소재','내부가 매끄러워 흐름이 일정','산화·노화에 강한 내구성','−46 ~ 74 °C 사용 온도 · 15 m 롤'],
+    a:['배지·용액 이송','펌프 튜빙','실험장비 연결','액체 이송 라인']},
+  'solarbio-dialysis': {
+    f:['재생 셀룰로오스 소재 · MWCO 14 kDa','평폭 25 mm · 100 mL/cm 용량','4–60 °C 사용 온도','1 m · 5 m 선택 공급'],
+    a:['단백질 정제 탈염','버퍼 교환','염 제거·투석','바이오 분자 정제']},
+  'ratiolab-cuvette': {
+    f:['일회용 PMMA 큐벳으로 세척 불필요·교차오염 방지','340–900 nm 파장대 · 10 mm 광로 길이','1.5 mL · 100개입 포장','표준 큐벳 사이즈'],
+    a:['분광광도계 흡광 측정','단백질 정량','효소 반응 측정','QC·분석실']},
+  'citotest-petri': {
+    f:['감마선 멸균된 90 mm 페트리디쉬','뚜껑·바닥 결합이 안정적이고 투명도 우수','15 mm 높이 · 500개입 대용량','10개 스택 × 50 포장'],
+    a:['미생물 배양','콜로니 계수','항균·클린룸 모니터링','식품·환경 검사']},
+  'korea-elisa-plate': {
+    f:['투명 평저(F-bottom) 96웰 플레이트','웰 간 균일도가 높아 정량 분석에 적합','분리형 스트립 형태로 일부 웰만 사용 가능','50판 박스 포장'],
+    a:['ELISA·면역분석','흡광 측정','단백질 정량','항체 역가 시험']},
+  'etc-parafilm': {
+    f:['신축성 있는 반투명 랩 필름으로 밀봉','물·산·알칼리에 강하고 점착제가 없음','4 in × 125 ft 대용량 롤','약 45 °C까지 견디며 시험관·플라스크 입구 밀봉에 적합'],
+    a:['용기 밀봉','증발 방지','시험관 뚜껑 고정','시료 임시 보관']},
+  'propper-pouch': {
+    f:['자체 접착(Self-Seal) 방식으로 봉합 간편','증기·EO 멸균 대응','화학적 색상 변화 지시약으로 멸균 확인','90×230 mm · 200매 박스'],
+    a:['소형 기구 멸균 포장','병리·해부 도구 포장','검사실 재사용 기구','클리닉·실험실 멸균 관리']},
+
+  /* 실험·연구장비 */
+  'labtron-os1': {
+    f:['200 W 모터 · 70,000 mPas까지 대응하는 고점도 교반','최대 25 L(물 기준) 대용량 교반','20–2,000 rpm LCD 터치 정밀 제어','과부하 보호 기능으로 안정적 운전'],
+    a:['점도 있는 시료 교반','대용량 버퍼·배지 조제','제약·화학 반응','식품·화장품 시료 교반']},
+  'labtron-wb1': {
+    f:['11 L SUS304 스테인리스 챔버','상온+5 ~ 99 °C · ±0.2 °C 정밀 제어','99시간 59분 타이머','드레인 밸브·평판 스테인리스 뚜껑 포함'],
+    a:['시료 가온','배지 용해','효소 반응 온도 유지','시료 인큐베이션']},
+  'labtron-hs1': {
+    f:['세라믹 코팅 상판으로 균일 가열·손쉬운 세척','상온 ~ 340 °C 가열','100–1,500 rpm 자석 교반 · 최대 15 L','디지털 LCD 온도·속도 제어'],
+    a:['시료 가열','자석 교반','용해·농축','반응 온도 유지']},
+  'labtron-hm1': {
+    f:['500–25,000 rpm 넓은 속도 범위','0.1–2,000 mL 처리(프로브별)','속도·시간 정밀 설정으로 재현성 확보','과부하 차단 보호 기능'],
+    a:['조직·세포 균질화','유화·분산','단백질·핵산 추출 전처리','식품·환경 시료 전처리']},
+  'biosan-v32': {
+    f:['250–3,000 rpm · 4 mm 궤도로 강력한 혼합','터치·연속 2가지 모드','50 mL 튜브까지 대응','디지털 디스플레이 · 다양한 어댑터 호환'],
+    a:['시료 혼합·현탁','혈액·ELISA 시료 혼합','세포 현탁','시약 용해']},
+  'biosan-psu20i': {
+    f:['30–420 rpm · 20 mm 궤도로 균일 혼합','최대 8 kg 하중','0–99시간 타이머 · 연속 운전','멀티 플랫폼 교체형'],
+    a:['배양·반응 혼합','Western blot 세척·블로킹','추출·현탁','인큐베이션']},
+  'biosan-lmc3000': {
+    f:['최대 3,000 rpm · 1,500 × g 저속 원심','4×100 mL 스윙아웃 로터 기본 제공','0–99분 정밀 타이머','약 55 dB 저소음 운전'],
+    a:['혈액·임상 시료 원심','세포 분리','시료 정제','저속 원심분리']},
+  'dlab-mx-rd-pro': {
+    f:['0–80 rpm 넓은 속도 범위','디스크·튜브 등 액세서리 교체형','최대 5 kg · 1–1199분 타이머','디지털 LCD 표시'],
+    a:['혈액 혼합','면역침전','시료 전처리 혼합','튜브·플레이트 혼합']},
+  'dlab-dm0412': {
+    f:['최대 4,500 rpm · 2,500 × g','12×15 mL 로터','1–99분 타이머 · 디지털 LCD','컴팩트한 벤치탑 설계'],
+    a:['임상·생화학 시료 원심','혈청 분리','세포 펠렛','일반 실험실 원심']},
+  'dlab-ms7-h550-pro': {
+    f:['유리 세라믹 상판 · 상온 ~ 340 °C','PT1000 외부 온도 센서로 시료 온도 정밀 제어','100–1,500 rpm · 최대 15 L 교반','디지털 제어'],
+    a:['고온 가열 실험','정밀 온도 제어 반응','자석 교반','합성·용해']},
+  'dlab-d500': {
+    f:['5,000–30,000 rpm 고속 균질화','0.1–1,000 mL 처리 · 프로브 교체형','다이얼 방식 속도 조절','과열 보호 기능'],
+    a:['조직·세포 균질화','소량 시료 분쇄','식품·환경 시료 전처리','단백질 추출']},
+  'etc-uvc-lamp': {
+    f:['254 nm UV-C 파장으로 표면 살균','15 W 출력 · 약 8,000시간 램프 수명','스위치·타이머 포함 데스크탑 거치형','220V 전원'],
+    a:['작업대·장비 표면 살균','클린벤치 보조 살균','미생물실·병리실 표면 관리','실험실 위생 관리']},
+  'korea-uv-lamp': {
+    f:['365 nm UV-A 파장으로 형광 관찰','10 W 출력 · 장시간 사용을 위한 방열 구조','램프·거치대 구성','220V 전원'],
+    a:['형광 시료 관찰','TLC 플레이트 확인','UV 경화 실험','형광 염색 확인']},
+  'biosan-wb4ms': {
+    f:['4 L 컴팩트 SUS304 챔버','상온+5 ~ 100 °C · ±0.5 °C','투명 뚜껑으로 내부 상태 확인 가능','디지털 제어'],
+    a:['시료 가온','반응 온도 유지','소량 배지 가열','시료 인큐베이션']},
+
+  /* 병리·진단 */
+  'feather-microtome-blade': {
+    f:['날카로운 날·균일한 날 두께로 얇고 깨끗한 절편','스테인리스 스틸 프로파일형 날','파라핀·동결 절편 모두 대응','50개 박스 포장 · 일반 마이크로톰 호환'],
+    a:['파라핀 조직 절편','냉동조직 절편','병리 검사실','연구용 조직학']},
+  'feather-surgical-blade': {
+    f:['FEATHER 탄소강·스테인리스 소재로 날카로움 유지','감마선 멸균 포장','No.4 핸들 호환','100개입 포장'],
+    a:['조직 해부·절개','부검·해부실','동물실험 조직 적출','시료 절개']},
+  'surgicrafts-scissors': {
+    f:['스테인리스 410 · 160 mm 직선 뾰족 날','부드러운 개폐감으로 정밀 절제','오토클레이브 멸균 가능','파키스탄 정밀 제조'],
+    a:['조직 절제·해부','부검','동물 해부','시료 정밀 절단']},
+  'surgicrafts-forceps': {
+    f:['1×2 톱니 팁으로 시료를 안정적으로 파지','스테인리스 125 mm','오토클레이브 가능','미세 조직 조작에 적합'],
+    a:['조직·시료 파지','해부·부검','병리 표본 제작','미세 조작']},
+  'sakura-accu-edge': {
+    f:['SAKURA Accu-Edge 일관된 절편 두께','하이 프로파일 타입','깨끗한 절단면으로 파라핀 절편에 최적','일반 로터리 마이크로톰 호환 · 50개 박스'],
+    a:['파라핀 조직 절편','병리 진단','로터리 마이크로톰','연구 조직학']},
+  'marienfeld-slide-glass': {
+    f:['MARIENFELD 투명 붕규산염 유리 · 약 1 mm','연마 처리 가장자리로 안전하고 고른 접착','76×26 mm 표준 크기 · 100매 박스','병리·현미경 표본에 적합'],
+    a:['병리·현미경 표본 제작','조직학 염색','세포 도말','연구 관찰']},
+  'matsunami-slide-glass': {
+    f:['MATSUNAMI 고투명 소다석회 유리','0.9–1.1 mm 균일 두께로 초점 흔들림 적음','컷 에지 마감 · 76×26 mm · 100매','현미경 관찰용'],
+    a:['현미경 관찰','병리 표본 제작','일반 실험 표본','세포 관찰']},
+  'tbs-slide-labeler': {
+    f:['레이저 인쇄로 텍스트·바코드를 슬라이드에 직접 인쇄','최대 120매/시간 처리','라벨지를 대체해 판독 오류 감소','220V 전원 · 전용 라벨 별매'],
+    a:['병리 슬라이드 라벨 인쇄','바코드 시료 관리','대형 병원 검사실','슬라이드 식별 자동화']},
+  'tbs-staining-rack': {
+    f:['20매 슬라이드를 한 번에 염색·세척','스테인리스·PP 소재로 내구성 우수','오토클레이브 가능','손잡이 포함으로 이동 편리'],
+    a:['H&E·특수염색','슬라이드 세척','슬라이드 이동·보관','병리 염색실']},
+  'simport-cassette': {
+    f:['미세 0.5 mm 슬롯으로 시약 투과 원활','PP 소재 · 별도 뚜껑 포함','500개입 대용량 포장','조직 탈수·투명·포매 전 과정 대응'],
+    a:['조직 처리·포매','병리 조직 처리','소형 조직 표본','조직학 검사실']},
+  'cellpath-cassette': {
+    f:['원피스 부착형 뚜껑으로 고정 간편','아세탈 수지 소재 · 석면 미함유','미세 슬롯으로 시약 투과 우수','500개입 포장'],
+    a:['조직 처리·포매','병리 검사실','대량 표본 처리','조직학 연구']},
+  'cellpath-foam-pad': {
+    f:['약 20×25 mm 의료용 폴리우레탄 스펀지','바이옵시 시료가 카세트에서 빠지지 않도록 고정','시약 투과가 원활','100개입 포장'],
+    a:['바이옵시 시료 고정','소형 조직 표본','카세트 내 시료 유지','병리 조직 처리']},
+  'sakura-cryomold': {
+    f:['Tissue-Tek® Cryomold 동결 포매 몰드','−80 °C까지 견디는 PS 소재','25×20×5 mm · 100개입 포장','O.C.T. Compound와 호환'],
+    a:['동결 조직 포매','크라이오스태트 절편','병리 동결 검사','연구 동결 절편']},
+  'leica-paraplast': {
+    f:['정제 파라핀 펠릿 · 56–57 °C 용융점','균일한 결정 구조로 절편 시 조직 지지력 우수','1 kg 박스 포장','로터리 마이크로톰 절편용'],
+    a:['조직 포매','로터리 마이크로톰 절편','병리 검사실','조직학 연구']},
+  'leica-paraplast-plus': {
+    f:['정제 폴리머 첨가로 유연성·절편성 향상','56–57 °C 용융점','단단한 조직에도 잘 침투','1 kg 박스 포장'],
+    a:['조직 포매·절편','단단한 조직 표본','병리 검사실','조직학 연구']},
+  'scigen-oct': {
+    f:['−10 ~ −80 °C에서 동결조직을 안정적으로 지지','수용성으로 절편 후 슬라이드 잔류물 최소','118 mL · 12병 케이스','Tissue-Plus® O.C.T. Compound'],
+    a:['동결조직 임베딩','크라이오스태트 절편','병리 동결 검사','연구용 동결 절편']},
+  'scigen-cryospray': {
+    f:['약 −50 °C 급속 냉각 에어로졸','시료 형태 보존에 효과적','O.C.T. 컴파운드와 병용','400 mL 용량'],
+    a:['동결조직 급속 냉각','시료 동결 보존','동결 절편 전처리','병리·연구 동결 처리']},
+  'korea-staining-jar': {
+    f:['10매 슬라이드를 한 번에 담는 유리 염색 항아리','붕규산염 유리 · PP 뚜껑 포함으로 증발 감소','약 250 mL 용량 · 76×26 mm 슬라이드용','염색·세척·보관 겸용'],
+    a:['슬라이드 염색','슬라이드 세척','시약 처리','슬라이드 보관']},
+  'labryday-slide-box': {
+    f:['100매용 ABS·PS 슬라이드 보관함','내부 홈이 슬라이드를 한 장씩 분리 보관','밀폐되는 뚜껑','약 210×80×35 mm · 블루·화이트'],
+    a:['슬라이드 정리·보관','병리·연구실 표본 관리','슬라이드 이동','조직학 검사실']},
+
+  /* 안전·보호용품 */
+  'halyard-purple-nitrile': {
+    f:['HALYARD Purple Nitrile™ 검사용 니트릴 글러브','무분말·텍스처 처리로 우수한 그립감','내화학성이 우수한 보라색 니트릴 소재','S / M / L / XL · 100매 박스'],
+    a:['검사·시료 취급','화학물질 취급 보호','병원·검사실','실험실 오염 방지']},
+  'halyard-sterling-nitrile': {
+    f:['경제적인 니트릴 글러브 · 부드러운 착용감','무분말 · 비멸균 사양','내구성 양호 · S / M / L','100매 박스'],
+    a:['일반 실험','위생·청소','식품·환경 검사','일상 보호']},
+  'labryday-latex-gloves': {
+    f:['천연 라텍스 · 파우더프리','우수한 신축성과 부드러운 착용감','0.1 mm 두께 · XS / S / M / L','100매 팩'],
+    a:['일반 실험','세척·위생','시약 취급 보조','실험실 일상 작업']},
+  'vantor-latex-gloves': {
+    f:['Avantor(VWR) 무분말 라텍스 글러브','부드러운 착용감','0.1 mm 두께 · S / M / L','100매 박스'],
+    a:['실험·위생','시약 취급 보조','청소·세척','검사 보조']},
+  'etc-cleanroom-nitrile': {
+    f:['ISO Class 5(Class 100) 클린룸용 니트릴','초음파 세정 처리 · 이중 포장','오염 입자 최소화','S / M / L · 100매 박스'],
+    a:['클린룸 작업','반도체·제약 청정구역','바이오 제조','정밀 조립']},
+  'etc-sticky-mat': {
+    f:['점착력 있는 LDPE 시트 30장 적층','24×36 in(610×915 mm) 대형 사이즈','중점착 · 오염된 시트를 벗겨내며 먼지 차단','30매 박스'],
+    a:['클린룸 입구','작업실 바닥 먼지 제거','제약·반도체 청정구역','바이오 실험실']},
+  'sp-belart-goggles': {
+    f:['SP BELART Scienceware® 안전 고글','간접 통풍 구조로 증기·파편 차단','폴리카보네이트 렌즈 · 방청 처리','ANSI Z87.1 내충격 기준 · 프리 사이즈'],
+    a:['화학물질·비말 눈 보호','실험실 안전','세척·분주 작업','대학·연구실 안전 관리']},
+
+  /* 바이오·생명과학 */
+  'marliju-1x-dpbs': {
+    f:['Dulbecco’s PBS 조성의 1X DPBS','칼슘·마그네슘 포함(+ Ca & Mg)','멸균 공급 · 500 mL','2–8 °C 보관'],
+    a:['세포 세척','시료 희석','배양 보조','면역염색 세척']},
+  'marliju-10x-dpbs': {
+    f:['10X 농축 DPBS로 희석해 1X 사용','칼슘·마그네슘 무첨가(w/o Ca & Mg)','멸균 공급 · 500 mL','2–8 °C 보관'],
+    a:['1X 버퍼 희석 조제','EDTA 처리','세포 해리 보조','버퍼 조제']},
+  'marliju-tsb': {
+    f:['Tryptic Soy Broth 액체배지','일반 세균·진균 증식에 광범위하게 사용','멸균 공급 · 500 mL','2–8 °C 보관'],
+    a:['일반 미생물 증식','접종·증균 배양','배양 시험','품질 검사']},
+  'microgiene-dpbs': {
+    f:['식품공전 멸균인산완충희석액(PBS)','90 mL 병 포장 · 20병 단위','시료 균질화·단계 희석에 바로 사용','상온 보관 · 멸균'],
+    a:['식품·환경 시료 균질화','단계 희석','식품공전 검사','위생 검사']},
+  'microgiene-tsb': {
+    f:['멸균 TSB 액체배지 튜브 10 mL','20개입 포장','접종 후 증균·증식 배양에 적합','2–8 °C 보관'],
+    a:['증균 배양','미생물 증식','접종 후 배양','위생 검사']},
+  'medion-tsa': {
+    f:['Tryptic Soy Agar 한천배지 10 plate','일반 세균 분리·배양에 적합','표면·혼합 접종 모두 가능','제조일로부터 3개월 · 2–8 °C 보관'],
+    a:['일반 세균 분리·배양','생균수 측정','식품·화장품 미생물 검사','환경 검사']},
+  'medion-tbx': {
+    f:['TBX 한천배지 10 plate','대장균 집락이 청록색으로 나타나 확인이 쉬움','대장균·대장균군 검출에 선택적','2–8 °C 보관'],
+    a:['대장균 검출','식품·물 미생물 검사','위생 모니터링','식품공전 검사']},
+  'medion-bg-sulfa': {
+    f:['BG Sulfa 한천배지 10 plate','바실러스 세레우스 선택 분리','제조일로부터 3개월 · 2–8 °C','10 plate 포장'],
+    a:['바실러스 세레우스 검출','식품 미생물 검사','곡류·쌀 가공품 검사','위생 검사']},
+  'kikkoman-yeast-extract': {
+    f:['KIKKOMAN 미생물학용 효모엑기스 분말','발효 기술로 생산해 영양 성분이 풍부','500 g · 수용성','건조·냉암소 보관'],
+    a:['미생물 배지 원료','발효 배양','영양원 첨가','배지 제조']},
+  'solarbio-pbs': {
+    f:['1 L 증류수에 녹여 쓰는 PBS 분말','무칼슘·무마그네슘 · pH 7.2–7.4','1 L용 × 10포 포장','실온·건조 보관'],
+    a:['버퍼 조제','시료 세척','일반 실험 버퍼','면역조직화학 세척']},
+  'swabon-mswab': {
+    f:['표면·손 미생물 검사용 멸균 스왑 키트','멸균 식염수(saline) 포함으로 채취 즉시 사용','10개입 팩 포장','실온 보관'],
+    a:['표면 위생검사','손 위생검사','HACCP 모니터링','미생물 검사 시료 채취']}
+};
+
+/* 성적서(CoA)·MSDS 규칙 — 화학물질 포함 품목은 MSDS 제공 */
+const MSDS_IDS = new Set(['cowie-ptfe-beaker','etc-parafilm','propper-pouch','leica-paraplast','leica-paraplast-plus','scigen-oct','scigen-cryospray','marliju-1x-dpbs','marliju-10x-dpbs','marliju-tsb','microgiene-dpbs','microgiene-tsb','medion-tsa','medion-tbx','medion-bg-sulfa','kikkoman-yeast-extract','solarbio-pbs','swabon-mswab']);
+
+/* ───────────── 공지사항 · 랩스토리 · 안내 모달 문서 ───────────── */
+const INFO_DOCS = {
+  'notice-payment': {
+    tag:'안내', date:'2026-12-15', kicker:'공지사항 · 안내',
+    title:'[안내] 랩프라우드 연구비카드 결제 및 전자세금계산서 발행 절차',
+    lead:'국가연구비·과제비 전용 연구비카드 결제부터 전자세금계산서 발행, 연구비 정산용 증빙까지 — 기관 구매 담당자가 자주 찾는 결제·증빙 절차를 정리했습니다.',
+    meta:['구분 · 결제·증빙','게시 · 2026-12-15','담당 · 랩프라우드 고객센터'],
+    secs:[
+      {h:'1. 이용 가능한 결제 수단', p:'랩프라우드는 연구비카드, 법인카드, 세금계산서 기반 후불 계좌이체를 모두 지원합니다.',
+       list:['연구비카드 — 국가연구비·과제비 관리용 신용·체크카드','법인카드 — 기업·기관 법인 명의 카드','후불 세금계산서 — 발주 확정 후 세금계산서 발행 및 계좌이체','개인카드 결제는 견적 회신 시 담당자에게 문의']},
+      {h:'2. 연구비카드 결제 절차', ordered:true,
+       list:['견적함에 품목을 담고 기관명·연락처·요청사항을 입력해 견적 요청 접수','담당자가 품목·규격·수량·납기를 정리한 견적서를 영업일 1일 이내 회신','발주 확정 시 결제 방법(연구비카드 / 법인카드 / 후불 세금계산서) 확인','연구비카드 결제는 결제 링크 또는 카드 단말 안내로 진행(현장·배송 카드 결제는 사전 협의)','결제 완료 확인 후 출고, 거래명세서·납품확인서 등 증빙 발송']},
+      {h:'3. 전자세금계산서 발행',
+       list:['발주 확정 후 사업자등록번호·상호·대표자·담당자 이메일을 기준으로 국세청 전자세금계산서를 발행합니다.','공급가액과 부가세는 견적서에 함께 표기됩니다.','발행일로부터 10일 이내 수정세금계산서 발행이 가능합니다(사유 발생 시 담당자 연락).','연구비 정산에 필요한 거래명세서·납품확인서(검수조서)를 요청할 수 있습니다.']},
+      {h:'4. 유의사항',
+       list:['카드 한도·결제일은 카드사 및 기관 규정을 따릅니다.','과제별 연구비카드 증빙 요구 서류가 다를 수 있으니 발주 전 과제 담당자와 확인해 주세요.','견적서 유효기간은 품목·환율·브랜드 재고 상황에 따라 담당자가 안내드립니다.']}
+    ],
+    note:'결제·증빙 관련 문의: 02-1234-5678 · sales@labproud.co.kr (평일 10:00–18:00)'
+  },
+  'notice-import': {
+    tag:'안내', date:'2026-12-10', kicker:'공지사항 · 안내',
+    title:'[안내] 해외 42개 브랜드 직수입 공급 및 성적서(CoA)·MSDS 요청 방법',
+    lead:'미국·독일·일본·영국 등 해외 42개 브랜드의 직수입 공급 절차와 성적서(CoA)·MSDS(물질안전보건자료) 요청 방법을 안내합니다.',
+    meta:['구분 · 직수입·서류','게시 · 2026-12-10','담당 · 랩프라우드 고객센터'],
+    secs:[
+      {h:'1. 해외 브랜드 공급 구조', p:'랩프라우드는 미국·독일·일본·영국·프랑스·캐나다·폴란드·라트비아·인도·중국·파키스탄 등 해외 브랜드를 직수입 또는 국내 공급사 재고로 공급합니다. 각 상품 상세의 배지로 발송 창고를 구분합니다.',
+       list:['온라인전용 — 온라인 재고 보유 품목, 평일 오후 3시 이전 접수 건 당일 출고','본사직송 — 본사 창고 직송, 평일 오후 3시 이전 접수 건 당일 출고(재고 보유 시)','입점사 — 입점사 발송, 재고 확인 후 2–3영업일 내 출고, 일부 품목 수입발주']},
+      {h:'2. 수입발주 절차', ordered:true,
+       list:['견적 요청 시 브랜드·모델명·규격·수량을 요청사항란에 기재','담당자가 해외 공급사 재고 및 리드타임 확인','납기(통상 2–4주)와 수량 조건을 포함한 견적 회신','발주 확정 → 수입·통관 → 국내 입고 → 출고','입고 완료 시 담당자 안내 및 출고 일정 공유']},
+      {h:'3. 성적서(CoA) 요청 방법',
+       list:['견적 요청 시 요청사항란에 "CoA 요청"을 기재하거나, 접수 후 담당자에게 품목·모델·배치번호를 전달해 주세요.','제조사·공급사 발행 성적서(제조번호·유효기간·시험 항목 포함)를 영업일 1–3일 이내 이메일(PDF)로 발송합니다.','품목에 따라 제공 범위가 다르며, 상품 상세의 "제출 서류 & 공급 안내"에서 품목별 제공 여부를 확인할 수 있습니다.']},
+      {h:'4. MSDS 요청 방법',
+       list:['브랜드·제품명·모델·CAS 번호(해당 시)를 함께 알려주세요.','국문·영문 최신 개정본(PDF)으로 발송합니다.','시약·배지·파라핀·OCT 등 화학물질 포함 품목은 기본 제공되며, 그 외 품목은 요청 시 제조사 확인서를 안내드립니다.']},
+      {h:'5. 수입발주 유의사항',
+       list:['수입발주는 브랜드·수량·통관 일정에 따라 납기가 달라질 수 있습니다.','일부 품목은 최소주문수량(MOQ)이 적용될 수 있습니다.','환율·공급사 사정은 견적 회신 시점 기준으로 반영됩니다.']}
+    ],
+    note:'성적서·MSDS 문의: sales@labproud.co.kr · 02-1234-5678'
+  },
+  'notice-partner': {
+    tag:'안내', date:'2026-12-08', kicker:'공지사항 · 안내',
+    title:'[안내] 대학·연구소·기업 납품(딜러)회원 등록 및 대량 견적 혜택',
+    lead:'대학·연구소·병원·기업에 실험실 품목을 납품하거나 정기·대량 발주를 진행하는 기관을 위한 딜러회원 등록 절차와 대량 견적 혜택을 안내합니다.',
+    meta:['구분 · 회원·대량견적','게시 · 2026-12-08','담당 · 랩프라우드 고객센터'],
+    secs:[
+      {h:'1. 등록 대상',
+       list:['대학·국공립 연구소·병원 구매 담당자','제약·바이오·식품·환경 분석 기업 연구소·구매팀','연구장비·소모품 납품사 및 딜러','정기 발주·연간 단가 계약을 검토하는 기관']},
+      {h:'2. 딜러회원 등록 절차', ordered:true,
+       list:['견적 요청 시 요청사항란에 "딜러회원 등록 희망"을 기재하거나 이메일로 신청','사업자등록번호·기관 유형·담당자·예상 발주 품목 안내','담당자 확인 후 납품(딜러)회원 등록 및 전담 담당자 배정','맞춤 견적·납기 안내 및 정기 발주 운영']},
+      {h:'3. 대량 견적 혜택',
+       list:['수량·발주 계획에 따른 맞춤 견적 협의','정기·연간 발주 계약 및 품목 묶음 견적','납기 우선 배정 및 담당자 전담 창구 운영','신규 브랜드·품목 업데이트 우선 안내','공공기관 조달(나라장터) 견적서·산출내역서 지원']},
+      {h:'4. 공공기관 구매·후불 안내',
+       list:['공공기관 후불 결제와 조달 견적을 지원합니다.','나라장터(종합쇼핑몰) 등록 여부는 품목별로 확인해 안내드립니다.','기관 구매 절차에 맞는 견적서·사업자 서류를 요청할 수 있습니다.']}
+    ],
+    note:'등록·대량 견적 문의: sales@labproud.co.kr · 02-1234-5678 (평일 10:00–18:00)'
+  },
+  'notice-patho': {
+    tag:'가이드', date:'2026-12-05', kicker:'랩스토리 · 연구실 가이드',
+    title:'[가이드] 병리·진단 소모품(블레이드·슬라이드) 취급 및 의료기기 신고 안내',
+    lead:'병리·조직학 검사실에서 쓰는 블레이드·슬라이드글라스·카세트·파라핀 등 소모품의 취급 기준과 의료기기 해당 여부·신고 안내를 정리했습니다.',
+    meta:['구분 · 병리·진단 가이드','게시 · 2026-12-05','담당 · 랩프라우드 고객센터'],
+    secs:[
+      {h:'1. 취급 품목 범위',
+       list:['마이크로톰 블레이드·수술용 블레이드·블레이드 홀더','슬라이드글라스·커버글라스·슬라이드 라벨러·보관함','조직 카세트·포매 몰드·바이옵시 패드','파라핀·O.C.T. 컴파운드·크라이오스프레이','염색자·염색 랙·염색 항아리 등 병리·조직학 소모품']},
+      {h:'2. 의료기기 해당 여부 확인', p:'병리·조직학 소모품은 품목의 사용 목적과 브랜드의 허가·표시 사항에 따라 의료기기 해당 여부가 달라집니다. 랩프라우드 카탈로그는 연구·실험용 공급을 기본으로 하며, 품목별 의료기기 해당 여부는 견적 회신 시 안내드립니다.',
+       list:['연구용(Research Use Only) 표기 품목은 진단 목적으로 사용할 수 없습니다.','체외진단용 의료기기로 표시된 품목은 의료기기 허가·신고 범위 내에서 공급합니다.','진단용 구매 시 기관의 의료기기 구매 기준과 품목별 허가 정보를 먼저 확인해 주세요.']},
+      {h:'3. 의료기기 신고 안내', p:'의료기기법상 의료기기 판매업·수리업 등은 판매·수리·임대를 업으로 하는 자의 신고 대상입니다. 랩프라우드는 의료기기 품목의 경우 허가·신고된 유통 경로를 확인해 공급하며, 기관 구매 담당자께서는 기관의 의료기기 취급 요건을 확인해 주세요.',
+       list:['의료기기 품목은 제조·수입 허가를 받은 제품만 공급합니다.','병원·검사실 인허가 관련 서류(공급확인서 등)가 필요한 경우 담당자에게 요청해 주세요.','개인·기관의 의료기기 판매업 신고 필요 여부는 관할 보건소·식품의약품안전처 기준을 확인해 주세요.']},
+      {h:'4. 안전한 취급 방법',
+       list:['블레이드는 감염성 폐기물·날카로운 폐기물 전용 용기에 분리 폐기해 주세요.','유리 슬라이드·커버글라스는 파손에 주의하고, 개봉 후 잔여물은 바로 정리해 주세요.','블레이드·가위·핀셋은 제품별 오토클레이브 가능 여부를 확인한 뒤 멸균해 주세요.','파라핀·O.C.T.·크라이오스프레이 등 화학 제품은 MSDS의 보관·취급 기준을 따라 주세요.']}
+    ],
+    note:'병리·진단 소모품 상담: 02-1234-5678 · sales@labproud.co.kr'
+  },
+  'about': {
+    kicker:'회사소개 · ABOUT LABPROUD',
+    title:'회사소개 · 랩프라우드 labproud — 실험실 종합 견적 카탈로그',
+    lead:'랩프라우드(labproud)는 대학·연구소·병원 검사실·제약·바이오·식품·환경 기관의 연구자와 구매 담당자를 위해 42개 브랜드, 85개 품목을 5대 카테고리로 정리한 실험실 전문 B2B 견적 카탈로그입니다.',
+    secs:[
+      {h:'운영 방식', p:'모든 품목은 규격·사양·포장단위 중심으로 소개합니다. 견적함에 담아 문의하시면 담당자가 재고·납기·결제 조건을 확인해 영업일 1일 이내에 견적서를 회신드립니다.',
+       list:['42개 브랜드 · 85개 품목 · 5대 카테고리(실험·연구소모품 / 실험·연구장비 / 병리·진단 / 안전·보호용품 / 바이오·생명과학)','온라인전용 · 본사직송 · 입점사 배지로 공급 창고 구분','해외 42개 브랜드 직수입 및 국내 공급 병행']},
+      {h:'주요 고객',
+       list:['대학·국공립 연구소 실험실','병원·의원 병리·진단 검사실','제약·바이오·제조 기업 연구소','식품·환경·위생 검사기관','기업·기관 구매 담당자 및 납품(딜러)회원']},
+      {h:'랩프라우드가 드리는 것',
+       list:['브랜드·규격·용량까지 확인할 수 있는 상세 사양과 품목별 주요 특징·적용 분야 안내','성적서(CoA)·MSDS 등 제출 서류 요청 지원','연구비카드·법인카드 결제, 전자세금계산서 발행, 공공기관 후불·조달 견적 대응','장비 A/S·소모품 교환 및 대량·정기 발주 전담 담당자 배정']},
+      {h:'오시는 길 · 연락처',
+       kv:[['주소','서울시 강남구 테헤란로 152'],['대표전화','02-1234-5678'],['이메일','sales@labproud.co.kr'],['운영시간','평일 10:00–18:00 (점심 12:00–13:00, 주말·공휴일 휴무)']]}
+    ],
+    note:'본 카탈로그의 제품 이미지·사양은 견적 문의용으로 제공되며, 제조사 사정에 따라 사양·포장단위는 사전 고지 없이 변경될 수 있습니다.'
+  },
+  'as': {
+    kicker:'고객지원 · A/S', title:'A/S · 교환 · 반품 안내',
+    lead:'장비류 A/S 접수부터 소모품 교환·반품 기준까지 한 번에 확인하세요.',
+    secs:[
+      {h:'1. 접수 방법', ordered:true,
+       list:['대표전화 02-1234-5678 또는 이메일 sales@labproud.co.kr로 접수','견적 요청 시 요청사항란에 "A/S 접수"와 주문번호·모델명·증상을 기재해도 동일하게 접수됩니다','담당자가 접수 내용을 확인해 A/S 가능 여부, 방문 일정, 유·무상 여부를 회신드립니다']},
+      {h:'2. 장비류 A/S',
+       list:['A/S 기간은 브랜드·제조사 표준 기준을 적용하며, 견적 회신 시 함께 안내드립니다.','브랜드별 국내 A/S 창구 및 수리센터를 안내해 드립니다.','방문 점검은 서울·수도권 중심으로 진행하며, 지방은 일정·출장 조건을 협의합니다.','소모성 부품·액세서리 교체는 유상으로 진행될 수 있습니다.']},
+      {h:'3. 소모품 교환·반품',
+       list:['수령 후 7일 이내, 미개봉·미사용 제품에 한해 교환·반품이 가능합니다.','오배송·제조 결함·초기 불량은 무상으로 교환 또는 재발송합니다.','냉장·냉동 보관 시약·배지, 개봉한 소모품·글러브·필터 등은 제품 특성상 반품이 제한됩니다.','장비류는 제조사 A/S 기준을 적용합니다.']},
+      {h:'4. 유의사항',
+       list:['수령 즉시 포장 상태와 수량을 검수해 주세요.','교환·반품 전 반드시 담당자에게 먼저 연락해 절차를 안내받으세요.','단순 변심에 의한 교환·반품은 개봉·사용 여부에 따라 제한될 수 있습니다.']}
+    ],
+    note:'A/S 접수·문의: 02-1234-5678 · sales@labproud.co.kr (평일 10:00–18:00)'
+  },
+  'partner': {
+    kicker:'입점 · 제휴 문의', title:'입점문의 · 납품(딜러)회원 등록 안내',
+    lead:'실험실 소모품·장비 브랜드의 입점 문의와 대학·연구소·기업 납품(딜러)회원 등록 절차를 안내합니다.',
+    secs:[
+      {h:'1. 입점 대상',
+       list:['실험실 소모품·초자·플라스틱 랩웨어 제조사·공급사','실험·연구장비 및 벤치탑 기기 제조사·국내 수입원','병리·진단, 안전·보호용품, 바이오·생명과학 브랜드','국내외 브랜드 공급·유통사(딜러)']},
+      {h:'2. 입점 절차', ordered:true,
+       list:['입점 문의 접수(전화·이메일) 및 브랜드·품목 카탈로그 제안','브랜드·품목 자료 및 공급 조건 검토','공급 조건·납기·물류·서류 지원 범위 협의','품목 등록 및 랩프라우드 카탈로그 반영','견적 문의 연계 및 운영 개시']},
+      {h:'3. 제출 서류',
+       list:['사업자등록증 사본','제조·수입 허가 또는 인증 자료(해당 시)','제품 카탈로그·스펙시트(PDF)','품목별 성적서(CoA)·MSDS 제공 가능 여부','모델명·규격·포장단위 목록']},
+      {h:'4. 납품(딜러)회원 등록 및 대량 견적 혜택', p:'대학·연구소·병원·기업에 실험실 품목을 납품하거나 정기·대량 발주를 진행하는 기관은 납품(딜러)회원으로 등록할 수 있습니다.',
+       list:['견적 요청 시 요청사항란에 "딜러회원 등록 희망" 기재 또는 이메일 신청','사업자등록번호·기관 유형·담당자·예상 발주 품목 안내','등록 후 전담 담당자 배정','수량·발주 계획에 따른 맞춤 견적 및 납기 우선 배정','정기·연간 발주 계약, 품목 묶음 견적 협의','신규 브랜드·품목 업데이트 우선 안내']},
+      {h:'5. 문의',
+       kv:[['이메일','sales@labproud.co.kr'],['전화','02-1234-5678'],['운영시간','평일 10:00–18:00 (점심 12:00–13:00)']]}
+    ],
+    note:'랩프라우드는 견적 기반 카탈로그로 운영됩니다. 입점사·딜러 공급 조건도 동일한 원칙에 따라 협의합니다.'
+  },
+  'cs': {
+    kicker:'고객센터 · CONTACT', title:'고객센터 안내',
+    lead:'품목 선정부터 견적·납기·증빙·A/S까지 담당자가 함께 안내합니다.',
+    secs:[
+      {h:'1. 연락처 · 운영시간',
+       kv:[['대표전화','02-1234-5678'],['이메일','sales@labproud.co.kr'],['운영시간','평일 10:00–18:00, 점심 12:00–13:00'],['휴무','주말·공휴일'],['주소','서울시 강남구 테헤란로 152']]},
+      {h:'2. 견적 문의 절차', ordered:true,
+       list:['카테고리·브랜드·검색으로 품목 찾기','상세 사양·주요 특징·적용 분야 확인 후 견적함에 담기','기관명·연락처·요청사항 입력 후 견적 요청 접수','담당자가 영업일 1일 이내 견적 회신']},
+      {h:'3. 상담 가능 분야',
+       list:['품목 선정 및 대체품·호환품 안내','규격·용량·포장단위·브랜드 확인','납기·출고 일정 및 수입발주 안내','성적서(CoA)·MSDS·세금계산서·거래명세서 등 서류','A/S·교환·반품 접수','대량·정기 발주 및 딜러회원 등록']},
+      {h:'4. 빠른 안내', p:'아래 페이지에서 자주 찾는 안내를 바로 확인할 수 있습니다.',
+       list:['자주 묻는 질문(FAQ) — 견적 회신·결제·납기·교환·반품','공지사항·랩스토리 — 연구비카드 결제, 직수입·성적서 요청, 딜러회원, 병리·진단 소모품 가이드','A/S 안내 / 입점·딜러 문의 / 회사소개']}
+    ],
+    note:'영업일 기준 1일 이내 회신을 원칙으로 하며, 전화 상담은 운영시간 내 바로 연결됩니다.',
+    scroll:{id:'faq', label:'자주 묻는 질문(FAQ) 섹션으로 이동'}
+  }
+};
+const NOTICE_KEYS = ['notice-payment', 'notice-import', 'notice-partner', 'notice-patho'];
+
+/* ───────────── 자주 묻는 질문(FAQ) ───────────── */
+const FAQS = [
+  {q:'견적을 요청하면 회신까지 얼마나 걸리나요?',
+   a:'<b>영업일 기준 1일 이내</b>에 담당자가 회신드립니다. 재고·납기 확인이 필요한 수입 브랜드는 1–2영업일이 추가될 수 있으며, 견적함 요청사항란에 희망 납기일을 적어 주시면 일정에 맞춰 안내드립니다.'},
+  {q:'연구비카드·법인카드로 결제할 수 있나요?',
+   a:'<b>가능합니다.</b> 연구비카드(국가연구비·과제비 전용 카드)와 법인카드 결제, 세금계산서 기반 후불 계좌이체를 모두 지원합니다. 견적 회신 시 결제 방법을 선택하면 결제 링크·카드 단말 안내 또는 세금계산서 발행으로 진행됩니다. 자세한 절차는 공지사항의 ‘연구비카드 결제 및 전자세금계산서 발행 절차’를 확인해 주세요.'},
+  {q:'납기와 수입발주 기간은 어떻게 되나요?',
+   a:'재고 보유·본사직송 품목은 <b>평일 오후 3시 이전 접수 건 당일 출고</b>(이후 접수는 익일 출고)됩니다. 입점사 품목은 재고 확인 후 2–3영업일, 해외 브랜드 직수입 품목은 수입발주로 <b>통상 2–4주</b>가 소요되며 브랜드·수량·통관 일정에 따라 달라질 수 있습니다.'},
+  {q:'교환·반품은 어떻게 하나요?',
+   a:'<b>수령 후 7일 이내, 미개봉·미사용 제품</b>에 한해 교환·반품이 가능합니다. 냉장·냉동 보관 시약·배지와 개봉한 소모품·글러브·필터 등은 제품 특성상 반품이 제한됩니다. 오배송·제조 결함은 무상으로 교환·재발송하며, 장비류는 제조사 A/S 기준을 적용합니다. 진행 전 담당자에게 먼저 연락해 주세요.'},
+  {q:'성적서(CoA)·MSDS는 어떻게 요청하나요?',
+   a:'견적 요청 시 요청사항란에 <b>“CoA 요청”·“MSDS 요청”</b>을 기재하거나 담당자에게 품목·모델·배치번호를 알려주세요. 성적서는 영업일 1–3일 이내 이메일(PDF)로 발송하며, 품목별 제공 여부는 상품 상세의 ‘제출 서류 & 공급 안내’에서 확인할 수 있습니다.'},
+  {q:'세금계산서 발행과 공공기관 후불·조달 견적이 가능한가요?',
+   a:'<b>가능합니다.</b> 국세청 전자세금계산서 발행, 거래명세서·납품확인서 등 연구비 정산용 증빙을 지원합니다. 공공기관 후불 결제와 나라장터 등 조달 견적서·산출내역서도 요청하실 수 있으며, 기관 구매 절차에 맞춰 담당자가 안내드립니다.'},
+  {q:'대량 구매나 납품(딜러)회원 혜택이 있나요?',
+   a:'<b>있습니다.</b> 대학·연구소·병원·기업의 정기·대량 발주는 수량과 발주 계획에 따른 맞춤 견적, 전담 담당자 배정, 납기 우선 배정으로 안내드립니다. 딜러회원 등록은 견적 요청사항란에 “딜러회원 등록 희망”을 기재하거나 이메일로 신청하시면 절차를 안내드립니다.'},
+  {q:'카탈로그에 없는 품목도 문의할 수 있나요?',
+   a:'<b>문의하실 수 있습니다.</b> 42개 브랜드 외의 품목도 브랜드·제품명·규격·수량을 알려주시면 공급 가능 여부와 납기를 확인해 회신드립니다. 채팅으로 품목명과 규격을 보내주시면 담당자가 확인해 드립니다.'}
+];
+
 /* ───────────── 상태 · 저장 ───────────── */
 const LS = {
   org:'lpreq_org', name:'lpreq_name', contact:'lpreq_contact', memo:'lpreq_memo',
@@ -1475,19 +2044,107 @@ function applySearch(){
   scrollToId('catalog');
 }
 
+/* ───────────── 상세 모달 보강 정보 ───────────── */
+function coaText(p){
+  if(p.c==='equip') return '제조사 품질·검교정 성적서 요청 시 제공(출고 전 발행 일정 협의)';
+  if(p.c==='bio') return '제공 — 제조사 성적서(CoA), 배치번호·유효기간 포함';
+  if(p.c==='safety') return '요청 시 품질성적서(제조사) 제공 — 품목별 제공 범위 확인';
+  return '요청 시 제조사·공급사 성적서(CoA) 제공 — 품목별 제공 범위 확인';
+}
+function msdsText(p){
+  if(MSDS_IDS.has(p.id)) return '제공 — 요청 시 최신 개정본(PDF) 발송';
+  if(p.c==='equip') return '해당 없음 — 장비 본체(소모성 시약·부품 포함 시 별도 제공)';
+  return '해당 없음 — 화학물질 미함유 제품(요청 시 제조사 확인서)';
+}
+function shippingText(p){
+  if(p.badge==='online') return '온라인 재고 출고 · 평일 오후 3시 이전 접수 건 당일 출고, 이후 접수는 익일 출고';
+  if(p.badge==='direct') return '본사직송 · 평일 오후 3시 이전 접수 건 당일 출고, 이후 접수는 익일 출고(재고 보유 시)';
+  return '입점사 발송 · 재고 확인 후 2–3영업일 내 출고(재고 보유 시 평일 오후 3시 이전 접수 건 당일 출고), 일부 품목 수입발주(통상 2–4주)';
+}
+function importText(p){
+  const b = BRAND[p.b];
+  const origin = b ? b.origin : '';
+  if(!origin || origin.indexOf('한국')>=0 || origin==='기타') return '국내 공급 · 재고 확인 후 출고, 부족 시 입고 일정 안내';
+  return '해외 직수입(' + origin + ') · 재고 없을 시 수입발주, 통상 2–4주';
+}
+function relatedProducts(p, n){
+  const scored = PRODUCTS.filter(x=>x.id!==p.id && x.c===p.c).map(x=>{
+    let sc = 0;
+    if(x.s===p.s) sc += 4;
+    if(x.b===p.b) sc += 2.5;
+    if(x.best) sc += 0.3;
+    return {x, sc};
+  });
+  let out = scored.filter(o=>o.sc>0).sort((a1,b1)=>b1.sc-a1.sc || a1.x.n.localeCompare(b1.x.n,'ko')).slice(0,n).map(o=>o.x);
+  if(out.length < n){
+    const rest = PRODUCTS.filter(x=>x.c===p.c && x.id!==p.id && !out.includes(x));
+    out = out.concat(rest.slice(0, n - out.length));
+  }
+  return out;
+}
+
+/* ───────────── 안내 문서(공지·FAQ) 렌더 ───────────── */
+function renderNotices(){
+  const box = $('#noticeGrid');
+  if(!box) return;
+  box.innerHTML = NOTICE_KEYS.map(k=>{
+    const d = INFO_DOCS[k];
+    return `<button type="button" class="notice-card" data-info="${k}">
+      <span class="ncard-top"><span class="ntag${d.tag==='가이드'?' guide':''}">${esc(d.tag)}</span><span class="ndate">${esc(d.date)}</span></span>
+      <span class="notice-title">${esc(d.title)}</span>
+      <span class="notice-sub">${esc(d.lead)}</span>
+      <span class="nmore">전체 내용 보기 <svg class="ico" style="width:14px;height:14px" aria-hidden="true"><use href="#ic-arrow"/></svg></span>
+    </button>`;
+  }).join('');
+}
+function renderFaq(){
+  const box = $('#faqList');
+  if(!box) return;
+  box.innerHTML = FAQS.map((f,i)=>`
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false" aria-controls="faqA${i}"><span class="qmark" aria-hidden="true">Q</span><span>${esc(f.q)}</span><svg class="ico qchev" aria-hidden="true"><use href="#ic-chev"/></svg></button>
+      <div class="faq-a" id="faqA${i}" hidden>${f.a}</div>
+    </div>`).join('');
+}
+function openInfo(key){
+  const d = INFO_DOCS[key];
+  if(!d) return;
+  state.info = key;
+  $('#imKicker').textContent = d.kicker || '';
+  $('#imTitle').textContent = d.title || '';
+  $('#imLead').textContent = d.lead || '';
+  $('#imLead').hidden = !d.lead;
+  $('#imMeta').innerHTML = (d.meta||[]).map(x=>`<span>${esc(x)}</span>`).join('');
+  $('#imMeta').hidden = !(d.meta && d.meta.length);
+  $('#imContent').innerHTML = (d.secs||[]).map(s=>{
+    if(s.kv){
+      return `<div class="im-sec"><h3>${esc(s.h)}</h3>${s.p?`<p>${esc(s.p)}</p>`:''}<table class="im-kv">${s.kv.map(r=>`<tr><th>${esc(r[0])}</th><td>${esc(r[1])}</td></tr>`).join('')}</table></div>`;
+    }
+    const tag = s.ordered ? 'ol' : 'ul';
+    const list = s.list ? `<${tag}>${s.list.map(li=>`<li>${esc(li)}</li>`).join('')}</${tag}>` : '';
+    return `<div class="im-sec"><h3>${esc(s.h)}</h3>${s.p?`<p>${esc(s.p)}</p>`:''}${list}</div>`;
+  }).join('') + (d.note?`<div class="im-note">${esc(d.note)}</div>`:'') + (d.scroll?`<div class="im-actions"><button class="btn btn-primary" type="button" data-scrollto="${d.scroll.id}">${esc(d.scroll.label)}</button></div>`:'');
+  const modal = $('#infoOverlay .modal'); if(modal) modal.scrollTop = 0;
+  openOverlay($('#infoOverlay'));
+  const c = $('#imClose'); if(c) c.focus({preventScroll:true});
+}
+
 /* ───────────── 상세 모달 ───────────── */
-let lastFocus = null;
+const overlayFocus = [];
 function openOverlay(el){
-  lastFocus = document.activeElement;
-  el.hidden = false;
+  if(el.hidden){
+    overlayFocus.push(document.activeElement);
+    el.hidden = false;
+  }
   document.body.style.overflow = 'hidden';
 }
 function closeOverlay(el){
+  if(el.hidden) return;
   el.hidden = true;
-  document.body.style.overflow = '';
   if(el.id === 'detailOverlay') state.detail = null;
-  if(lastFocus && lastFocus.focus){ try{ lastFocus.focus({preventScroll:true}); }catch(e){} }
-  lastFocus = null;
+  const f = overlayFocus.pop();
+  if(f && f.focus){ try{ f.focus({preventScroll:true}); }catch(e){} }
+  document.body.style.overflow = $$('.overlay').some(o=>!o.hidden) ? 'hidden' : '';
 }
 function openDetail(id){
   const p = PRODUCTS.find(x=>x.id===id);
@@ -1519,6 +2176,18 @@ function openDetail(id){
   }
   const origin = b ? b.origin : '';
   $('#dBadges').innerHTML = `<span class="b-on">${esc(BADGE_TXT[p.badge] || '견적 품목')}</span><span>브랜드 [${esc(p.b)}]</span><span>원산지 ${esc(origin)}</span><span>규격·사양 확인 후 견적</span>`;
+  const meta = DETAIL[p.id] || {f:[], a:[]};
+  $('#dFeat').innerHTML = (meta.f||[]).map(x=>`<li><span class="fic" aria-hidden="true"><svg class="ico"><use href="#ic-check"/></svg></span><span>${esc(x)}</span></li>`).join('');
+  $('#dApps').innerHTML = (meta.a||[]).map(x=>`<span>${esc(x)}</span>`).join('');
+  $('#dSupply').innerHTML = [
+    ['성적서(CoA)', esc(coaText(p)) + ' <button type="button" class="ds-link" data-info="notice-import">요청 방법</button>'],
+    ['MSDS', esc(msdsText(p))],
+    ['출고·납기', esc(shippingText(p))],
+    ['공급·수입', esc(importText(p))],
+    ['결제·증빙', '연구비카드·법인카드 결제, 전자세금계산서 발행, 공공기관 후불·조달 견적 가능']
+  ].map(r=>`<div class="ds-row"><span class="ds-k">${r[0]}</span><span class="ds-v">${r[1]}</span></div>`).join('');
+  $('#dRel').innerHTML = relatedProducts(p, 3).map(r=>`<button type="button" class="d-relcard" data-open="${r.id}" aria-label="${esc(r.n)} 상세 보기"><img src="${prodImg(r)}" alt="" loading="lazy"><span class="rc-b"><span class="rc-brand">[${esc(r.b)}]</span><span class="rc-name">${esc(r.n)}</span><span class="rc-meta">${esc(r.s)} · ${esc(r.m)}</span></span></button>`).join('');
+  const dModal = $('#detailOverlay .modal'); if(dModal) dModal.scrollTop = 0;
   $('#dQty').textContent = state.dqty;
   openOverlay($('#detailOverlay'));
   const add = $('#dAdd'); if(add) add.focus({preventScroll:true});
@@ -1590,8 +2259,8 @@ function renderQuote(){
 }
 function openQuote(){
   captureForm();
-  $('#detailOverlay').hidden = true;
-  state.detail = null;
+  if(!$('#detailOverlay').hidden) closeOverlay($('#detailOverlay'));
+  if(!$('#infoOverlay').hidden) closeOverlay($('#infoOverlay'));
   renderQuote();
   openOverlay($('#quoteOverlay'));
   const closeBtn = $('#qClose'); if(closeBtn) closeBtn.focus({preventScroll:true});
@@ -1671,6 +2340,33 @@ function toggleMega(force){
 document.addEventListener('click', (e)=>{
   const t = e.target;
   if(!(t instanceof Element)) return;
+
+  // 0) 안내 모달·FAQ 아코디언
+  const infoBtn = t.closest('[data-info]');
+  if(infoBtn){
+    e.preventDefault();
+    if(infoBtn.classList.contains('nav-link')){ $$('.nav-link').forEach(a=>a.classList.remove('active')); infoBtn.classList.add('active'); }
+    toggleMega(false);
+    openInfo(infoBtn.getAttribute('data-info'));
+    return;
+  }
+  const scrollBtn = t.closest('[data-scrollto]');
+  if(scrollBtn){
+    const sid = scrollBtn.getAttribute('data-scrollto');
+    closeOverlay($('#infoOverlay'));
+    setTimeout(()=>scrollToId(sid), 80);
+    return;
+  }
+  const faqBtn = t.closest('.faq-q');
+  if(faqBtn){
+    const item = faqBtn.closest('.faq-item');
+    const open = item.classList.toggle('open');
+    faqBtn.setAttribute('aria-expanded', String(open));
+    const ans = item.querySelector('.faq-a');
+    if(ans) ans.hidden = !open;
+    return;
+  }
+  if(t.closest('#imClose')){ closeOverlay($('#infoOverlay')); return; }
 
   // 1) 견적함 담기 (카드 내부)
   const addBtn = t.closest('[data-add]');
@@ -1783,6 +2479,7 @@ document.addEventListener('input', (e)=>{
 
 document.addEventListener('keydown', (e)=>{
   if(e.key === 'Escape'){
+    if(!$('#infoOverlay').hidden){ closeOverlay($('#infoOverlay')); return; }
     if(!$('#detailOverlay').hidden){ closeOverlay($('#detailOverlay')); return; }
     if(!$('#quoteOverlay').hidden){ closeOverlay($('#quoteOverlay')); return; }
     if(!$('#searchResults').hidden){ $('#searchResults').hidden = true; return; }
@@ -1809,6 +2506,8 @@ function init(){
   refreshBrands();
   populateBrandSelect();
   renderCatalogAll();
+  renderNotices();
+  renderFaq();
   updateCartUI();
 
   $('#searchGo').addEventListener('click', applySearch);

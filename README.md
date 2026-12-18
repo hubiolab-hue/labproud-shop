@@ -1,14 +1,14 @@
 # 랩프라우드 labproud — 정적 쇼핑몰 (Vercel 배포용)
 
 실험실 소모품·장비·병리·진단·안전·보호용품·바이오 품목을 **42개 브랜드**와 **5대 카테고리**로 구분한 견적 전용 정적 카탈로그입니다.  
-외부 CDN·외부 URL·빌드 도구가 전혀 없는 순수 정적 사이트(HTML 1장 + 이미지 8장)로, Vercel에 그대로 올리면 바로 배포됩니다.
+외부 CDN·외부 URL·빌드 도구가 전혀 없는 순수 정적 사이트(HTML 1장 + 스튜디오 이미지 20장)로, Vercel에 그대로 올리면 바로 배포됩니다.
 
 ## 파일 구성
 
 | 파일 | 설명 |
 |---|---|
-| `index.html` | 미니앱과 동일한 완성본 (42개 브랜드 · 85개 품목 · 검색 · 브랜드관 · 견적함 · 상세 사양 모달) |
-| `img/` | 상품·카테고리용 스튜디오 이미지 8장 (`bsc.jpg`, `centrifuge.jpg`, `freezer.jpg`, `hero-autoclave.jpg`, `incubator.jpg`, `lab-supplies.jpg`, `ultrasonic.jpg`, `waterbath.jpg`) |
+| `index.html` | 미니앱과 동일한 완성본 (42개 브랜드 · 85개 품목 · 검색 · 브랜드관 · 견적함 · 상세 모달(주요 특징·적용 분야·제출 서류/공급 안내·연관 품목) · 공지사항/랩스토리 · FAQ · 안내 모달) |
+| `img/` | 상품·카테고리·브랜드용 스튜디오 이미지 20장 (`bsc.jpg`, `centrifuge.jpg`, `freezer.jpg`, `hero-autoclave.jpg`, `incubator.jpg`, `lab-supplies.jpg`, `ultrasonic.jpg`, `waterbath.jpg` 외 품목별 12종) |
 | `vercel.json` | 정적 라우팅(`cleanUrls`, `trailingSlash: false`), 보안 헤더, 캐시 헤더 |
 | `package.json` | 프로젝트 메타데이터 (`labproud-shop`) |
 | `README.md` | 이 문서 |
@@ -18,6 +18,7 @@
 - **가격·할인·적립·마일리지 표기 없음**: 모든 품목은 규격·용량·포장단위와 상세 사양만 표시하고 `견적함 담기 → 견적 요청 접수 / 채팅으로 견적 문의` 흐름으로 안내합니다.
 - **저장 값**: 견적함(`lpq_<제품ID>`)과 최근 입력한 견적 요청 정보(`lpreq_*`)는 브라우저 `localStorage`에만 저장되는 순수 정적 웹 규격입니다. 서버·백엔드가 없습니다.
 - **외부 요청 0건**: 폰트는 Pretendard를 이름으로만 지정하고, 아이콘은 인라인 SVG, 이미지는 로컬 `img/`만 사용합니다.
+- **안내 콘텐츠**: 상단 내비·푸터의 고객센터 / A/S / 입점문의 / 회사소개 링크와 공지사항·랩스토리 카드 4종이 상세 안내 모달을 열며, 자주 묻는 질문(FAQ)은 아코디언으로 펼쳐집니다.
 - **반응형**: 모바일(360px~)·태블릿·데스크톱(1240px) 대응, `prefers-color-scheme` 다크모드 지원, `<html data-wide>` 선언.
 
 ## 로컬 미리보기
