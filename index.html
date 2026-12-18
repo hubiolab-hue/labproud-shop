@@ -770,7 +770,7 @@ footer{background:#0A2038; color:#C7D8EA; margin-top:30px; padding:26px 0 24px}
           <b>랩프라우드</b><small>labproud</small>
         </div>
         <p class="foot-about">랩프라우드(labproud)는 실험실 소모품·장비·병리·안전·바이오 품목을 42개 브랜드로 구분해 소개하는 견적 전용 카탈로그입니다. 모든 품목은 견적 문의로 공급되며, 화면에는 규격과 사양만 표시합니다.</p>
-        <p class="foot-about">5대 카테고리 · 42개 브랜드 · 85개 품목</p>
+        <p class="foot-about">5대 카테고리 · 42개 브랜드 · 170개 품목</p>
       </div>
       <div class="foot-col">
         <h4>고객센터</h4>
@@ -1300,7 +1300,262 @@ const PRODUCTS = [
    sp:[['형태','분말'],['조성','PBS (무칼슘·무마그네슘)'],['용량','1 L용 × 10포'],['pH','7.2–7.4'],['보관','실온 · 건조'],['원산지','중국']], badge:'online', img:'img/media-bottle.jpg'},
   {id:'swabon-mswab', c:'bio', s:'미생물 배지', b:'SWABON', m:'MG-SSAL-10', n:'M-Swab Kit (Saline, 10개입)', e:'M-Swab Kit Saline 10 ea',
    u:'표면·손 위생검사 시료 채취', d:'표면과 손의 미생물 검사용 멸균 스왑 키트입니다. 식염수(saline)가 포함되어 채취 즉시 검사에 사용할 수 있습니다.',
-   sp:[['구성','스왑 · 멸균 식염수'],['수량','10개입 / 팩'],['멸균','멸균'],['용도','표면 · 손 검사'],['보관','실온'],['원산지','한국']], badge:'seller', img:'img/lab-supplies.jpg'}
+   sp:[['구성','스왑 · 멸균 식염수'],['수량','10개입 / 팩'],['멸균','멸균'],['용도','표면 · 손 검사'],['보관','실온'],['원산지','한국']], badge:'seller', img:'img/lab-supplies.jpg'},
+  {id:'vantor-syringe-filter', c:'supplies', s:'필터/여과', b:'Avantor(VWR)', m:'25 mm 0.22 µm', n:'Syringe Filter PES 25 mm (0.22 µm, 100개입)', e:'PES Syringe Filter 25 mm 0.22 µm',
+   u:'소량 시료·용액의 멸균 여과', d:'주사기 끝에 장착해 소량 시료를 빠르게 여과하는 PES 멤브레인 시린지 필터입니다. 낮은 단백질 흡착과 높은 유속으로 세포배양 배지·버퍼 여과에 적합합니다.',
+   sp:[['멤브레인','PES 0.22 µm'],['지름','25 mm'],['접속','루어락 (남/여)'],['최대 압력','5 bar'],['멸균','감마선 멸균'],['포장','100개입 / 박스']], badge:'online', img:'img/filter-syringe.jpg'},
+  {id:'vantor-centrifuge-tube-50', c:'supplies', s:'튜브/시험관', b:'Avantor(VWR)', m:'50 mL', n:'Centrifuge Tube 50 mL (멸균, 500개입)', e:'Centrifuge Tube 50 mL Sterile',
+   u:'대용량 원심분리·배지 분주', d:'고속 원심분리까지 견디는 폴리프로필렌 50 mL 원심분리관입니다. 흰 눈금과 필기면이 있어 시료 구분이 편리하며 멸균 상태로 공급됩니다.',
+   sp:[['용량','50 mL'],['재질','폴리프로필렌 (PP)'],['원심력','최대 12,000 × g'],['눈금','5 mL 단위'],['멸균','멸균'],['포장','500개입 / 케이스']], badge:'online', img:'img/conical-tube.jpg'},
+  {id:'vantor-cover-glass', c:'supplies', s:'카운팅챔버/커버글라스', b:'Avantor(VWR)', m:'22×22 mm', n:'Cover Glass 22×22 mm (No.1, 100매)', e:'Cover Glass 22×22 mm No.1',
+   u:'현미경 표본 제작·슬라이드 덮개', d:'두께 No.1(0.13–0.17 mm) 규격의 사각 커버글라스입니다. 균일한 두께와 깨끗한 유리면으로 현미경 관찰 시 선명한 상을 제공합니다.',
+   sp:[['크기','22×22 mm'],['두께','No.1 (0.13–0.17 mm)'],['재질','붕규산염 유리'],['포장','100매 / 박스'],['멸균','비멸균'],['모서리','사각']], badge:'online', img:'img/slide-glass.jpg'},
+  {id:'axygen-200ul-filter-tips', c:'supplies', s:'피펫에이드/피펫/팁', b:'AXYGEN', m:'TF-200-R-S 200 µL', n:'200 µL Filter Tips (96개입)', e:'200 µL Filter Barrier Tips',
+   u:'PCR·시료 간 교차오염이 우려되는 분주', d:'에어로졸 차단 필터가 내장된 200 µL 랙 팁입니다. DNase/RNase free·비발열원 사양으로 PCR과 RNA 실험 등 오염에 민감한 작업에 사용합니다.',
+   sp:[['용량','200 µL'],['필터','에어로졸 차단 필터 내장'],['구성','랙 96개입'],['순도','DNase/RNase free'],['멸균','멸균'],['포장','10랙 / 박스']], badge:'direct', img:'img/pipette-tips.jpg'},
+  {id:'axygen-pcr-tube', c:'supplies', s:'튜브/시험관', b:'AXYGEN', m:'PCR-02-C 0.2 mL', n:'0.2 mL PCR Tube (8-Strip, 10스트립)', e:'0.2 mL PCR Tube 8-Strip',
+   u:'PCR·qPCR 반응·열순환', d:'벽 두께가 얇은 0.2 mL 8연 스트립 PCR 튜브입니다. 열전달이 균일해 열순환기에서 반응 효율을 높이며 캡 또는 실링 필름과 함께 사용합니다.',
+   sp:[['용량','0.2 mL × 8관'],['구성','10스트립 (80관)'],['재질','폴리프로필렌'],['적합 장비','표준 96웰 열순환기'],['순도','DNase/RNase free'],['캡','별매 (플랫/도메 캡)']], badge:'direct', img:'img/conical-tube.jpg'},
+  {id:'cellpath-biopsy-capsule', c:'patho', s:'카세트/몰드', b:'CELLPATH', m:'BC-100', n:'Biopsy Capsule (100개입)', e:'Biopsy Capsule',
+   u:'미세 생검 조직의 조직처리·포매', d:'조직처리와 포매 과정에서 작은 생검 조직이 빠지지 않도록 감싸 주는 미세망 캡슐입니다. 틈이 좁아 미세 조직도 안전하게 보관할 수 있습니다.',
+   sp:[['구성','캡슐 · 뚜껑 일체형'],['포장','100개입'],['재질','폴리프로필렌'],['눈금','가는 망'],['내화학','조직처리 용매 대응'],['멸균','비멸균']], badge:'direct', img:'img/paraffin-oct.jpg'},
+  {id:'cellpath-paraffin-wax', c:'patho', s:'파라핀/OCT/크라이오스프레이', b:'CELLPATH', m:'1 kg', n:'Histology Paraffin Wax 1 kg', e:'Histology Paraffin Wax 1 kg',
+   u:'조직 포매·절편 제작', d:'조직 포매용 정제 파라핀 왁스입니다. 균일한 조직화와 안정적인 절편 형성으로 병리·조직학 표본 제작에 사용합니다.',
+   sp:[['형태','과립형 왁스'],['용량','1 kg'],['녹는점','56–58 °C'],['인증','유해물질 안전 확인'],['보관','실온 · 건조'],['포장','1 kg / 팩']], badge:'direct', img:'img/paraffin-oct.jpg'},
+  {id:'citotest-cryovial', c:'supplies', s:'튜브/시험관', b:'CITOTEST', m:'2.0 mL', n:'Cryogenic Vial 2.0 mL (100개입, 멸균)', e:'Cryogenic Vial 2.0 mL',
+   u:'세포·시료의 초저온 보관', d:'−196 °C 액체질소까지 견디는 2.0 mL 크라이오바이알입니다. 나사 캡과 내부 실링 구조로 누액을 막고 멸균 상태로 공급됩니다.',
+   sp:[['용량','2.0 mL'],['내온성','−196 ~ 121 °C'],['재질','폴리프로필렌'],['캡','외나사 · 실링 와셔'],['멸균','멸균'],['포장','100개입']], badge:'online', img:'img/conical-tube.jpg'},
+  {id:'citotest-cell-culture-plate', c:'supplies', s:'큐벳/플레이트', b:'CITOTEST', m:'96-Well', n:'96-Well Cell Culture Plate (50개입, 멸균)', e:'96-Well Cell Culture Plate',
+   u:'세포배양·세포독성 시험', d:'표면 처리된 96웰 세포배양 플레이트입니다. 균일한 웰 바닥으로 세포 부착과 증식에 적합하며 멸균 상태로 공급됩니다.',
+   sp:[['웰 수','96웰'],['바닥','평평 (F-bottom)'],['표면','세포배양 처리 (TC)'],['재질','폴리스티렌'],['멸균','멸균'],['포장','50개입']], badge:'online', img:'img/cuvette-pcr.jpg'},
+  {id:'cowie-ptfe-flask', c:'supplies', s:'비커/플라스크', b:'COWIE', m:'250 mL', n:'PTFE Erlenmeyer Flask 250 mL', e:'PTFE Erlenmeyer Flask 250 mL',
+   u:'불산·강산 시료의 교반·반응', d:'고순도 PTFE로 성형한 250 mL 삼각 플라스크입니다. 불산을 포함한 강산과 유기용매에도 견디며 −200~260 °C에서 사용할 수 있습니다.',
+   sp:[['용량','250 mL'],['재질','PTFE'],['내열','−200 ~ 260 °C'],['내화학','불산 · 강산 · 유기용매'],['목','좁은 목'],['포장','1개']], badge:'direct', img:'img/glassware-beaker.jpg'},
+  {id:'cowie-ptfe-bottle', c:'supplies', s:'바틀/바이알', b:'COWIE', m:'500 mL', n:'PTFE Reagent Bottle 500 mL', e:'PTFE Reagent Bottle 500 mL',
+   u:'강산·용매 시약의 보관', d:'PTFE 소재의 500 mL 시약병입니다. 접액부 전체가 내화학성이라 강산과 유기용매를 장기간 안전하게 보관할 수 있습니다.',
+   sp:[['용량','500 mL'],['재질','PTFE'],['마개','PTFE 나사 마개'],['내열','−200 ~ 260 °C'],['내화학','불산 · 강산 · 유기용매'],['포장','1개']], badge:'direct', img:'img/media-bottle.jpg'},
+  {id:'cowie-ptfe-crucible', c:'supplies', s:'비커/플라스크', b:'COWIE', m:'100 mL', n:'PTFE Crucible 100 mL (뚜껑 포함)', e:'PTFE Crucible 100 mL',
+   u:'불산·강산 시료의 가열·회화', d:'뚜껑이 함께 제공되는 100 mL PTFE 도가니입니다. 불산 처리와 강산 회화 등 유리·금속 도가니로는 어려운 작업에 적합합니다.',
+   sp:[['용량','100 mL'],['재질','PTFE'],['뚜껑','PTFE 뚜껑 포함'],['내열','−200 ~ 260 °C'],['내화학','불산 · 강산'],['포장','1개']], badge:'direct', img:'img/glassware-beaker.jpg'},
+  {id:'dlab-micropipet', c:'supplies', s:'피펫에이드/피펫/팁', b:'DLAB', m:'MicroPette Plus 100–1000 µL', n:'MicroPette Plus Autoclavable Micropipette 100–1000 µL', e:'MicroPette Plus Micropipette 100–1000 µL',
+   u:'정밀 미량 분주·시료 계량', d:'오토클레이브가 가능한 DLAB MicroPette Plus 마이크로피펫입니다. 가벼운 플런저 조작과 용량 잠금 장치로 반복 분주에서 안정적인 정확도를 보입니다.',
+   sp:[['용량 범위','100–1000 µL'],['정확도','±0.6 (ISO 8655)'],['멸균','오토클레이브 가능'],['채널','싱글채널'],['용량 조절','잠금 장치 포함'],['구성','전용 팁 포함']], badge:'direct', img:'img/pipette-dispenser.jpg'},
+  {id:'drummond-pipet-aid-elite', c:'supplies', s:'피펫에이드/피펫/팁', b:'DRUMMOND', m:'Elite', n:'Portable Pipet-Aid Elite (1–100 mL)', e:'Portable Pipet-Aid Elite',
+   u:'대용량 액체의 빠른 분주', d:'Pipet-Aid 시리즈의 Elite 모델입니다. 가벼운 본체와 넓은 피펫 호환 범위로 세포공학·일반 실험의 대용량 분주에 사용합니다.',
+   sp:[['적용 피펫','1–100 mL'],['속도 조절','가변'],['필터','0.2 µm 소수성'],['전원','충전식 배터리'],['구성','본체 · 충전기 · 거치대'],['인증','CE']], badge:'direct', img:'img/pipette-dispenser.jpg'},
+  {id:'drummond-dialamatic', c:'supplies', s:'피펫에이드/피펫/팁', b:'DRUMMOND', m:'Dialamatic 100 µL', n:'Dialamatic Microdispenser (100 µL)', e:'Dialamatic Microdispenser 100 µL',
+   u:'고점도·휘발성 시료의 정밀 분주', d:'양변위(positive displacement) 방식의 마이크로디스펜서입니다. 다이얼로 용량을 설정하고 유리 캐필러리 팁을 사용해 점도가 높은 시료도 정확하게 분주합니다.',
+   sp:[['용량','100 µL'],['방식','양변위 (Positive Displacement)'],['용량 설정','다이얼 조절'],['팁','유리 캐필러리'],['보정','ISO 8655'],['구성','디스펜서 본체']], badge:'direct', img:'img/pipette-dispenser.jpg'},
+  {id:'dwk-duran-flask', c:'supplies', s:'비커/플라스크', b:'DWK LIFE SCIENCES', m:'DURAN 500 mL', n:'DURAN Erlenmeyer Flask 500 mL', e:'DURAN Erlenmeyer Flask 500 mL',
+   u:'배지 조제·교반·적정', d:'DURAN® 붕규산염 3.3 유리로 제작된 500 mL 삼각 플라스크입니다. 내용물이 잘 보이고 내열·내화학성이 우수해 배지 조제와 교반에 적합합니다.',
+   sp:[['용량','500 mL'],['재질','붕규산염 3.3 (DURAN)'],['눈금','50 mL'],['내열','140 °C까지'],['외경×높이','105×145 mm'],['포장','10개 / 박스']], badge:'direct', img:'img/glassware-beaker.jpg'},
+  {id:'dwk-duran-beaker', c:'supplies', s:'비커/플라스크', b:'DWK LIFE SCIENCES', m:'DURAN 400 mL', n:'DURAN Beaker 400 mL (Low Form)', e:'DURAN Beaker 400 mL Low Form',
+   u:'시약 조제·혼합·가열', d:'낮은 형태의 DURAN® 400 mL 비커입니다. 50 mL 눈금과 스파우트가 있어 용액 조제와 옮김이 편리하고 내열·내화학성이 우수합니다.',
+   sp:[['용량','400 mL'],['재질','붕규산염 3.3 (DURAN)'],['눈금','50 mL'],['내열','140 °C까지'],['외경×높이','80×110 mm'],['포장','10개 / 박스']], badge:'direct', img:'img/glassware-beaker.jpg'},
+  {id:'eagle-volumetric-flask', c:'supplies', s:'비커/플라스크', b:'EAGLE', m:'EV-250', n:'Volumetric Flask 250 mL (Class A)', e:'Volumetric Flask 250 mL Class A',
+   u:'표준용액 조제·정밀 희석', d:'붕규산염 3.3 소재의 Class A 250 mL 부피플라스크입니다. PE 마개가 포함되며 정확한 눈금으로 표준용액 조제에 사용합니다.',
+   sp:[['용량','250 mL'],['등급','Class A'],['재질','붕규산염 3.3'],['마개','PE 마개 포함'],['규격','ISO 1042'],['포장','1개']], badge:'direct', img:'img/glassware-beaker.jpg'},
+  {id:'eagle-cylinder', c:'supplies', s:'실린더', b:'EAGLE', m:'EC-100', n:'Measuring Cylinder 100 mL (Class A)', e:'Measuring Cylinder 100 mL Class A',
+   u:'용액 부피 계량', d:'붕규산염 3.3 소재의 100 mL 메스실린더입니다. 육각 받침대가 있어 넘어짐이 적고 1 mL 눈금으로 부피를 정확하게 읽을 수 있습니다.',
+   sp:[['용량','100 mL'],['등급','Class A'],['재질','붕규산염 3.3'],['눈금','1 mL'],['받침대','육각 PP'],['포장','1개']], badge:'direct', img:'img/glassware-beaker.jpg'},
+  {id:'feather-microtome-blade-a35', c:'patho', s:'블레이드/블레이드홀더', b:'FEATHER', m:'A35', n:'Microtome Blade A35 (50개입)', e:'Microtome Blade A35',
+   u:'파라핀 조직 절편 제작', d:'고경사(high profile) 타입의 Feather A35 마이크로톰 블레이드입니다. 날카로운 날과 내구성으로 단단한 조직도 균일하게 절편할 수 있습니다.',
+   sp:[['타입','고경사 (High Profile)'],['날 길이','80 mm'],['포장','50개입 / 박스'],['재질','스테인리스 · 코팅'],['멸균','비멸균'],['적합','파라핀·수지 블록']], badge:'direct', img:'img/blade-scalpel.jpg'},
+  {id:'feather-surgical-blade-15', c:'patho', s:'블레이드/블레이드홀더', b:'FEATHER', m:'No.15', n:'Surgical Blade No.15 (100개입)', e:'Surgical Blade No.15',
+   u:'해부·조직 절개', d:'날카로운 스테인리스 수술용 블레이드 No.15입니다. 작은 절개와 정밀 해부에 적합하며 멸균·개별 포장으로 공급됩니다.',
+   sp:[['번호','No.15'],['재질','스테인리스'],['포장','100개입 / 박스'],['멸균','멸균'],['호환 핸들','No.3 · No.7'],['개별 포장','개별 포장']], badge:'direct', img:'img/blade-scalpel.jpg'},
+  {id:'glassco-beaker', c:'supplies', s:'비커/플라스크', b:'GLASSCO', m:'GB-100', n:'Borosilicate Beaker 100 mL', e:'Borosilicate Beaker 100 mL',
+   u:'소용량 시약 조제·혼합', d:'붕규산염 3.3 소재의 100 mL 비커입니다. 10 mL 눈금과 스파우트가 있어 소용량 시약 조제와 용액 옮김에 편리합니다.',
+   sp:[['용량','100 mL'],['재질','붕규산염 3.3'],['눈금','10 mL'],['내열','내열 · 내화학'],['외경×높이','50×70 mm'],['포장','10개 / 박스']], badge:'direct', img:'img/glassware-beaker.jpg'},
+  {id:'glassco-reagent-bottle', c:'supplies', s:'바틀/바이알', b:'GLASSCO', m:'GRB-500', n:'Reagent Bottle 500 mL (GL 45)', e:'Reagent Bottle 500 mL GL 45',
+   u:'시약·용액 보관', d:'붕규산염 3.3 유리 500 mL 시약병입니다. GL 45 PP 마개로 밀폐가 안정적이며 100 mL 눈금으로 남은 양을 확인할 수 있습니다.',
+   sp:[['용량','500 mL'],['재질','붕규산염 3.3'],['마개','GL 45 PP 캡'],['눈금','100 mL'],['내열','내열 · 내화학'],['포장','10개 / 박스']], badge:'direct', img:'img/media-bottle.jpg'},
+  {id:'halyard-purple-nitrile-xtend', c:'safety', s:'니트릴 글러브', b:'HALYARD', m:'XTEND', n:'Purple Nitrile XTEND Exam Gloves (100매)', e:'Purple Nitrile XTEND Exam Gloves',
+   u:'화학물질·항암제 취급 시 손 보호', d:'커프가 길게 연장된 HALYARD Purple Nitrile XTEND 검사용 장갑입니다. 항암제·화학물질 투과 시험을 통과해 안전한 보호를 제공합니다.',
+   sp:[['재질','니트릴'],['커프','연장형 (Extended Cuff)'],['포장','100매 / 박스'],['분말','무분말'],['시험','화학요법제 투과 시험 통과'],['색상','퍼플']], badge:'online', img:'img/gloves.jpg'},
+  {id:'halyard-lavender-nitrile', c:'safety', s:'니트릴 글러브', b:'HALYARD', m:'Lavender', n:'Lavender Nitrile Exam Gloves (100매)', e:'Lavender Nitrile Exam Gloves',
+   u:'일반 검사·위생 작업 시 손 보호', d:'부드러운 착용감이 특징인 라벤더색 니트릴 검사용 장갑입니다. 무분말·비살균 사양으로 검사와 위생 관리에 폭넓게 사용합니다.',
+   sp:[['재질','니트릴'],['포장','100매 / 박스'],['분말','무분말'],['멸균','비멸균'],['색상','라벤더'],['용도','문진 · 검사 · 위생']], badge:'online', img:'img/gloves.jpg'},
+  {id:'hilgenberg-bottle-1000', c:'supplies', s:'바틀/바이알', b:'HILGENBERG', m:'HG-1000', n:'Reagent Bottle 1000 mL (붕규산염 3.3)', e:'Reagent Bottle 1000 mL',
+   u:'대용량 시약·배지 보관', d:'독일 HILGENBERG의 1000 mL 붕규산염 3.3 유리 시약병입니다. 두꺼운 벽면과 PP 나사 마개로 대용량 용액을 장기간 안정적으로 보관합니다.',
+   sp:[['용량','1000 mL'],['재질','붕규산염 3.3'],['마개','PP 나사 마개'],['외경×높이','101×226 mm'],['눈금','100 mL'],['포장','10개 / 박스']], badge:'direct', img:'img/media-bottle.jpg'},
+  {id:'hilgenberg-beaker', c:'supplies', s:'비커/플라스크', b:'HILGENBERG', m:'HB-250', n:'Borosilicate Beaker 250 mL', e:'Borosilicate Beaker 250 mL',
+   u:'시약 조제·혼합·가열', d:'붕규산염 3.3 소재의 250 mL 비커입니다. 25 mL 눈금과 스파우트가 있어 시약 조제와 가열 실험에 폭넓게 사용합니다.',
+   sp:[['용량','250 mL'],['재질','붕규산염 3.3'],['눈금','25 mL'],['내열','140 °C까지'],['외경×높이','70×95 mm'],['포장','10개 / 박스']], badge:'direct', img:'img/glassware-beaker.jpg'},
+  {id:'hilgenberg-cylinder', c:'supplies', s:'실린더', b:'HILGENBERG', m:'HC-250', n:'Measuring Cylinder 250 mL (Class A)', e:'Measuring Cylinder 250 mL Class A',
+   u:'용액 부피 계량', d:'붕규산염 3.3 소재의 250 mL 메스실린더입니다. Class A 등급의 2 mL 눈금과 육각 받침대로 정확하고 안정적인 계량을 돕습니다.',
+   sp:[['용량','250 mL'],['등급','Class A'],['재질','붕규산염 3.3'],['눈금','2 mL'],['받침대','육각 PP'],['포장','1개']], badge:'direct', img:'img/glassware-beaker.jpg'},
+  {id:'htl-micropipet-8ch', c:'supplies', s:'피펫에이드/피펫/팁', b:'HTL', m:'Discovery Comfort 8-Ch', n:'Discovery Comfort 8-Channel MicroPipet (5–50 µL)', e:'Discovery Comfort 8-Channel MicroPipet',
+   u:'96웰 플레이트·마이크로플레이트 분주', d:'8채널로 96웰 플레이트에 한 번에 분주할 수 있는 HTL Discovery Comfort 마이크로피펫입니다. 가벼운 플런저 압력과 오토클레이브 가능 구조를 갖췄습니다.',
+   sp:[['용량 범위','5–50 µL'],['채널','8채널'],['정확도','ISO 8655 기준'],['멸균','오토클레이브 가능'],['적합','96웰 플레이트'],['구성','전용 팁 포함']], badge:'direct', img:'img/pipette-dispenser.jpg'},
+  {id:'htl-pipette-tips-1000', c:'supplies', s:'피펫에이드/피펫/팁', b:'HTL', m:'1000 µL', n:'Discovery Comfort Tips 1000 µL (96개입)', e:'Discovery Comfort Tips 1000 µL',
+   u:'HTL 마이크로피펫 전용 분주', d:'HTL Discovery Comfort 피펫에 맞춘 1000 µL 랙 팁입니다. 균일한 구경과 매끄러운 내벽으로 정확한 분주를 돕습니다.',
+   sp:[['용량','1000 µL'],['구성','랙 96개입'],['호환','HTL Discovery Comfort 피펫'],['재질','폴리프로필렌'],['순도','DNase/RNase free'],['멸균','멸균']], badge:'direct', img:'img/pipette-tips.jpg'},
+  {id:'htl-micropipet-12ch', c:'supplies', s:'피펫에이드/피펫/팁', b:'HTL', m:'Discovery Comfort 12-Ch', n:'Discovery Comfort 12-Channel MicroPipet (30–300 µL)', e:'Discovery Comfort 12-Channel MicroPipet',
+   u:'96웰 플레이트 고속 분주', d:'12채널로 96웰 플레이트를 빠르게 처리하는 HTL Discovery Comfort 마이크로피펫입니다. 30–300 µL 범위로 일반 시약·버퍼 분주에 폭넓게 사용합니다.',
+   sp:[['용량 범위','30–300 µL'],['채널','12채널'],['정확도','ISO 8655 기준'],['멸균','오토클레이브 가능'],['적합','96웰 플레이트'],['구성','전용 팁 포함']], badge:'direct', img:'img/pipette-dispenser.jpg'},
+  {id:'jencons-glass-fiber-filter', c:'supplies', s:'필터/여과', b:'JENCONS(VWR)', m:'GF/C 47 mm', n:'Glass Fiber Filter Circles GF/C 47 mm (100매)', e:'Glass Fiber Filter Circles GF/C 47 mm',
+   u:'부유물·미세 입자 여과', d:'미세한 유리섬유로 만든 47 mm GF/C 여과지입니다. 높은 보류율과 빠른 유속으로 부유물·미세 입자 여과에 사용합니다.',
+   sp:[['지름','47 mm'],['재질','유리섬유'],['등급','GF/C'],['두께','0.26 mm'],['포장','100매 / 박스'],['내열','500 °C까지']], badge:'online', img:'img/filter-syringe.jpg'},
+  {id:'jencons-membrane-filter', c:'supplies', s:'필터/여과', b:'JENCONS(VWR)', m:'47 mm 0.45 µm', n:'Membrane Filter Cellulose Nitrate 47 mm (0.45 µm, 100매)', e:'Cellulose Nitrate Membrane Filter 47 mm 0.45 µm',
+   u:'미생물·입자 시험용 멤브레인 여과', d:'0.45 µm 기공의 셀룰로오스 나이트레이트 멤브레인 필터입니다. 균일한 기공으로 미생물 포집과 입자 시험에 사용합니다.',
+   sp:[['지름','47 mm'],['기공','0.45 µm'],['재질','셀룰로오스 나이트레이트'],['포장','100매 / 박스'],['멸균','비멸균'],['모서리','격자 눈금']], badge:'online', img:'img/filter-syringe.jpg'},
+  {id:'jencons-ashless-filter-paper', c:'supplies', s:'필터/여과', b:'JENCONS(VWR)', m:'110 mm', n:'Ashless Filter Paper 110 mm (100매)', e:'Ashless Filter Paper 110 mm',
+   u:'정량 분석 전 여과·강열 잔량 시험', d:'회분 함량이 매우 낮은 무회 여과지 110 mm입니다. 정량 분석의 침전 여과와 강열 잔량 측정에 적합합니다.',
+   sp:[['지름','110 mm'],['등급','무회 (Ashless)'],['재질','셀룰로오스'],['포장','100매 / 박스'],['여과 속도','중속'],['회분','정량용 저회분']], badge:'online', img:'img/filter-syringe.jpg'},
+  {id:'kikkoman-polypeptone', c:'bio', s:'배양/배지', b:'KIKKOMAN', m:'500 g', n:'Polypeptone 500 g', e:'Polypeptone 500 g',
+   u:'미생물 배지 원료·증식 배양', d:'카제인 효소 분해물을 기반으로 한 미생물학용 폴리펩톤입니다. 아미노산과 펩타이드가 풍부해 다양한 미생물 배지의 질소원으로 사용합니다.',
+   sp:[['형태','분말'],['용량','500 g'],['조성','카제인 효소 분해물'],['용도','미생물 배지 질소원'],['보관','건조 · 냉암소'],['원산지','일본']], badge:'direct', img:'img/media-bottle.jpg'},
+  {id:'kikkoman-malt-extract', c:'bio', s:'배양/배지', b:'KIKKOMAN', m:'500 g', n:'Malt Extract 500 g', e:'Malt Extract 500 g',
+   u:'진균·효모 배지 원료', d:'맥아에서 얻은 미생물학용 맥아엑기스 분말입니다. 당질과 영양 성분이 풍부해 효모·곰팡이 배지의 원료로 사용합니다.',
+   sp:[['형태','분말'],['용량','500 g'],['용도','효모 · 곰팡이 배지 원료'],['보관','건조 · 냉암소'],['수용성','수용성'],['원산지','일본']], badge:'direct', img:'img/media-bottle.jpg'},
+  {id:'kikkoman-soy-peptone', c:'bio', s:'배양/배지', b:'KIKKOMAN', m:'500 g', n:'Soy Peptone 500 g', e:'Soy Peptone 500 g',
+   u:'식물성 질소원 배지·발효 배양', d:'대두 단백질을 효소 분해한 식물성 펩톤입니다. 동물성 원료를 대체하는 질소원으로 미생물 배지와 발효 배양에 사용합니다.',
+   sp:[['형태','분말'],['용량','500 g'],['조성','대두 효소 분해물'],['용도','미생물 배지 질소원'],['보관','건조 · 냉암소'],['원산지','일본']], badge:'direct', img:'img/media-bottle.jpg'},
+  {id:'kirgen-1000ul-tips', c:'supplies', s:'피펫에이드/피펫/팁', b:'KIRGEN', m:'KG-1432 1000 µL', n:'1000 µL Filter Rack Tips (96개입)', e:'1000 µL Filter Rack Tips',
+   u:'대용량 시료의 오염 방지 분주', d:'에어로졸 차단 필터가 내장된 1000 µL 랙 팁입니다. DNase/RNase free·멸균 사양으로 오염에 민감한 분주 작업에 적합합니다.',
+   sp:[['용량','1000 µL'],['필터','에어로졸 차단 필터'],['구성','랙 96개입'],['순도','DNase/RNase free'],['멸균','멸균'],['포장','10랙 / 박스']], badge:'online', img:'img/pipette-tips.jpg'},
+  {id:'kirgen-pcr-plate', c:'supplies', s:'큐벳/플레이트', b:'KIRGEN', m:'KG-9600 96-Well', n:'96-Well PCR Plate (0.2 mL, 10개입)', e:'96-Well PCR Plate 0.2 mL',
+   u:'PCR·qPCR 대량 반응', d:'0.2 mL 웰 용량의 96웰 PCR 플레이트입니다. 균일한 웰 벽 두께로 열전달이 일정하며 DNase/RNase free 사양입니다.',
+   sp:[['웰 수','96웰'],['용량','0.2 mL / 웰'],['재질','폴리프로필렌'],['적합 장비','표준 96웰 열순환기'],['순도','DNase/RNase free'],['포장','10개입']], badge:'online', img:'img/cuvette-pcr.jpg'},
+  {id:'labcon-eclipse-tips-200', c:'supplies', s:'피펫에이드/피펫/팁', b:'LABCON', m:'Eclipse 200 µL', n:'200 µL Eclipse Tips (96개입)', e:'200 µL Eclipse Tips',
+   u:'일반·PCR 시료 분주', d:'LABCON Eclipse 시리즈 200 µL 랙 팁입니다. 매끄러운 내벽과 균일한 구경으로 정확한 분주를 돕고 DNase/RNase free 사양입니다.',
+   sp:[['용량','200 µL'],['구성','랙 96개입'],['재질','폴리프로필렌'],['순도','DNase/RNase free'],['멸균','멸균'],['호환','LABCON · Eclipse 피펫']], badge:'online', img:'img/pipette-tips.jpg'},
+  {id:'labcon-centrifuge-tube-50', c:'supplies', s:'튜브/시험관', b:'LABCON', m:'50 mL', n:'50 mL Centrifuge Tube (멸균, 500개입)', e:'50 mL Centrifuge Tube',
+   u:'대용량 원심분리·시료 보관', d:'미국산 폴리프로필렌 50 mL 원심분리관입니다. 고속 원심분리까지 견디며 눈금과 필기면이 있어 시료 구분이 편리합니다.',
+   sp:[['용량','50 mL'],['재질','폴리프로필렌'],['원심력','최대 12,000 × g'],['눈금','5 mL 단위'],['멸균','멸균'],['포장','500개입 / 케이스']], badge:'online', img:'img/conical-tube.jpg'},
+  {id:'labryday-nitrile-gloves', c:'safety', s:'니트릴 글러브', b:'LABRYDAY', m:'100매', n:'LABRYDAY Nitrile Gloves (100매)', e:'LABRYDAY Nitrile Gloves',
+   u:'실험·위생 작업 시 손 보호', d:'현일랩메이트 자체 브랜드 LABRYDAY의 니트릴 장갑입니다. 무분말·내화학성 니트릴 소재로 실험실과 위생 현장에서 사용합니다.',
+   sp:[['재질','니트릴'],['포장','100매 / 박스'],['분말','무분말'],['색상','블루'],['용도','실험 · 위생'],['멸균','비멸균']], badge:'seller', img:'img/gloves.jpg'},
+  {id:'labryday-sticky-mat', c:'safety', s:'스티키매트', b:'LABRYDAY', m:'24×36 in', n:'Cleanroom Sticky Mat 24×36 in (30매)', e:'Cleanroom Sticky Mat 24×36 in',
+   u:'클린룸·출입구 먼지 제거', d:'클린룸와 실험실 출입구에 깔아 신발과 바퀴의 먼지를 제거하는 점착 매트입니다. 30매가 한 묶음으로 공급됩니다.',
+   sp:[['크기','24×36 in'],['구성','30매 / 묶음'],['층수','30층'],['점착제','아크릴계'],['용도','출입구 먼지 제거'],['색상','블루']], badge:'seller', img:'img/lab-supplies.jpg'},
+  {id:'leica-tissue-cassette', c:'patho', s:'카세트/몰드', b:'LEICA', m:'Surgipath 500개입', n:'Surgipath Tissue Embedding Cassette (500개입)', e:'Surgipath Tissue Embedding Cassette',
+   u:'조직처리·포매 표본 관리', d:'조직처리기와 포매에 사용하는 Leica Surgipath 임베딩 카세트입니다. 가는 구멍으로 시약 침투가 원활하고 필기면으로 표본 구분이 쉽습니다.',
+   sp:[['구성','카세트 본체 · 뚜껑'],['포장','500개입'],['재질','폴리프로필렌'],['구멍','미세 세공'],['적합','조직처리기 · 포매기'],['색상','화이트']], badge:'direct', img:'img/paraffin-oct.jpg'},
+  {id:'leica-microtome-blade', c:'patho', s:'블레이드/블레이드홀더', b:'LEICA', m:'High Profile', n:'Surgipath Microtome Blade High Profile (50개입)', e:'Surgipath Microtome Blade High Profile',
+   u:'파라핀 조직 절편 제작', d:'고경사 타입의 Leica Surgipath 마이크로톰 블레이드입니다. 날카로운 날과 균일한 품질로 파라핀 블록을 얇고 고르게 절편합니다.',
+   sp:[['타입','고경사 (High Profile)'],['날 길이','80 mm'],['포장','50개입 / 박스'],['재질','스테인리스 · 코팅'],['적합','파라핀 블록'],['멸균','비멸균']], badge:'direct', img:'img/blade-scalpel.jpg'},
+  {id:'marienfeld-cover-glass', c:'supplies', s:'카운팅챔버/커버글라스', b:'MARIENFELD', m:'24×24 mm', n:'Cover Glass 24×24 mm (No.1.5, 100매)', e:'Cover Glass 24×24 mm No.1.5',
+   u:'현미경 표본 제작·덮개', d:'독일 MARIENFELD의 24×24 mm 사각 커버글라스입니다. No.1.5 두께(0.16–0.19 mm)로 고배율·형광 현미경 관찰에 적합합니다.',
+   sp:[['크기','24×24 mm'],['두께','No.1.5 (0.16–0.19 mm)'],['재질','붕규산염 유리'],['포장','100매 / 박스'],['멸균','비멸균'],['모서리','사각']], badge:'direct', img:'img/slide-glass.jpg'},
+  {id:'marienfeld-capillary', c:'supplies', s:'튜브/시험관', b:'MARIENFELD', m:'1.5–1.8 mm', n:'Melting Point Capillary Tubes 1.5–1.8 mm (100개입)', e:'Melting Point Capillary Tubes',
+   u:'녹는점 측정·미량 시료 채취', d:'양 끝이 열린 유리 모세관으로 녹는점 측정과 미량 시료 채취에 사용합니다. 균일한 내경으로 시료가 고르게 채워집니다.',
+   sp:[['내경','1.5–1.8 mm'],['길이','100 mm'],['구성','양 끝 개방형'],['재질','붕규산염 유리'],['포장','100개입'],['용도','녹는점 측정']], badge:'direct', img:'img/slide-glass.jpg'},
+  {id:'marliju-1x-pbs', c:'bio', s:'DPBS 버퍼', b:'MARLIJU', m:'MABuff PBS 500 mL', n:'1X PBS Buffer (w/o Ca & Mg) 500 mL', e:'1X PBS Buffer 500 mL',
+   u:'시료 세척·희석·버퍼 교체', d:'칼슘·마그네슘이 없는 1X PBS 완충용액입니다. 즉시 사용할 수 있는 pH 7.4 사양으로 세포 세척과 시료 희석에 사용합니다.',
+   sp:[['농도','1X'],['조성','PBS (w/o Ca & Mg)'],['용량','500 mL'],['pH','7.4 ± 0.1'],['멸균','멸균'],['보관','2–8 °C']], badge:'seller', img:'img/media-bottle.jpg'},
+  {id:'matsunami-mas-gp-slide', c:'patho', s:'슬라이드글라스/라벨러', b:'MATSUNAMI', m:'MAS-GP Type A', n:'MAS-GP Slide Glass (White Frost, 100매)', e:'MAS-GP Slide Glass White Frost',
+   u:'표본 제작·검체 라벨링', d:'한쪽 끝이 흰색으로 불투명 처리된 일본 Matsunami MAS-GP 슬라이드글라스입니다. 필기·라벨 부착이 편리해 병리·조직학 표본 제작에 널리 사용합니다.',
+   sp:[['크기','76×26 mm'],['두께','0.9–1.2 mm'],['프로스트','흰색 한쪽 끝'],['모서리','모따기 (45°)'],['포장','100매 / 박스'],['재질','소다석회 유리']], badge:'direct', img:'img/slide-glass.jpg'},
+  {id:'matsunami-cover-glass-round', c:'supplies', s:'카운팅챔버/커버글라스', b:'MATSUNAMI', m:'18 mm No.1', n:'Circular Cover Glass 18 mm (No.1, 100매)', e:'Circular Cover Glass 18 mm No.1',
+   u:'현미경 관찰·카운팅챔버용 덮개', d:'지름 18 mm 원형 커버글라스입니다. 균일한 두께와 깨끗한 유리면으로 현미경 관찰과 혈구계산판 덮개로 사용합니다.',
+   sp:[['지름','18 mm'],['두께','No.1 (0.13–0.17 mm)'],['재질','붕규산염 유리'],['포장','100매 / 박스'],['모양','원형'],['멸균','비멸균']], badge:'direct', img:'img/slide-glass.jpg'},
+  {id:'medion-ss-agar', c:'bio', s:'미생물 배지', b:'MEDION', m:'MSS-10', n:'Salmonella-Shigella (SS) Agar 10 plate', e:'Salmonella-Shigella Agar 10 Plate',
+   u:'살모넬라·시겔라 분리 배양', d:'살모넬라와 시겔라를 선택적으로 분리하는 SS 한천배지입니다. 10 plate 포장으로 식품·환경 미생물 검사에 사용합니다.',
+   sp:[['조성','Salmonella-Shigella Agar'],['포장','10 plate'],['대상균','Salmonella · Shigella'],['성상','무색 투명 집락'],['보관','2–8 °C'],['원산지','한국']], badge:'seller', img:'img/media-bottle.jpg'},
+  {id:'microgiene-bpw', c:'bio', s:'미생물 배지', b:'MicroGiene', m:'MBW-90', n:'Buffered Peptone Water (BPW) 90 mL × 20병', e:'Buffered Peptone Water 90 mL × 20 Bottles',
+   u:'식품·환경 시료의 증균·희석', d:'식품공전 시료 전처리에 사용하는 멸균 완충 펩톤수(BPW)입니다. 90 mL 병 포장으로 시료 균질화와 증균 배양에 바로 사용합니다.',
+   sp:[['조성','Buffered Peptone Water'],['용량','90 mL × 20병'],['멸균','멸균'],['보관','상온 · 직사광선 회피'],['용도','증균 · 희석'],['원산지','한국']], badge:'seller', img:'img/media-bottle.jpg'},
+  {id:'microgiene-saline', c:'bio', s:'DPBS 버퍼', b:'MicroGiene', m:'MSL-90', n:'멸균 생리식염수 0.85 g/100 mL 90 mL × 20병', e:'Sterile Saline 90 mL × 20 Bottles',
+   u:'시료 희석·세척·채취', d:'0.85 g/100 mL 농도의 멸균 생리식염수입니다. 90 mL 병 포장으로 미생물 검사 시료 희석과 표면 채취에 사용합니다.',
+   sp:[['조성','염화나트륨 0.85 g/100 mL'],['용량','90 mL × 20병'],['멸균','멸균'],['보관','상온 · 직사광선 회피'],['용도','희석 · 세척'],['원산지','한국']], badge:'seller', img:'img/media-bottle.jpg'},
+  {id:'propper-sterilization-reel', c:'supplies', s:'파라필름/필름', b:'PROPPER', m:'100 mm × 200 m', n:'Sterilization Reel 100 mm × 200 m', e:'Sterilization Reel 100 mm × 200 m',
+   u:'수술·검사 기구 멸균 포장', d:'투과성 필름과 복합 소재를 접합한 멸균 롤입니다. 기구 크기에 맞춰 원하는 길이로 잘라 사용하며 증기·에틸렌옥사이드 멸균에 적합합니다.',
+   sp:[['규격','100 mm × 200 m'],['재질','복합 필름 (종이 · PET/PP)'],['적합 멸균','증기 · EO'],['접합부','열접착 가능'],['멸균 표시','화학 지시계 내장'],['포장','1롤']], badge:'online', img:'img/lab-supplies.jpg'},
+  {id:'propper-indicator-strip', c:'supplies', s:'파라필름/필름', b:'PROPPER', m:'Class 4', n:'Steam Chemical Indicator Strip Class 4 (200매)', e:'Steam Chemical Indicator Strip Class 4',
+   u:'증기 멸균 모니터링', d:'증기 멸균 시 색 변화로 멸균 조건 도달 여부를 확인하는 Class 4 화학 지시지입니다. 200매 포장으로 멸균 포장 내부에 함께 넣어 사용합니다.',
+   sp:[['등급','Class 4'],['적용','증기 멸균 (121–134 °C)'],['길이','125 mm'],['포장','200매 / 박스'],['보관','실온 · 건조'],['색 변화','노랑 → 갈색']], badge:'online', img:'img/lab-supplies.jpg'},
+  {id:'propper-tyvek-pouch', c:'supplies', s:'파라필름/필름', b:'PROPPER', m:'90×130 mm', n:'Tyvek Sterilization Pouch 90×130 mm (200매)', e:'Tyvek Sterilization Pouch 90×130 mm',
+   u:'소형 기구 멸균 포장', d:'Tyvek 소재와 투과성 필름을 접합한 셀프실링 멸균 파우치입니다. 증기·플라즈마 멸균에 적합하며 200매 포장으로 공급됩니다.',
+   sp:[['규격','90×130 mm'],['재질','Tyvek · 투과성 필름'],['적합 멸균','증기 · 플라즈마'],['실링','셀프실링'],['지시계','화학 지시계 내장'],['포장','200매 / 박스']], badge:'online', img:'img/lab-supplies.jpg'},
+  {id:'ratiolab-tips-200', c:'supplies', s:'피펫에이드/피펫/팁', b:'RATIOLAB', m:'200 µL', n:'Ratiolab Pipette Tips 200 µL (96개입)', e:'Ratiolab Pipette Tips 200 µL',
+   u:'일반·PCR 시료 분주', d:'독일 RATIOLAB의 200 µL 랙 팁입니다. 균일한 구경과 매끄러운 내벽으로 정확한 분주를 돕고 DNase/RNase free 사양입니다.',
+   sp:[['용량','200 µL'],['구성','랙 96개입'],['재질','폴리프로필렌'],['순도','DNase/RNase free'],['멸균','멸균'],['호환','유니버설 핏']], badge:'online', img:'img/pipette-tips.jpg'},
+  {id:'ratiolab-microplate', c:'supplies', s:'큐벳/플레이트', b:'RATIOLAB', m:'96-Well F-bottom', n:'96-Well Microplate F-bottom (50개입)', e:'96-Well Microplate F-bottom',
+   u:'ELISA·흡광도 분석', d:'평평한 바닥의 96웰 마이크로플레이트입니다. 균일한 웰 바닥으로 ELISA와 흡광도 측정의 재현성을 높입니다.',
+   sp:[['웰 수','96웰'],['바닥','평평 (F-bottom)'],['재질','폴리스티렌'],['포장','50개입'],['멸균','비멸균'],['적합','마이크로플레이트 리더']], badge:'online', img:'img/cuvette-pcr.jpg'},
+  {id:'ratiolab-centrifuge-tube-15', c:'supplies', s:'튜브/시험관', b:'RATIOLAB', m:'15 mL', n:'Centrifuge Tube 15 mL (멸균, 500개입)', e:'Centrifuge Tube 15 mL',
+   u:'원심분리·시료 보관', d:'폴리프로필렌 15 mL 원심분리관입니다. 고속 원심분리를 견디며 눈금과 필기면이 있어 시료 구분이 편리합니다.',
+   sp:[['용량','15 mL'],['재질','폴리프로필렌'],['원심력','최대 10,000 × g'],['눈금','1 mL 단위'],['멸균','멸균'],['포장','500개입 / 케이스']], badge:'online', img:'img/conical-tube.jpg'},
+  {id:'stgobain-tygon-b44', c:'supplies', s:'튜브/시험관', b:'SaintGobain', m:'S3 B-44-4X', n:'Tygon S3 B-44-4X Food & Beverage Tubing (1/4 in ID)', e:'Tygon S3 B-44-4X Food & Beverage Tubing',
+   u:'식품·음료·제약 유체 이송', d:'식품 접촉 규격을 충족하는 Tygon S3 B-44-4X 튜빙입니다. 유연하고 투명하며 식품·음료·제약 공정의 유체 이송에 사용합니다.',
+   sp:[['내경','1/4 in (6.4 mm)'],['외경','3/8 in (9.5 mm)'],['재질','PVC'],['인증','FDA · NSF 51'],['길이','15 m'],['사용 온도','−40 ~ 74 °C']], badge:'online', img:'img/lab-supplies.jpg'},
+  {id:'stgobain-tygon-2375', c:'supplies', s:'튜브/시험관', b:'SaintGobain', m:'2375 Chemical', n:'Tygon 2375 Chemical Tubing (1/4 in ID)', e:'Tygon 2375 Chemical Tubing',
+   u:'강산·용매 등 화학물질 이송', d:'화학물질에 강한 Tygon 2375 튜빙입니다. 산·염기·유기용매 이송과 화학 공정 배관에 사용합니다.',
+   sp:[['내경','1/4 in (6.4 mm)'],['외경','3/8 in (9.5 mm)'],['재질','플루오로엘라스토머'],['내화학','강산 · 염기 · 유기용매'],['길이','15 m'],['사용 온도','−29 ~ 74 °C']], badge:'online', img:'img/lab-supplies.jpg'},
+  {id:'stgobain-tygon-f4040', c:'supplies', s:'튜브/시험관', b:'SaintGobain', m:'F-4040-A', n:'Tygon F-4040-A Fuel & Lubricant Tubing (1/4 in ID)', e:'Tygon F-4040-A Fuel & Lubricant Tubing',
+   u:'오일·연료·윤활유 이송', d:'오일과 연료에 강한 Tygon F-4040-A 튜빙입니다. 황색으로 구분이 쉬우며 연료·윤활유 이송과 장비 배관에 사용합니다.',
+   sp:[['내경','1/4 in (6.4 mm)'],['외경','3/8 in (9.5 mm)'],['재질','PVC'],['내용물','오일 · 연료 · 윤활유'],['길이','15 m'],['사용 온도','−32 ~ 74 °C']], badge:'online', img:'img/lab-supplies.jpg'},
+  {id:'sakura-tissue-oct', c:'patho', s:'파라핀/OCT/크라이오스프레이', b:'SAKURA', m:'Tissue-Tek 118 mL', n:'Tissue-Tek O.C.T. Compound 118 mL', e:'Tissue-Tek O.C.T. Compound',
+   u:'냉동조직 절편 제작·동결 임베딩', d:'수용성 글리콜과 수지 혼합물로 만든 냉동조직 임베딩용 O.C.T. Compound입니다. 냉동조직을 고정해 마이크로톰 냉동절편을 만들 때 사용합니다.',
+   sp:[['용량','118 mL'],['제품명','Tissue-Tek O.C.T. Compound'],['용도','냉동조직 임베딩'],['보관','실온 (동결 회피)'],['성상','점액성 액체'],['원산지','미국']], badge:'direct', img:'img/paraffin-oct.jpg'},
+  {id:'sakura-paraffin-wax', c:'patho', s:'파라핀/OCT/크라이오스프레이', b:'SAKURA', m:'Tissue-Tek 1 kg', n:'Tissue-Tek Paraffin Wax 1 kg', e:'Tissue-Tek Paraffin Wax 1 kg',
+   u:'조직 포매·절편 제작', d:'Tissue-Tek 조직 포매용 파라핀 왁스입니다. 균일한 조직화와 안정적인 절편 형성으로 병리·조직학 표본 제작에 사용합니다.',
+   sp:[['형태','과립형'],['용량','1 kg'],['녹는점','56–58 °C'],['보관','실온 · 건조'],['용도','조직 포매'],['원산지','미국']], badge:'direct', img:'img/paraffin-oct.jpg'},
+  {id:'sanplatec-cylinder', c:'supplies', s:'실린더', b:'SANPLATEC', m:'500 mL', n:'PP Measuring Cylinder 500 mL', e:'PP Measuring Cylinder 500 mL',
+   u:'용액 부피 계량', d:'폴리프로필렌 소재의 500 mL 메스실린더입니다. 깨질 위험이 적고 반투명해 눈금 판독이 편리하며 육각 받침대로 안정적으로 세워 둘 수 있습니다.',
+   sp:[['용량','500 mL'],['재질','폴리프로필렌 (PP)'],['눈금','5 mL'],['받침대','육각'],['내열','120 °C까지'],['포장','1개']], badge:'direct', img:'img/glassware-beaker.jpg'},
+  {id:'sanplatec-beaker', c:'supplies', s:'비커/플라스크', b:'SANPLATEC', m:'500 mL', n:'PP Beaker 500 mL', e:'PP Beaker 500 mL',
+   u:'시약 조제·혼합·세척', d:'폴리프로필렌 소재의 500 mL 비커입니다. 가볍고 깨지지 않아 일상적인 시약 조제와 세척, 용액 옮김에 편리합니다.',
+   sp:[['용량','500 mL'],['재질','폴리프로필렌 (PP)'],['눈금','50 mL'],['내열','120 °C까지'],['스파우트','있음'],['포장','1개']], badge:'direct', img:'img/glassware-beaker.jpg'},
+  {id:'sanplatec-sampling-bottle', c:'supplies', s:'바틀/바이알', b:'SANPLATEC', m:'500 mL', n:'PP Narrow-Mouth Bottle 500 mL (멸균)', e:'PP Narrow-Mouth Bottle 500 mL',
+   u:'시료 채취·보관·운반', d:'폴리프로필렌 소재의 500 mL 좁은 목 시약병입니다. 멸균 상태로 공급되어 시료 채취와 보관, 운반에 사용합니다.',
+   sp:[['용량','500 mL'],['재질','폴리프로필렌 (PP)'],['입구','좁은 목 (Narrow Mouth)'],['마개','PP 나사 마개'],['멸균','멸균'],['포장','1개']], badge:'direct', img:'img/media-bottle.jpg'},
+  {id:'scigen-cryomold', c:'patho', s:'카세트/몰드', b:'SCIGEN', m:'15×15 mm', n:'Disposable Cryomold 15×15 mm (100개입)', e:'Disposable Cryomold 15×15 mm',
+   u:'냉동조직 임베딩·동결 블록 제작', d:'O.C.T. Compound와 함께 냉동조직 블록을 만들 때 쓰는 일회용 크라이오몰드입니다. 균일한 사각 홈으로 정형화된 블록을 만들 수 있습니다.',
+   sp:[['크기','15×15 mm'],['깊이','10 mm'],['포장','100개입'],['재질','폴리프로필렌'],['적합','냉동조직 임베딩'],['멸균','비멸균']], badge:'direct', img:'img/paraffin-oct.jpg'},
+  {id:'scigen-embedding-cassette', c:'patho', s:'카세트/몰드', b:'SCIGEN', m:'500개입', n:'Tissue Embedding Cassette (500개입)', e:'Tissue Embedding Cassette',
+   u:'조직처리·포매 표본 관리', d:'조직처리기와 포매에 사용하는 임베딩 카세트입니다. 가는 세공으로 시약 침투가 원활하고 필기면으로 표본 구분이 쉽습니다.',
+   sp:[['구성','카세트 · 뚜껑'],['포장','500개입'],['재질','폴리프로필렌'],['세공','미세 세공'],['적합','조직처리기 · 포매기'],['색상','화이트']], badge:'direct', img:'img/paraffin-oct.jpg'},
+  {id:'simport-cryovial', c:'supplies', s:'튜브/시험관', b:'SIMPORT', m:'2.0 mL', n:'CryoVial 2.0 mL (100개입, 멸균)', e:'CryoVial 2.0 mL',
+   u:'세포·시료의 초저온 보관', d:'캐나다 SIMPORT의 2.0 mL 크라이오바이알입니다. −196 °C 액체질소까지 견디며 외나사 캡과 실링 와셔로 누액을 방지합니다.',
+   sp:[['용량','2.0 mL'],['내온성','−196 ~ 121 °C'],['재질','폴리프로필렌'],['캡','외나사 · 실링 와셔'],['멸균','멸균'],['포장','100개입']], badge:'direct', img:'img/conical-tube.jpg'},
+  {id:'simport-beaker', c:'supplies', s:'비커/플라스크', b:'SIMPORT', m:'250 mL', n:'PP Beaker 250 mL', e:'PP Beaker 250 mL',
+   u:'시약 조제·혼합·세척', d:'폴리프로필렌 소재의 250 mL 비커입니다. 가볍고 깨지지 않아 일상적인 시약 조제와 세척에 편리합니다.',
+   sp:[['용량','250 mL'],['재질','폴리프로필렌 (PP)'],['눈금','25 mL'],['내열','120 °C까지'],['스파우트','있음'],['포장','1개']], badge:'direct', img:'img/glassware-beaker.jpg'},
+  {id:'simport-staining-rack', c:'patho', s:'염색자/랙', b:'SIMPORT', m:'20매용', n:'Slide Staining Rack 20매용', e:'Slide Staining Rack 20-slide',
+   u:'슬라이드 염색·세척 보관', d:'슬라이드를 한 번에 20매까지 꽂아 염색·세척할 수 있는 스테인리스 스틸 염색 랙입니다. 손잡이가 있어 염색조 사이 이동이 편리합니다.',
+   sp:[['수용','20매'],['재질','스테인리스 스틸'],['손잡이','포함'],['적합','염색조·세척조'],['내부식','내화학 코팅'],['포장','1개']], badge:'direct', img:'img/slide-glass.jpg'},
+  {id:'solarbio-dmem', c:'bio', s:'배양/배지', b:'SolarBio', m:'DMEM High Glucose 500 mL', n:'DMEM High Glucose with L-Glutamine 500 mL', e:'DMEM High Glucose 500 mL',
+   u:'세포배양·세포주 유지', d:'고포도당(4.5 g/L) DMEM 액체배지입니다. L-글루타민이 포함되어 다양한 세포주 배양에 사용합니다.',
+   sp:[['조성','DMEM High Glucose'],['포도당','4.5 g/L'],['L-글루타민','포함'],['용량','500 mL'],['멸균','멸균'],['보관','2–8 °C']], badge:'online', img:'img/media-bottle.jpg'},
+  {id:'solarbio-trypsin', c:'bio', s:'배양/배지', b:'SolarBio', m:'0.25 Trypsin-EDTA', n:'Trypsin-EDTA (0.25 w/v) 100 mL', e:'Trypsin-EDTA 0.25 w/v 100 mL',
+   u:'부착세포 분리·계대배양', d:'트립신 0.25(w/v)과 EDTA 0.02(w/v)가 포함된 세포 분리용 용액입니다. 부착세포를 효율적으로 떼어 내 계대배양과 계수에 사용합니다.',
+   sp:[['농도','Trypsin 0.25 (w/v)'],['EDTA','0.02 (w/v)'],['용량','100 mL'],['멸균','멸균'],['보관','−20 °C'],['용도','부착세포 분리']], badge:'online', img:'img/media-bottle.jpg'},
+  {id:'sp-belart-goggles-anti-fog', c:'safety', s:'안전보호구', b:'SP BELART', m:'Anti-Fog', n:'Anti-Fog Safety Goggles (간접 환기형)', e:'Anti-Fog Safety Goggles',
+   u:'시약·분진으로부터 눈 보호', d:'김서림 방지 코팅이 된 간접 환기형 안전고글입니다. 내충격 렌즈와 부드러운 밀착 패드로 장시간 착용에도 편안합니다.',
+   sp:[['렌즈','폴리카보네이트 · 김서림 방지'],['환기','간접 환기형'],['안면 밀착','소프트 패드'],['규격','ANSI Z87.1'],['렌즈 색상','투명'],['끈','조절 가능']], badge:'online', img:'img/lab-supplies.jpg'},
+  {id:'sp-belart-face-shield', c:'safety', s:'안전보호구', b:'SP BELART', m:'Full-Length', n:'Full-Length Face Shield (투명, 머리띠형)', e:'Full-Length Face Shield',
+   u:'시약 비산·분비물로부터 얼굴 보호', d:'얼굴 전체를 가리는 투명 풀페이스 쉴드입니다. 머리띠형으로 착용이 간편하며 비산 액체와 입자로부터 얼굴을 보호합니다.',
+   sp:[['형태','풀페이스'],['렌즈','투명 폴리카보네이트'],['두께','1.0 mm'],['착용','머리띠형 · 조절'],['재사용','반복 사용 가능'],['규격','ANSI Z87.1']], badge:'online', img:'img/lab-supplies.jpg'},
+  {id:'sp-belart-lab-coat', c:'safety', s:'안전보호구', b:'SP BELART', m:'30 gsm', n:'Disposable Lab Coat 30 gsm (10개입)', e:'Disposable Lab Coat 30 gsm',
+   u:'실험·위생 작업 시 의복 보호', d:'가벼운 30 gsm 부직포 일회용 랩코트입니다. 시약·미생물 오염으로부터 작업복을 보호하며 10개입으로 공급됩니다.',
+   sp:[['소재','폴리프로필렌 부직포'],['평량','30 gsm'],['형태','앞여밈 · 긴 소매'],['포장','10개입'],['사이즈','L (프리)'],['색상','화이트']], badge:'online', img:'img/lab-supplies.jpg'},
+  {id:'surgicrafts-scalpel-handle', c:'patho', s:'블레이드/블레이드홀더', b:'SURGICRAFTS', m:'No.3', n:'Scalpel Handle No.3 (스테인리스)', e:'Scalpel Handle No.3',
+   u:'수술·해부용 블레이드 장착', d:'No.10·No.11·No.12·No.15 블레이드에 맞는 스테인리스 스칼펠 핸들 No.3입니다. 미끄럼 방지 홈이 있어 정밀 해부에 편리합니다.',
+   sp:[['규격','No.3'],['재질','스테인리스 스틸'],['호환 블레이드','No.10 · 11 · 12 · 15'],['길이','125 mm'],['표면','무광 처리'],['멸균','오토클레이브 가능']], badge:'direct', img:'img/blade-scalpel.jpg'},
+  {id:'surgicrafts-dressing-forceps', c:'patho', s:'블레이드/블레이드홀더', b:'SURGICRAFTS', m:'130 mm', n:'Dressing Forceps 130 mm (스테인리스)', e:'Dressing Forceps 130 mm',
+   u:'조직·드레싱 집기·해부 보조', d:'끝이 가늘게 처리된 130 mm 스테인리스 드레싱 핀셋입니다. 적당한 탄성과 그립으로 조직 집기와 해부 보조에 사용합니다.',
+   sp:[['길이','130 mm'],['재질','스테인리스 스틸'],['끝단','가는끝 (Fine)'],['형태','직선'],['멸균','오토클레이브 가능'],['포장','1개']], badge:'direct', img:'img/blade-scalpel.jpg'},
+  {id:'swabon-mswab-pbs', c:'bio', s:'미생물 배지', b:'SWABON', m:'MG-SSPB-10', n:'M-Swab Kit (PBS, 10개입)', e:'M-Swab Kit PBS 10 ea',
+   u:'표면·손 위생검사 시료 채취', d:'인산완충식염수(PBS)가 포함된 멸균 스왑 키트입니다. 표면과 손의 미생물 검사 시료를 채취해 즉시 검사에 사용할 수 있습니다.',
+   sp:[['구성','스왑 · 멸균 PBS'],['수량','10개입 / 팩'],['멸균','멸균'],['용도','표면 · 손 검사'],['보관','실온'],['원산지','한국']], badge:'seller', img:'img/lab-supplies.jpg'},
+  {id:'swabon-mswab-bpw', c:'bio', s:'미생물 배지', b:'SWABON', m:'MG-SSBPW-10', n:'M-Swab Kit (BPW, 10개입)', e:'M-Swab Kit BPW 10 ea',
+   u:'식품·환경 시료의 미생물 채취', d:'완충 펩톤수(BPW)가 포함된 멸균 스왑 키트입니다. 시료 채취 후 회복·증균을 거쳐 미생물 검사에 사용합니다.',
+   sp:[['구성','스왑 · 멸균 BPW'],['수량','10개입 / 팩'],['멸균','멸균'],['용도','표면 · 식품 검사'],['보관','실온'],['원산지','한국']], badge:'seller', img:'img/lab-supplies.jpg'},
+  {id:'swabon-dry-swab', c:'bio', s:'미생물 배지', b:'SWABON', m:'MG-SSD-10', n:'Dry Swab Kit (멸균, 10개입)', e:'Dry Swab Kit Sterile 10 ea',
+   u:'건조 표면·장비의 시료 채취', d:'액체 배지 없이 멸균 스왑만으로 구성된 건조 스왑 키트입니다. 채취 후 원하는 배지나 희석액에 옮겨 검사합니다.',
+   sp:[['구성','멸균 스왑 · 스틱'],['수량','10개입 / 팩'],['멸균','멸균'],['용도','건조 시료 채취'],['보관','실온'],['원산지','한국']], badge:'seller', img:'img/lab-supplies.jpg'},
+  {id:'tbs-staining-dish', c:'patho', s:'염색자/랙', b:'TBS', m:'10매용', n:'Slide Staining Dish 10매용 (유리)', e:'Slide Staining Dish 10-slide',
+   u:'슬라이드 염색·시약 처리', d:'슬라이드 10매를 한 번에 담을 수 있는 유리 염색조입니다. 두꺼운 유리 벽으로 염색·세척 시약에 안정적으로 사용합니다.',
+   sp:[['수용','10매'],['재질','붕규산염 유리'],['뚜껑','포함'],['내화학','염색 시약 대응'],['크기','염색 랙 호환'],['포장','1개']], badge:'direct', img:'img/slide-glass.jpg'},
+  {id:'tbs-microscope-slide', c:'patho', s:'슬라이드글라스/라벨러', b:'TBS', m:'Charged 76×26', n:'Charged Microscope Slides 76×26 mm (100매)', e:'Charged Microscope Slides',
+   u:'조직·세포 표본 제작', d:'양전하 처리된 현미경 슬라이드입니다. 조직 절편과 세포가 잘 부착되어 염색·세척 과정에서 탈락을 줄입니다.',
+   sp:[['크기','76×26 mm'],['표면','양전하 처리'],['모서리','모따기'],['포장','100매 / 박스'],['재질','소다석회 유리'],['적합','조직 절편 · 세포 도말']], badge:'direct', img:'img/slide-glass.jpg'},
+  {id:'vitlab-pfa-beaker', c:'supplies', s:'비커/플라스크', b:'VITLAB', m:'PFA 250 mL', n:'PFA Beaker 250 mL', e:'PFA Beaker 250 mL',
+   u:'불산·고순도 시약 취급', d:'고순도 PFA 소재의 250 mL 비커입니다. 불산과 강산, 유기용매에도 견디고 금속 이온 용출이 적어 미량 분석에 적합합니다.',
+   sp:[['용량','250 mL'],['재질','PFA (불소수지)'],['내열','−200 ~ 260 °C'],['내화학','불산 · 강산 · 유기용매'],['눈금','50 mL'],['포장','1개']], badge:'direct', img:'img/glassware-beaker.jpg'}
 ];
 /* ───────────── 품목별 상세 보강 데이터 — 주요 특징(f) · 적용 분야(a) ───────────── */
 const DETAIL = {
@@ -1567,11 +1822,266 @@ const DETAIL = {
     a:['버퍼 조제','시료 세척','일반 실험 버퍼','면역조직화학 세척']},
   'swabon-mswab': {
     f:['표면·손 미생물 검사용 멸균 스왑 키트','멸균 식염수(saline) 포함으로 채취 즉시 사용','10개입 팩 포장','실온 보관'],
-    a:['표면 위생검사','손 위생검사','HACCP 모니터링','미생물 검사 시료 채취']}
+    a:['표면 위생검사','손 위생검사','HACCP 모니터링','미생물 검사 시료 채취']},
+  'vantor-syringe-filter': {
+    f:['PES 0.22 µm 멤브레인으로 빠른 여과와 낮은 단백질 흡착','25 mm 지름·루어락 접속으로 주사기에 바로 장착','감마선 멸균·개별 포장으로 즉시 사용 가능','100개입 박스 포장으로 일상 여과에 넉넉'],
+    a:['배지·버퍼 소량 멸균 여과','HPLC 시료 전처리 여과','단백질 용액 여과','시약·완충액 입자 제거']},
+  'vantor-centrifuge-tube-50': {
+    f:['최대 12,000 × g 고속 원심분리 대응','5 mL 눈금·필기면으로 시료 확인과 구분이 편리','멸균 공급으로 세포배양 작업에 바로 사용','500개입 대용량 케이스 포장'],
+    a:['세포·세균 원심분리','배지·버퍼 분주','시료 보관·운반','단백질 침전 실험']},
+  'vantor-cover-glass': {
+    f:['No.1 두께(0.13–0.17 mm)로 고배율 관찰에 표준','22×22 mm 사각형으로 표본 크기에 폭넓게 대응','균일한 두께와 청정 유리면으로 선명한 상','100매 박스 포장으로 상비용에 적합'],
+    a:['조직·세포 염색 표본 제작','배양 세포 형태 관찰','일반 광학현미경 관찰','미생물 도말 표본']},
+  'axygen-200ul-filter-tips': {
+    f:['에어로졸 차단 필터로 피펫 본체·시료 간 교차오염 방지','DNase/RNase free·비발열원으로 핵산 실험에 적합','랙 96개입·10랙 박스 포장으로 반복 작업 편리','대부분의 200 µL 마이크로피펫에 호환'],
+    a:['PCR·qPCR 반응 세팅','RNA 추출·시약 분주','임상 검체 분주','오염 민감 시료 옮김']},
+  'axygen-pcr-tube': {
+    f:['얇은 벽 설계로 열전달이 빠르고 균일','표준 96웰 열순환기·8연 캡과 호환','DNase/RNase free·비발열원 사양','각 관에 번호 표시가 있어 시료 구분 편리'],
+    a:['PCR·qPCR 반응','유전자 증폭·시퀀싱','효소 반응 세팅','검체 분주·보관']},
+  'cellpath-biopsy-capsule': {
+    f:['가는 망 구조로 미세 생검 조직의 유실 방지','뚜껑 일체형으로 조직처리·포매 과정 다용','조직처리 용매에 견디는 폴리프로필렌 소재','100개입 포장으로 병리실 상비에 적합'],
+    a:['미세 생검 조직 처리','조직처리기·포매 작업','병리 검사실 표본 준비','작은 조직 조각 보관']},
+  'cellpath-paraffin-wax': {
+    f:['56–58 °C 녹는점으로 표준 포매 온도에 적합','과립형으로 계량·용해가 쉽고 균질','균일한 조직화와 안정적인 절편 형성','1 kg 팩 포장으로 포매기 보충에 편리'],
+    a:['조직 포매·블록 제작','마이크로톰 절편','병리·조직학 검사실','연구용 조직 표본 제작']},
+  'citotest-cryovial': {
+    f:['−196 °C 액체질소~121 °C 오토클레이브 대응','외나사 캡·실링 와셔로 누액 방지','흰색 필기면으로 시료명·날짜 표기','멸균 공급으로 세포 동결보존에 바로 사용'],
+    a:['세포주 동결보존','DNA·RNA 시료 보관','초저온 냉동고 보관','바이오뱅크 시료 관리']},
+  'citotest-cell-culture-plate': {
+    f:['세포배양 표면 처리로 세포 부착·증식 균일','96웰 평평 바닥으로 흡광도 측정에 적합','뚜껑 포함·멸균 공급으로 오염 위험 최소화','50개입 포장으로 대량 시험에 넉넉'],
+    a:['세포 증식·독성 시험','ELISA·흡광도 분석','화학물질 스크리닝','제약·바이오 연구실']},
+  'cowie-ptfe-flask': {
+    f:['고순도 PTFE로 불산·왕수·유기용매에도 내성','−200 ~ 260 °C 넓은 사용 온도 범위','넓은 바닥으로 교반 시 안정적','코팅 없는 일체 성형으로 내구성 우수'],
+    a:['불산·강산 용액 반응','유기용매 추출·교반','반도체·소재 분석 전처리','극저온·고온 시험']},
+  'cowie-ptfe-bottle': {
+    f:['접액부 전체 PTFE로 강산·용매 장기 보관 가능','PTFE 나사 마개로 기밀성 우수','−200 ~ 260 °C 온도에 견디는 구조','시약 분주·보관을 한 병으로 해결'],
+    a:['불산·강산 시약 보관','유기용매 보관','고순도 시약 보관','반도체·소재 실험실']},
+  'cowie-ptfe-crucible': {
+    f:['PTFE 소재로 불산·강산 회화에 적합','뚜껑 포함으로 가열 중 오염·비산 방지','−200 ~ 260 °C 사용 온도','유리·금속 도가니와 달리 불산에도 견딤'],
+    a:['불산 시료 회화·증발','강산 분해 전처리','소재 분석 시험','지질·광물 전처리']},
+  'dlab-micropipet': {
+    f:['100–1000 µL 용량 범위로 일반 분주에 폭넓게 대응','오토클레이브 멸균 가능한 내열 구조','용량 잠금 장치로 작업 중 용량 변화 방지','ISO 8655 기준 보정으로 재현성 확보'],
+    a:['시약·버퍼 분주','세포배양 배지 분주','시료 희석','일반 분자생물학 실험']},
+  'drummond-pipet-aid-elite': {
+    f:['1–100 mL 피펫 폭넓게 호환','가변 속도 조절로 점도 있는 시료에도 대응','0.2 µm 소수성 필터로 오염 차단','가벼운 본체로 장시간 분주 피로 감소'],
+    a:['세포배양 배지 분주','대용량 버퍼·시약 옮김','배지병·원심분리관 분주','실험 교육·실습']},
+  'drummond-dialamatic': {
+    f:['양변위 방식으로 고점도·휘발성 시료에 정확','다이얼 설정으로 용량 조절이 간편','유리 캐필러리 팁으로 내화학성 우수','분해·세척이 쉬워 오염 관리 용이'],
+    a:['고점도 시료 분주','오일·글리세린 분주','휘발성 용매 분주','미량 정량 실험']},
+  'dwk-duran-flask': {
+    f:['DURAN® 붕규산염 3.3 유리로 내열·내화학성 우수','50 mL 눈금으로 조제량 확인 용이','140 °C 내열로 오토클레이브 대응','넓은 바닥으로 교반 시 안정적'],
+    a:['배지 조제·교반','적정·반응 실험','용액 보관·운반','대학·연구소 실험실']},
+  'dwk-duran-beaker': {
+    f:['DURAN® 붕규산염 3.3 유리로 내열·내화학성 우수','낮은 형태·스파우트로 교반과 용액 옮김 편리','50 mL 눈금으로 계량 확인 용이','140 °C 내열로 가열·오토클레이브 대응'],
+    a:['시약 조제·혼합','가열·교반 실험','용액 옮김','일반 초자 실험']},
+  'eagle-volumetric-flask': {
+    f:['Class A 정확도 등급으로 표준용액 조제에 적합','붕규산염 3.3 소재로 내화학성 우수','PE 마개 포함으로 전용 가능','ISO 1042 규격에 따른 정밀 눈금'],
+    a:['표준용액 조제','시료 정밀 희석','분석·QC 실험실','적정용 용액 제조']},
+  'eagle-cylinder': {
+    f:['Class A 등급·1 mL 눈금으로 정밀 계량','붕규산염 3.3 소재로 내열·내화학성 우수','육각 받침대로 넘어짐 방지','스파우트로 용액 붓기 편리'],
+    a:['시약·용액 부피 계량','배지 조제 시 계량','표준용액 분주','일반 초자 실험']},
+  'feather-microtome-blade-a35': {
+    f:['고경사 타입으로 다양한 마이크로톰 홀더에 호환','균일한 날 폭으로 얇고 고른 절편 형성','내마모 코팅으로 단단한 조직도 오래 사용','50개입 박스 포장으로 병리실 상비에 적합'],
+    a:['파라핀 조직 절편','수지 블록 절편','병리 검사실','연구용 조직학 표본 제작']},
+  'feather-surgical-blade-15': {
+    f:['작은 절개·정밀 해부에 적합한 No.15 날형','스테인리스 소재로 날카로움과 내구성','개별 멸균 포장으로 사용 직전까지 청결','No.3·No.7 스칼펠 핸들에 호환'],
+    a:['동물·조직 해부','표본 채취','병리 검사실','의공학·연구실 절개']},
+  'glassco-beaker': {
+    f:['붕규산염 3.3 소재로 내열·내화학성 우수','10 mL 눈금·스파우트로 소용량 조제 편리','100 mL 소용량으로 시약 계량에 적합','ISO 3819 규격에 따른 균일한 품질'],
+    a:['소용량 시약 조제','용액 혼합·가열','염색·전처리 용기','대학·연구소 실험실']},
+  'glassco-reagent-bottle': {
+    f:['붕규산염 3.3 유리로 내화학·내열성 우수','GL 45 PP 마개로 밀폐·개봉이 편리','100 mL 눈금으로 잔량 확인 가능','ISO 4796 규격에 따른 균일한 나사산'],
+    a:['시약·용액 보관','배지 보관','완충액 조제 보관','실험실 상비 시약병']},
+  'halyard-purple-nitrile-xtend': {
+    f:['커프 연장형으로 손목·전완까지 추가 보호','항암제·화학물질 투과 시험 통과','무분말 니트릴로 피부 자극 감소','장갑 끝 텍스처로 젖은 상태에서도 그립 양호'],
+    a:['항암제 조제·투여','화학물질 취급','검사·진료실','제약·병원 약제실']},
+  'halyard-lavender-nitrile': {
+    f:['부드러운 니트릴 소재로 장시간 착용 편안','무분말 사양으로 피부 자극과 오염 우려 감소','라벤더 색상으로 장갑 교체 시점 구분 용이','100매 박스 포장으로 위생 관리에 편리'],
+    a:['환자 문진·검사','실험실 일반 작업','식품·위생 검사','클리닉·요양 현장']},
+  'hilgenberg-bottle-1000': {
+    f:['1000 mL 대용량으로 배지·버퍼 보관에 적합','붕규산염 3.3 유리로 내열·내화학성 우수','두꺼운 벽면으로 파손 위험 감소','100 mL 눈금으로 잔량 확인 편리'],
+    a:['대용량 시약·용액 보관','배지 보관','버퍼 조제 보관','실험실 상비 용기']},
+  'hilgenberg-beaker': {
+    f:['붕규산염 3.3 소재로 140 °C까지 내열','25 mL 눈금·스파우트로 조제·옮김 편리','넓은 바닥으로 교반 시 안정적','10개 박스 포장으로 실험실 상비에 적합'],
+    a:['시약 조제·혼합','가열·교반 실험','용액 옮김','일반 초자 실험']},
+  'hilgenberg-cylinder': {
+    f:['Class A 등급·2 mL 눈금으로 정밀 계량','붕규산염 3.3 소재로 내열·내화학성 우수','육각 받침대로 넘어짐 방지','250 mL 용량으로 중간 규모 계량에 적합'],
+    a:['시약·용액 부피 계량','배지 조제 계량','표준용액 분주','일반 초자 실험']},
+  'htl-micropipet-8ch': {
+    f:['8채널로 96웰 플레이트 분주 시간 단축','5–50 µL 범위로 ELISA·PCR 세팅에 적합','오토클레이브 가능한 내열 구조','가벼운 플런저 압력으로 반복 분주 피로 감소'],
+    a:['ELISA·마이크로플레이트 분주','PCR·qPCR 반응 세팅','세포배양 배지 교체','시료 희석·분주']},
+  'htl-pipette-tips-1000': {
+    f:['HTL Discovery Comfort 피펫 전용으로 안정적 밀착','균일한 구경·매끄러운 내벽으로 정확한 분주','DNase/RNase free·멸균 사양','랙 96개입 포장으로 반복 작업 편리'],
+    a:['시약·버퍼 분주','세포배양 배지 분주','시료 희석','일반 분자생물학 실험']},
+  'htl-micropipet-12ch': {
+    f:['12채널로 96웰 플레이트를 한 번에 처리','30–300 µL 범위로 일반 시약 분주에 폭넓게 대응','오토클레이브 가능한 내열 구조','채널 간 균일한 분주량으로 재현성 확보'],
+    a:['ELISA·마이크로플레이트 분주','세포배양 배지 교체','시료 희석','제약·바이오 연구실']},
+  'jencons-glass-fiber-filter': {
+    f:['GF/C 등급 유리섬유로 미세 입자 보류율 높음','0.26 mm 두께로 빠른 여과 속도','500 °C 내열로 강열 잔량 시험에 적합','47 mm 지름으로 일반 여과기에 호환'],
+    a:['부유물질(SS) 측정','미세 입자 여과','수질·환경 분석','강열 잔량 시험']},
+  'jencons-membrane-filter': {
+    f:['0.45 µm 균일 기공으로 미생물 포집에 적합','격자 눈금으로 집락 계수 편리','셀룰로오스 나이트레이트 소재로 높은 보류율','47 mm 지름으로 표준 여과 장치에 호환'],
+    a:['미생물 막여과 시험','수질 검사','입자 오염 분석','제약·식품 QC']},
+  'jencons-ashless-filter-paper': {
+    f:['저회분 무회 여과지로 정량 분석에 적합','110 mm 지름으로 깔때기에 폭넓게 호환','균일한 섬유 구조로 일관된 여과 속도','100매 박스 포장으로 상비하기 편리'],
+    a:['침전물 정량 여과','강열 잔량 시험','시료 전처리 여과','환경·식품 분석']},
+  'kikkoman-polypeptone': {
+    f:['카제인 효소 분해물로 아미노산·펩타이드 풍부','각종 미생물 배지의 질소원으로 폭넓게 사용','수용성 분말로 배지 조제가 간편','500 g 포장으로 배지 제조에 넉넉'],
+    a:['미생물 배지 조제','증식·증균 배양','대장균 배양','발효·식품 미생물 시험']},
+  'kikkoman-malt-extract': {
+    f:['맥아 유래 당질·영양 성분이 풍부','효모·곰팡이 배지의 탄소원·영양원으로 적합','수용성 분말로 배지 조제가 간편','500 g 포장으로 상비하기 넉넉'],
+    a:['효모·곰팡이 배지 조제','진균 배양','발효 실험','식품 미생물 검사']},
+  'kikkoman-soy-peptone': {
+    f:['대두 유래 식물성 펩톤으로 동물성 원료 대체','아미노산·펩타이드가 풍부해 미생물 증식 촉진','수용성 분말로 배지 조제가 간편','500 g 포장으로 배지 제조에 넉넉'],
+    a:['식물성 배지 조제','미생물 증식 배양','발효 배양','식품·환경 미생물 검사']},
+  'kirgen-1000ul-tips': {
+    f:['에어로졸 차단 필터로 피펫 본체 오염 방지','DNase/RNase free·멸균 사양','1000 µL 대용량 필터 팁으로 시약 분주에 적합','랙 96개입 포장으로 반복 작업 편리'],
+    a:['시약·버퍼 대용량 분주','PCR·분자생물학 반응 세팅','세포배양 배지 분주','오염 민감 시료 옮김']},
+  'kirgen-pcr-plate': {
+    f:['96웰 0.2 mL 플레이트로 대량 PCR 반응에 적합','균일한 벽 두께로 웰 간 열전달 일정','DNase/RNase free·비발열원 사양','표준 96웰 열순환기·실링 필름과 호환'],
+    a:['PCR·qPCR 반응','유전자 발현 분석','시퀀싱 라이브러리 준비','대량 검체 스크리닝']},
+  'labcon-eclipse-tips-200': {
+    f:['매끄러운 내벽·균일한 구경으로 정확한 분주','DNase/RNase free·멸균 사양','96개입 랙 포장으로 반복 작업 편리','Eclipse 시리즈 피펫과 안정적 호환'],
+    a:['PCR·qPCR 반응 세팅','시약·시료 분주','세포배양 보조','일반 분자생물학 실험']},
+  'labcon-centrifuge-tube-50': {
+    f:['최대 12,000 × g 고속 원심분리 대응','5 mL 눈금·필기면으로 시료 구분 편리','멸균 공급으로 세포배양에 바로 사용','500개입 대용량 케이스 포장'],
+    a:['세포·세균 원심분리','배지·버퍼 분주','시료 보관·운반','단백질 침전 실험']},
+  'labryday-nitrile-gloves': {
+    f:['니트릴 소재로 내화학성·내구성 우수','무분말 사양으로 피부 자극 감소','장갑 끝 텍스처로 그립 양호','100매 박스 포장으로 상비하기 편리'],
+    a:['실험실 일반 작업','시약·용매 취급','식품·위생 검사','청소·관리 작업']},
+  'labryday-sticky-mat': {
+    f:['30층 점착 시트로 한 묶음으로 오래 사용','아크릴계 점착제로 미세 먼지·분진 제거','24×36 in 크기로 출입구에 적합','번짐 방지 필름으로 바닥 보호'],
+    a:['클린룸 출입구','바이오·제약 연구실','병원 무균 구역','정밀 전자·소재 생산실']},
+  'leica-tissue-cassette': {
+    f:['미세 세공으로 조직처리 시약 침투 원활','뚜껑 일체형으로 처리·포매 과정 다용','필기면에 검체 번호 표기 가능','500개입 포장으로 병리실 대량 사용에 적합'],
+    a:['조직처리·포매','병리 검사실 표본 관리','연구용 조직학','조직 블록 보관']},
+  'leica-microtome-blade': {
+    f:['고경사 타입으로 마이크로톰 홀더에 안정적 장착','균일한 날 폭으로 얇고 고른 절편 형성','내마모 코팅으로 단단한 조직에도 오래 사용','50개입 박스 포장으로 병리실 상비에 적합'],
+    a:['파라핀 조직 절편','병리 검사실','조직학 연구','수지 블록 절편']},
+  'marienfeld-cover-glass': {
+    f:['No.1.5 두께로 고배율·형광 현미경에 표준','24×24 mm 사각형으로 큰 표본에도 대응','독일 정밀 유리로 두께 편차 최소','100매 박스 포장으로 상비에 적합'],
+    a:['조직·세포 염색 표본','형광 현미경 관찰','배양 세포 형태 관찰','병리·조직학 검사실']},
+  'marienfeld-capillary': {
+    f:['1.5–1.8 mm 균일 내경으로 시료가 고르게 충전','양 끝 개방형으로 시료 채취·삽입이 간편','붕규산염 유리로 내열성 우수','100개입 포장으로 실험실 상비에 적합'],
+    a:['녹는점·비점 측정','미량 시료 채취','모세관 현상 실험','정밀 분석 전처리']},
+  'marliju-1x-pbs': {
+    f:['1X 농도로 희석 없이 바로 사용','무칼슘·무마그네슘 조성으로 세포 세척에 적합','pH 7.4 ± 0.1로 안정적인 완충력','멸균 공급으로 오염 우려 최소화'],
+    a:['세포 세척·버퍼 교체','시료 희석','면역염색 세척','일반 분자생물학 실험']},
+  'matsunami-mas-gp-slide': {
+    f:['한쪽 끝 흰색 프로스트 처리로 필기·라벨 편리','모따기 모서리로 안전하게 취급','균일한 두께로 현미경 관찰에 안정적','100매 박스 포장으로 병리실 상비에 적합'],
+    a:['병리·조직학 표본 제작','세포 도말 표본','염색 표본 제작','일반 광학현미경 관찰']},
+  'matsunami-cover-glass-round': {
+    f:['균일한 두께로 현미경 상이 선명','18 mm 원형으로 카운팅챔버·배양 접시 관찰에 적합','붕규산염 유리로 내화학성 우수','100매 박스 포장으로 상비하기 편리'],
+    a:['혈구계산판 관찰','배양 세포 관찰','미생물 현미경 관찰','일반 표본 제작']},
+  'medion-ss-agar': {
+    f:['살모넬라·시겔라 선택 분리용 SS 한천배지','10 plate 포장으로 검사에 바로 사용','제조일로부터 3개월 이내 신선 공급','2–8 °C 냉장 보관 규격'],
+    a:['살모넬라·시겔라 검출','식품 미생물 검사','식중독균 모니터링','위생 검사']},
+  'microgiene-bpw': {
+    f:['식품공전 시료 전처리용 BPW','90 mL 병 포장으로 균질화에 바로 사용','멸균 공급으로 오염 우려 최소화','상온 보관으로 취급이 편리'],
+    a:['식품 미생물 검사','시료 균질화·희석','손상균 회복 증균','HACCP 모니터링']},
+  'microgiene-saline': {
+    f:['등장성 생리식염수로 시료 희석에 적합','90 mL 병 포장으로 검사에 바로 사용','멸균 공급으로 오염 우려 최소화','상온 보관으로 취급이 편리'],
+    a:['미생물 검사 시료 희석','표면·손 채취 보조','세포·조직 세척','일반 위생 검사']},
+  'propper-sterilization-reel': {
+    f:['원하는 길이로 잘라 기구 크기에 맞게 포장','증기·에틸렌옥사이드 멸균에 적합','필름 투과성으로 멸균제 침투 원활','화학 지시계 내장으로 멸균 여부 확인'],
+    a:['수술·검사 기구 멸균 포장','병원 중앙공급실','치과·개인 의원','실험실 기구 멸균']},
+  'propper-indicator-strip': {
+    f:['Class 4 등급으로 멸균 조건 도달 여부 확인','121–134 °C 증기 멸균 사이클에 대응','색 변화가 뚜렷해 판독이 쉬움','200매 포장으로 멸균 포장마다 1매씩 사용'],
+    a:['증기 멸균 모니터링','중앙공급실 품질 관리','치과·의원 멸균 확인','실험실 오토클레이브 관리']},
+  'propper-tyvek-pouch': {
+    f:['Tyvek 소재로 멸균 후 방균 성능 우수','셀프실링 방식으로 별도 실링기 없이 사용','증기·플라즈마 멸균에 모두 적합','화학 지시계 내장으로 멸균 여부 확인'],
+    a:['소형 수술·검사 기구 포장','치과·의원 멸균','실험실 기구 멸균','중앙공급실 보조 포장']},
+  'ratiolab-tips-200': {
+    f:['유니버설 핏으로 대부분의 200 µL 피펫에 호환','균일한 구경·매끄러운 내벽으로 정확한 분주','DNase/RNase free·멸균 사양','96개입 랙 포장으로 반복 작업 편리'],
+    a:['PCR·qPCR 반응 세팅','시약·시료 분주','세포배양 보조','일반 분자생물학 실험']},
+  'ratiolab-microplate': {
+    f:['평평한 F-bottom 바닥으로 흡광도 측정에 적합','96웰 균일 바닥으로 재현성 우수','표준 마이크로플레이트 리더와 호환','50개입 포장으로 검사에 넉넉'],
+    a:['ELISA·면역 분석','단백질 정량(BCA·Bradford)','세포독성 시험','흡광도 스크리닝']},
+  'ratiolab-centrifuge-tube-15': {
+    f:['최대 10,000 × g 원심분리 대응','1 mL 눈금·필기면으로 시료 구분 편리','멸균 공급으로 세포배양에 바로 사용','500개입 케이스 포장으로 대량 사용에 적합'],
+    a:['세포·세균 원심분리','시료 보관·운반','배지·버퍼 분주','단백질 침전 실험']},
+  'stgobain-tygon-b44': {
+    f:['식품 접촉 FDA·NSF 51 규격 충족','투명한 튜빙으로 유체 흐름 확인 용이','유연해 배관·펌핑이 쉬움','−40 ~ 74 °C 사용 온도로 폭넓게 대응'],
+    a:['식품·음료 이송','제약·바이오 공정 유체 이송','배지·버퍼 이송','정량 펌프 튜빙']},
+  'stgobain-tygon-2375': {
+    f:['플루오로엘라스토머 소재로 강산·용매에 견딤','투명도가 높아 유체 확인이 편리','유연성이 좋아 배관이 쉬움','화학 공정·분석 장비 배관에 적합'],
+    a:['강산·염기 이송','유기용매 이송','화학 공정 배관','분석 장비 튜빙']},
+  'stgobain-tygon-f4040': {
+    f:['오일·연료·윤활유에 강한 내성','황색 튜빙으로 용도 구분이 쉬움','유연해 좁은 공간 배관도 용이','−32 ~ 74 °C 사용 온도로 폭넓게 대응'],
+    a:['연료·오일 이송','윤활유 공급 배관','장비 정비·시험','산업용 유체 배관']},
+  'sakura-tissue-oct': {
+    f:['냉동조직을 고정해 균일한 냉동절편 형성','수용성 조성으로 염색·면역염색에 영향 적음','118 mL 용량으로 상비하기 적합','Tissue-Tek 냉동절편 시스템과 호환'],
+    a:['냉동조직 절편','동결 임베딩','병리·조직학 검사실','단백질·효소 보존 연구']},
+  'sakura-paraffin-wax': {
+    f:['56–58 °C 녹는점으로 표준 포매 온도에 적합','과립형으로 계량·용해가 간편','균일한 조직화로 안정적인 절편 형성','1 kg 팩 포장으로 포매기 보충에 편리'],
+    a:['조직 포매·블록 제작','마이크로톰 절편','병리·조직학 검사실','연구용 조직 표본 제작']},
+  'sanplatec-cylinder': {
+    f:['PP 소재로 깨질 위험이 적어 안전','반투명 바디로 눈금 판독이 편리','육각 받침대로 안정적으로 세워 둠','120 °C 내열로 온수 세척 가능'],
+    a:['시약·용액 부피 계량','배지 조제 계량','일반 초자 대체','실험실 상비 기구']},
+  'sanplatec-beaker': {
+    f:['PP 소재로 가볍고 깨지지 않아 안전','50 mL 눈금·스파우트로 조제·옮김 편리','120 °C 내열로 온수 세척 가능','금속 이온 용출 우려가 적어 분석 전처리에도 적합'],
+    a:['시약 조제·혼합','용기·기구 세척','용액 옮김','일반 실험실 작업']},
+  'sanplatec-sampling-bottle': {
+    f:['좁은 목 설계로 시료 채취·분주가 편리','PP 소재로 깨짐 없이 운반 가능','멸균 공급으로 시료 오염 방지','밀폐 나사 마개로 누액 방지'],
+    a:['시료 채취·보관','현장 시료 운반','시약 분주 용기','수질·환경 시료 보관']},
+  'scigen-cryomold': {
+    f:['15×15 mm 표준 크기로 정형화된 냉동 블록 제작','O.C.T. Compound와 함께 안정적인 임베딩','일회용으로 교차오염 방지','100개입 포장으로 병리실 상비에 적합'],
+    a:['냉동조직 임베딩','동결절편 블록 제작','병리·조직학 검사실','연구용 냉동 표본']},
+  'scigen-embedding-cassette': {
+    f:['미세 세공으로 조직처리 시약 침투 원활','뚜껑 일체형으로 처리·포매 과정 다용','필기면에 검체 번호 표기 가능','500개입 포장으로 병리실 대량 사용에 적합'],
+    a:['조직처리·포매','병리 검사실 표본 관리','연구용 조직학','조직 블록 보관']},
+  'simport-cryovial': {
+    f:['−196 °C 액체질소~121 °C 오토클레이브 대응','외나사 캡·실링 와셔로 누액 방지','흰색 필기면으로 시료명·날짜 표기','멸균 공급으로 세포 동결보존에 바로 사용'],
+    a:['세포주 동결보존','DNA·RNA 시료 보관','초저온 냉동고 보관','바이오뱅크 시료 관리']},
+  'simport-beaker': {
+    f:['PP 소재로 가볍고 깨지지 않아 안전','25 mL 눈금·스파우트로 조제·옮김 편리','120 °C 내열로 온수 세척 가능','실험실 상비에 적합한 표준 용량'],
+    a:['시약 조제·혼합','용기·기구 세척','용액 옮김','일반 실험실 작업']},
+  'simport-staining-rack': {
+    f:['20매를 한 번에 염색·세척해 작업 시간 단축','스테인리스 스틸로 내부식성 우수','손잡이 포함으로 염색조 이동이 편리','슬라이드 간격이 일정해 염색이 고르게 됨'],
+    a:['H&E 염색·면역염색','슬라이드 세척·건조','병리 검사실','조직학 연구']},
+  'solarbio-dmem': {
+    f:['고포도당 4.5 g/L로 에너지 요구가 높은 세포에 적합','L-글루타민 포함으로 별도 첨가 불필요','멸균 액체배지로 바로 사용','500 mL 용량으로 일반 배양에 적합'],
+    a:['세포주 유지·증식','단백질 발현 배양','세포독성 시험','제약·바이오 연구실']},
+  'solarbio-trypsin': {
+    f:['트립신·EDTA 조성으로 효율적인 세포 분리','멸균 공급으로 세포 배양에 바로 사용','100 mL 용량으로 상비하기 적합','−20 °C 보관으로 효소 활성 유지'],
+    a:['부착세포 계대배양','세포 수 확보','세포 계수·분주','배양 실험 전처리']},
+  'sp-belart-goggles-anti-fog': {
+    f:['김서림 방지 코팅으로 장시간 작업에도 시야 선명','간접 환기 구조로 화학물질 비산 차단','소프트 패드로 얼굴에 부드럽게 밀착','ANSI Z87.1 내충격 규격 충족'],
+    a:['시약 조제·분주','분진·비산 작업','일반 실험실','공정·제조 현장']},
+  'sp-belart-face-shield': {
+    f:['풀페이스 투명 쉴드로 얼굴 전체 보호','머리띠형 조절 구조로 착용·탈착이 간편','1.0 mm 내충격 렌즈로 비산 액체 차단','반복 세척해 재사용 가능'],
+    a:['시약 비산 작업','강산·유기용매 취급','환자 분비물 대응','교육·실습 현장']},
+  'sp-belart-lab-coat': {
+    f:['30 gsm 부직포로 가볍고 시약 비산 차단','일회용으로 교차오염 방지','앞여밈·긴 소매로 상·하의 보호','10개입 포장으로 실험실 상비에 적합'],
+    a:['실험실 일반 작업','시약·미생물 취급','위생·검사 현장','교육·실습']},
+  'surgicrafts-scalpel-handle': {
+    f:['No.3 규격으로 No.10·11·12·15 블레이드 호환','스테인리스 스틸로 내식성·내구성 우수','미끄럼 방지 홈으로 정밀 해부에 편리','오토클레이브 멸균 가능'],
+    a:['동물·조직 해부','병리 검사실','표본 채취','연구실 절개']},
+  'surgicrafts-dressing-forceps': {
+    f:['가는끝 설계로 미세 조직 집기에 적합','스테인리스 스틸로 내식성·내구성 우수','적당한 탄성으로 그립감 우수','오토클레이브 멸균 가능'],
+    a:['조직·표본 집기','해부 작업 보조','드레싱·검사실','연구실 실험 보조']},
+  'swabon-mswab-pbs': {
+    f:['멸균 PBS 포함으로 채취 즉시 검사 가능','표면·손 미생물 검사용 멸균 스왑','10개입 팩 포장으로 검사에 편리','실온 보관으로 취급이 간편'],
+    a:['표면 위생검사','손 위생검사','HACCP 모니터링','식품·환경 미생물 검사']},
+  'swabon-mswab-bpw': {
+    f:['멸균 BPW 포함으로 손상균 회복에 유리','표면·식품 미생물 채취용 멸균 스왑','10개입 팩 포장으로 검사에 편리','실온 보관으로 취급이 간편'],
+    a:['식품 미생물 검사','표면 위생검사','HACCP 모니터링','환경 미생물 채취']},
+  'swabon-dry-swab': {
+    f:['액체 없이 멸균 스왑만으로 구성','채취 후 원하는 배지·희석액에 옮겨 사용','개별 멸균 포장으로 오염 방지','10개입 팩 포장으로 검사에 편리'],
+    a:['건조 표면 시료 채취','장비·기구 미생물 검사','환경 모니터링','미생물 검사 시료 준비']},
+  'tbs-staining-dish': {
+    f:['10매 수용으로 염색·세척을 한 번에 처리','붕규산염 유리로 염색 시약에 내화학성 우수','뚜껑 포함으로 시약 증발·오염 방지','염색 랙과 호환되는 표준 크기'],
+    a:['H&E 염색·면역염색','슬라이드 세척·세정','병리 검사실','조직학 연구']},
+  'tbs-microscope-slide': {
+    f:['양전하 표면 처리로 조직·세포 부착력 우수','염색·세척 과정에서 표본 탈락 감소','모따기 모서리로 안전한 취급','100매 박스 포장으로 병리실 상비에 적합'],
+    a:['조직 절편 제작','세포 도말 표본','면역조직화학 염색','병리·조직학 검사실']},
+  'vitlab-pfa-beaker': {
+    f:['PFA 소재로 불산·강산·유기용매에 견딤','금속 이온 용출이 적어 미량 분석에 적합','−200 ~ 260 °C 넓은 사용 온도','50 mL 눈금으로 조제량 확인 편리'],
+    a:['불산·강산 시료 처리','미량 금속 분석 전처리','고순도 시약 조제','반도체·소재 실험실']}
 };
 
 /* 성적서(CoA)·MSDS 규칙 — 화학물질 포함 품목은 MSDS 제공 */
-const MSDS_IDS = new Set(['cowie-ptfe-beaker','etc-parafilm','propper-pouch','leica-paraplast','leica-paraplast-plus','scigen-oct','scigen-cryospray','marliju-1x-dpbs','marliju-10x-dpbs','marliju-tsb','microgiene-dpbs','microgiene-tsb','medion-tsa','medion-tbx','medion-bg-sulfa','kikkoman-yeast-extract','solarbio-pbs','swabon-mswab']);
+const MSDS_IDS = new Set(['cowie-ptfe-beaker','etc-parafilm','propper-pouch','leica-paraplast','leica-paraplast-plus','scigen-oct','scigen-cryospray','marliju-1x-dpbs','marliju-10x-dpbs','marliju-tsb','microgiene-dpbs','microgiene-tsb','medion-tsa','medion-tbx','medion-bg-sulfa','kikkoman-yeast-extract','solarbio-pbs','swabon-mswab','cellpath-paraffin-wax','kikkoman-polypeptone','kikkoman-malt-extract','kikkoman-soy-peptone','marliju-1x-pbs','medion-ss-agar','microgiene-bpw','microgiene-saline','sakura-tissue-oct','sakura-paraffin-wax','solarbio-dmem','solarbio-trypsin','swabon-mswab-pbs','swabon-mswab-bpw']);
 
 /* ───────────── 공지사항 · 랩스토리 · 안내 모달 문서 ───────────── */
 const INFO_DOCS = {
@@ -1648,10 +2158,10 @@ const INFO_DOCS = {
   'about': {
     kicker:'회사소개 · ABOUT LABPROUD',
     title:'회사소개 · 랩프라우드 labproud — 실험실 종합 견적 카탈로그',
-    lead:'랩프라우드(labproud)는 대학·연구소·병원 검사실·제약·바이오·식품·환경 기관의 연구자와 구매 담당자를 위해 42개 브랜드, 85개 품목을 5대 카테고리로 정리한 실험실 전문 B2B 견적 카탈로그입니다.',
+    lead:'랩프라우드(labproud)는 대학·연구소·병원 검사실·제약·바이오·식품·환경 기관의 연구자와 구매 담당자를 위해 42개 브랜드, 170개 품목을 5대 카테고리로 정리한 실험실 전문 B2B 견적 카탈로그입니다.',
     secs:[
       {h:'운영 방식', p:'모든 품목은 규격·사양·포장단위 중심으로 소개합니다. 견적함에 담아 문의하시면 담당자가 재고·납기·결제 조건을 확인해 영업일 1일 이내에 견적서를 회신드립니다.',
-       list:['42개 브랜드 · 85개 품목 · 5대 카테고리(실험·연구소모품 / 실험·연구장비 / 병리·진단 / 안전·보호용품 / 바이오·생명과학)','온라인전용 · 본사직송 · 입점사 배지로 공급 창고 구분','해외 42개 브랜드 직수입 및 국내 공급 병행']},
+       list:['42개 브랜드 · 170개 품목 · 5대 카테고리(실험·연구소모품 / 실험·연구장비 / 병리·진단 / 안전·보호용품 / 바이오·생명과학)','온라인전용 · 본사직송 · 입점사 배지로 공급 창고 구분','해외 42개 브랜드 직수입 및 국내 공급 병행']},
       {h:'주요 고객',
        list:['대학·국공립 연구소 실험실','병원·의원 병리·진단 검사실','제약·바이오·제조 기업 연구소','식품·환경·위생 검사기관','기업·기관 구매 담당자 및 납품(딜러)회원']},
       {h:'랩프라우드가 드리는 것',

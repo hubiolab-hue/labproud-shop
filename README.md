@@ -1,13 +1,13 @@
 # 랩프라우드 labproud — 정적 쇼핑몰 (Vercel 배포용)
 
-실험실 소모품·장비·병리·진단·안전·보호용품·바이오 품목을 **42개 브랜드**와 **5대 카테고리**로 구분한 견적 전용 정적 카탈로그입니다.  
+실험실 소모품·장비·병리·진단·안전·보호용품·바이오 품목을 **42개 브랜드**(브랜드별 4~5종, 총 **170개 품목**)와 **5대 카테고리**로 구분한 견적 전용 정적 카탈로그입니다.  
 외부 CDN·외부 URL·빌드 도구가 전혀 없는 순수 정적 사이트(HTML 1장 + 스튜디오 이미지 20장)로, Vercel에 그대로 올리면 바로 배포됩니다.
 
 ## 파일 구성
 
 | 파일 | 설명 |
 |---|---|
-| `index.html` | 미니앱과 동일한 완성본 (42개 브랜드 · 85개 품목 · 검색 · 브랜드관 · 견적함 · 상세 모달(주요 특징·적용 분야·제출 서류/공급 안내·연관 품목) · 공지사항/랩스토리 · FAQ · 안내 모달) |
+| `index.html` | 미니앱과 동일한 완성본 (42개 브랜드 · 170개 품목 · 검색 · 브랜드관 · 견적함 · 상세 모달(주요 특징·적용 분야·제출 서류/공급 안내·연관 품목) · 공지사항/랩스토리 · FAQ · 안내 모달) |
 | `img/` | 상품·카테고리·브랜드용 스튜디오 이미지 20장 (`bsc.jpg`, `centrifuge.jpg`, `freezer.jpg`, `hero-autoclave.jpg`, `incubator.jpg`, `lab-supplies.jpg`, `ultrasonic.jpg`, `waterbath.jpg` 외 품목별 12종) |
 | `vercel.json` | 정적 라우팅(`cleanUrls`, `trailingSlash: false`), 보안 헤더, 캐시 헤더 |
 | `package.json` | 프로젝트 메타데이터 (`labproud-shop`) |
@@ -57,6 +57,14 @@ cd projects/labproud-vercel
 npx vercel login
 npx vercel --prod
 ```
+
+### 방법 C — 압축 파일(zip)을 풀어 Vercel 대시보드에 업로드
+
+`projects/labproud-vercel.zip`은 이 폴더의 배포 파일(`index.html`, `img/`, `vercel.json`, `package.json`, `README.md`)만 담은 패키지입니다(`.git` 제외).
+
+1. zip 파일의 압축을 풉니다.
+2. Vercel 대시보드 → **Add New → Project** → 저장소 연결 없이 **Upload**에서 압축을 푼 폴더를 끌어다 놓거나, CLI에서 해당 폴더로 이동해 `npx vercel --prod`를 실행합니다.
+3. Framework Preset은 **Other**, Build Command·Output Directory는 비워 둔 채 Deploy를 누르면 바로 배포됩니다.
 
 ### 참고
 
