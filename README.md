@@ -10,6 +10,8 @@
 | `index.html` | 미니앱과 동일한 완성본 (42개 브랜드 · 1,000개 품목 · 24개씩 페이지네이션/더 보기 · 검색 · 브랜드관 · 견적함 · 상세 모달(주요 특징·적용 분야·제출 서류/공급 안내·연관 품목) · 공지사항/랩스토리 · FAQ · 안내 모달) |
 | `img/` | 상품·카테고리·브랜드용 스튜디오 이미지 20장 (`bsc.jpg`, `centrifuge.jpg`, `freezer.jpg`, `hero-autoclave.jpg`, `incubator.jpg`, `lab-supplies.jpg`, `ultrasonic.jpg`, `waterbath.jpg` 외 품목별 12종) |
 | `img/sprite/` | 제품 사진 스프라이트 시트 53장 (`s01.jpg`~`s53.jpg`, 각 2×2 = 4개 제품 사진, 총 212컷) |
+| `robots.txt` | 검색 크롤러 수집 허용 및 `sitemap.xml` 위치 안내 |
+| `sitemap.xml` | 메인 URL·카테고리(`?cat=` 5종)·주요 섹션 앵커 URL을 담은 사이트맵 |
 | `vercel.json` | 정적 라우팅(`cleanUrls`, `trailingSlash: false`), 보안 헤더, 캐시 헤더 |
 | `package.json` | 프로젝트 메타데이터 (`labproud-shop`) |
 | `README.md` | 이 문서 |
@@ -21,6 +23,8 @@
 - **저장 값**: 견적함(`lpq_<제품ID>`)과 최근 입력한 견적 요청 정보(`lpreq_*`)는 브라우저 `localStorage`에만 저장되는 순수 정적 웹 규격입니다. 서버·백엔드가 없습니다.
 - **외부 요청 0건**: 폰트는 Pretendard를 이름으로만 지정하고, 아이콘은 인라인 SVG, 이미지는 로컬 `img/`만 사용합니다.
 - **안내 콘텐츠**: 상단 내비·푸터의 고객센터 / A/S / 입점문의 / 회사소개 링크와 공지사항·랩스토리 카드 4종이 상세 안내 모달을 열며, 자주 묻는 질문(FAQ)은 아코디언으로 펼쳐집니다.
+- **운영사 정보**: 상호 `래빗랩스`, 주소 `경기도 성남시 고등동 603 B156`, 연락처 `010-6610-2589`, 이메일 `rabbitlabs808@gmail.com`을 푸터 정적 HTML과 회사소개·고객센터·A/S·입점 모달에 반영했습니다. 푸터에는 5대 카테고리와 취급 브랜드 42개 이름이 정적 HTML로 들어 있습니다.
+- **검색 노출(SEO)**: `<title>`·`meta description`·`keywords`·`canonical`·`robots`·Open Graph·Twitter Card·JSON-LD(`WebSite` + `Organization` + `Store`) 구조화 데이터를 `<head>`에 넣었습니다. `?cat=supplies|equip|patho|safety|bio`, `?brand=브랜드명`, `?q=검색어` 파라미터로 카탈로그 필터에 바로 진입할 수 있습니다.
 - **반응형**: 모바일(360px~)·태블릿·데스크톱(1240px) 대응, `prefers-color-scheme` 다크모드 지원, `<html data-wide>` 선언.
 
 ## 로컬 미리보기
