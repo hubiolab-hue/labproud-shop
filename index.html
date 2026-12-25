@@ -212,7 +212,7 @@ p{margin:0}
 .nav-link.active::after{content:""; position:absolute; left:15px; right:15px; bottom:0; height:3px; border-radius:3px 3px 0 0; background:var(--accent)}
 .nav-spacer{flex:1 1 auto}
 .nav-note{flex:0 0 auto; font-size:11.5px; color:var(--quiet); padding-right:6px; white-space:nowrap}
-@media (max-width:760px){ .nav-note{display:none} }
+@media (max-width:1300px){ .nav-note{display:none} }
 
 /* 전체 카테고리 메가 패널 */
 .mega{background:var(--card); border-top:1px solid var(--line); border-bottom:3px solid var(--brand); box-shadow:var(--shadow-card)}
@@ -607,6 +607,30 @@ footer{background:#0A2038; color:#C7D8EA; margin-top:30px; padding:26px 0 24px}
 .im-actions{display:flex; flex-wrap:wrap; gap:8px; margin-top:16px}
 .im-actions .btn{min-height:44px}
 .linkbtn{border:0; background:none; padding:0; color:var(--brand-2); font:inherit; font-weight:800; font-size:12.5px; display:inline-flex; align-items:center; gap:4px; min-height:32px}
+
+/* ───────── 바이오허브 · 실험실 계산기 연결 ───────── */
+.nav-ext{flex:0 0 auto; display:inline-flex; align-items:center; gap:4px; height:44px; padding:0 12px; border-radius:10px; font-size:13px; font-weight:800; color:var(--brand-2); text-decoration:none; white-space:nowrap}
+.nav-ext .ico{width:14px; height:14px}
+.nav-ext:hover{background:var(--brand-soft)}
+.nav-ext.calc{color:var(--ok)}
+.nav-ext.calc:hover{background:var(--ok-soft)}
+.sites-band{background:linear-gradient(135deg, var(--brand-soft), #E6F4F3); border:1px solid var(--line); border-radius:var(--r); padding:20px 18px; display:grid; gap:14px}
+@media (prefers-color-scheme: dark){ .sites-band{background:linear-gradient(135deg, var(--brand-soft), #0E2A2A)} }
+.sites-head h2{font-size:20px; font-weight:800; display:flex; align-items:center; gap:9px; flex-wrap:wrap; margin:0}
+.sites-head h2 .en{font-size:12px; font-weight:800; letter-spacing:.05em; color:var(--brand-2); text-transform:uppercase}
+.sites-head p{margin-top:5px; font-size:13px; color:var(--quiet); max-width:760px}
+.sites-grid{display:grid; grid-template-columns:1fr; gap:10px}
+@media (min-width:760px){ .sites-grid{grid-template-columns:repeat(2, minmax(0,1fr))} }
+.site-card{display:flex; align-items:center; gap:12px; background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px 15px; text-decoration:none; color:var(--text); box-shadow:var(--shadow-card); min-width:0; transition:transform .12s ease-out, box-shadow .14s ease-out}
+.site-card:hover{box-shadow:0 0 0 1.5px var(--brand-2)}
+.site-card .sc-ico{flex:0 0 42px; width:42px; height:42px; border-radius:12px; display:inline-flex; align-items:center; justify-content:center; background:var(--brand-soft); color:var(--brand-2)}
+.site-card .sc-ico.teal{background:var(--ok-soft); color:var(--ok)}
+.site-card .sc-ico .ico{width:22px; height:22px}
+.site-card .sc-body{flex:1; min-width:0; display:grid; gap:3px}
+.site-card .sc-body b{font-size:15px; font-weight:800; letter-spacing:-.01em}
+.site-card .sc-body span{font-size:12.5px; color:var(--quiet); line-height:1.45}
+.site-card .sc-go{flex:0 0 auto; font-size:12px; font-weight:800; color:var(--brand-2); white-space:nowrap}
+@media (max-width:560px){ .site-card .sc-go{display:none} }
 </style>
 
 <!-- Vercel Web Analytics (free Hobby plan) -->
@@ -699,6 +723,8 @@ footer{background:#0A2038; color:#C7D8EA; margin-top:30px; padding:26px 0 24px}
       <button class="nav-link" type="button" data-info="as" data-nav="as">A/S</button>
       <button class="nav-link" type="button" data-info="partner" data-nav="partner">입점문의</button>
       <button class="nav-link" type="button" data-info="about" data-nav="about">회사소개</button>
+      <a class="nav-ext" href="https://biohub-three.vercel.app/" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#ic-dna"/></svg>바이오허브</a>
+      <a class="nav-ext calc" href="https://biohub-three.vercel.app/calc.html" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#ic-flask"/></svg>실험실 계산기</a>
       <span class="nav-spacer"></span>
       <span class="nav-note">A~V · ㄱ 42개 브랜드 · 5대 카테고리</span>
     </div>
@@ -884,6 +910,30 @@ footer{background:#0A2038; color:#C7D8EA; margin-top:30px; padding:26px 0 24px}
       </div>
     </div>
   </section>
+
+  <!-- ───────── 바이오허브 · 실험실 계산기 연결 ───────── -->
+  <section class="sec" id="sites">
+    <div class="wrap">
+      <div class="sites-band">
+        <div class="sites-head">
+          <h2>함께 쓰는 래빗랩스 실험실 서비스 <span class="en">More from RabbitLabs</span></h2>
+          <p>생명과학 뉴스·실험Q&amp;A·Bio마켓 포털과 무료 실험실 계산기를 랩프라우드와 함께 운영합니다.</p>
+        </div>
+        <div class="sites-grid">
+          <a class="site-card" href="https://biohub-three.vercel.app/" target="_blank" rel="noopener">
+            <span class="sc-ico"><svg class="ico" aria-hidden="true"><use href="#ic-dna"/></svg></span>
+            <span class="sc-body"><b>바이오허브 BioHub</b><span>생명과학 뉴스 1,000건 · 실험Q&amp;A 1,000건 · Bio마켓 1,000개</span></span>
+            <span class="sc-go">biohub-three.vercel.app →</span>
+          </a>
+          <a class="site-card" href="https://biohub-three.vercel.app/calc.html" target="_blank" rel="noopener">
+            <span class="sc-ico teal"><svg class="ico" aria-hidden="true"><use href="#ic-flask"/></svg></span>
+            <span class="sc-body"><b>실험실 계산기 5종</b><span>희석 · 몰농도 · RPM↔RCF · PCR 마스터믹스 · OD260</span></span>
+            <span class="sc-go">무료 계산기 →</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
 </main>
 
 <footer>
@@ -926,6 +976,8 @@ footer{background:#0A2038; color:#C7D8EA; margin-top:30px; padding:26px 0 24px}
         <button type="button" data-info="partner">입점 · 딜러 문의</button>
         <button type="button" data-info="cs">고객센터 안내</button>
         <button type="button" data-info="as">A/S 안내</button>
+        <a href="https://biohub-three.vercel.app/" target="_blank" rel="noopener">바이오허브 (BioHub) — 뉴스·실험Q&amp;A·Bio마켓</a>
+        <a href="https://biohub-three.vercel.app/calc.html" target="_blank" rel="noopener">실험실 계산기 5종 (무료)</a>
         <button type="button" id="footQuote">견적함 열기</button>
       </div>
     </div>
