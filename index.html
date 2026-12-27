@@ -528,6 +528,12 @@ footer{background:#0A2038; color:#C7D8EA; margin-top:30px; padding:26px 0 24px}
 .receipt .rc-list div{display:flex; justify-content:space-between; gap:10px; padding:8px 11px; font-size:12px; border-bottom:1px solid var(--line)}
 .receipt .rc-list div:last-child{border-bottom:0}
 .receipt .rc-list span:last-child{font-weight:800; flex:0 0 auto}
+.q-foot-links{display:grid; grid-template-columns:1fr 1fr; gap:8px}
+.q-foot-links .btn{min-height:44px; font-size:12.5px; padding:0 10px}
+.q-send{display:flex; flex-direction:column; gap:8px}
+.q-send .btn{min-height:54px; font-size:15px}
+.q-sync{font-size:11.5px; line-height:1.5; color:var(--quiet); text-align:center}
+.q-sync.ok{color:var(--brand-2); font-weight:700}
 
 /* 토스트 */
 .toast{position:fixed; left:50%; transform:translateX(-50%); bottom:calc(84px + env(safe-area-inset-bottom)); z-index:110; background:#0D1B2A; color:#fff; border-radius:999px; padding:11px 16px; font-size:13px; font-weight:700; display:flex; align-items:center; gap:10px; box-shadow:0 10px 28px rgb(0 0 0 / .32); max-width:calc(100vw - 28px)}
@@ -656,6 +662,7 @@ footer{background:#0A2038; color:#C7D8EA; margin-top:30px; padding:26px 0 24px}
     <symbol id="ic-chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
     <symbol id="ic-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V5h6v2M6.5 7l1 12.5h9l1-12.5M10 11v5M14 11v5"/></symbol>
     <symbol id="ic-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+    <symbol id="ic-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></symbol>
     <symbol id="ic-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></symbol>
     <symbol id="ic-tag" viewBox="0 0 24 24"><path d="M4 12V5a1 1 0 0 1 1-1h7l8 8-8 8z"/><circle cx="8.5" cy="8.5" r="1.3"/></symbol>
     <symbol id="ic-star" viewBox="0 0 24 24"><path d="M12 4l2.4 5.1 5.6.7-4.1 3.9 1 5.6L12 16.6 7.1 19.3l1-5.6L4 9.8l5.6-.7z"/></symbol>
@@ -901,7 +908,7 @@ footer{background:#0A2038; color:#C7D8EA; margin-top:30px; padding:26px 0 24px}
       <div class="cs-band">
         <div>
           <h2>찾으시는 품목이 없으신가요?</h2>
-          <p>42개 브랜드 외의 품목도 견적 문의로 안내해 드립니다. 채팅으로 품목명·규격을 알려주시면 담당자가 확인해 드립니다.</p>
+          <p>42개 브랜드 외의 품목도 견적 문의로 안내해 드립니다. 전화(010-6610-2589)나 이메일(rabbitlabs808@gmail.com)로 품목명·규격을 알려주시면 담당자가 확인해 드립니다.</p>
         </div>
         <div class="cs-contact">
           <a class="btn btn-accent" href="tel:01066102589"><svg class="ico" aria-hidden="true"><use href="#ic-phone"/></svg>010-6610-2589</a>
@@ -4957,7 +4964,7 @@ const FAQS = [
   {q:'대량 구매나 납품(딜러)회원 혜택이 있나요?',
    a:'<b>있습니다.</b> 대학·연구소·병원·기업의 정기·대량 발주는 수량과 발주 계획에 따른 맞춤 견적, 전담 담당자 배정, 납기 우선 배정으로 안내드립니다. 딜러회원 등록은 견적 요청사항란에 “딜러회원 등록 희망”을 기재하거나 이메일로 신청하시면 절차를 안내드립니다.'},
   {q:'카탈로그에 없는 품목도 문의할 수 있나요?',
-   a:'<b>문의하실 수 있습니다.</b> 42개 브랜드 외의 품목도 브랜드·제품명·규격·수량을 알려주시면 공급 가능 여부와 납기를 확인해 회신드립니다. 채팅으로 품목명과 규격을 보내주시면 담당자가 확인해 드립니다.'}
+   a:'<b>문의하실 수 있습니다.</b> 42개 브랜드 외의 품목도 브랜드·제품명·규격·수량을 알려주시면 공급 가능 여부와 납기를 확인해 회신드립니다. 전화·이메일로 품목명과 규격을 보내주시면 담당자가 확인해 드립니다.'}
 ];
 
 /* ───────────── 상태 · 저장 ───────────── */
@@ -4973,6 +4980,15 @@ const state = {
   form:{org:'', name:'', contact:'', memo:''}
 };
 const BADGE_TXT = {online:'온라인전용', direct:'본사직송', seller:'입점사'};
+
+/* 랩프라우드 견적 문의 연락처 · 온라인 접수(Supabase) 설정 */
+const QUOTE_CONTACT = {email:'rabbitlabs808@gmail.com', phone:'01066102589', phoneLabel:'010-6610-2589'};
+const QUOTE_SB = {
+  url:'https://desodfsunmayogkxwabg.supabase.co',
+  key:'sb_publishable_EBK4j6SF-1hinFOOCfJePA_hCPdI8Og',
+  table:'quote_requests',
+  enabled:false /* quote_requests 테이블(quote_requests.sql) 적용 후 true로 켜면 온라인 접수 저장이 시작됩니다 */
+};
 
 function loadState(){
   try{ state.form.org = localStorage.getItem(LS.org) || ''; state.form.name = localStorage.getItem(LS.name) || ''; state.form.contact = localStorage.getItem(LS.contact) || ''; state.form.memo = localStorage.getItem(LS.memo) || ''; }catch(e){}
@@ -5554,6 +5570,103 @@ function captureForm(){
   if(c) state.form.contact = c.value;
   if(m) state.form.memo = m.value;
 }
+/* ───────────── 견적 문의 메일 · 온라인 접수 ───────────── */
+function currentQuoteDraft(){
+  captureForm();
+  const ids = cartIds();
+  return {
+    no:null,
+    org:(state.form.org||'').trim(),
+    name:(state.form.name||'').trim(),
+    contact:(state.form.contact||'').trim(),
+    memo:(state.form.memo||'').trim(),
+    items:ids.map(id=>{
+      const p = PRODUCTS.find(x=>x.id===id), it = state.cart[id];
+      return {id, b:p.b, n:p.n, m:p.m, s:p.s, qty:it.qty, v:it.v||null, f:it.f||null};
+    })
+  };
+}
+function quoteMailto(r){
+  const items = Array.isArray(r.items) ? r.items : [];
+  const totalQty = items.reduce((a,b)=>a+(b.qty||0),0);
+  const subject = `[랩프라우드 견적 요청]${r.no ? ' ' + r.no : ''} · ${r.org || '기관명 미입력'} · ${items.length}개 품목`;
+  const memo = (r.memo || '').trim();
+  const head = [
+    `랩프라우드(labproud) 견적 요청${r.no ? ' · 접수번호 ' + r.no : ''}`,
+    '',
+    `기관·회사명: ${r.org || ''}`,
+    `담당자명: ${r.name || '-'}`,
+    `연락처: ${r.contact || ''}`
+  ];
+  if(memo) head.push(`요청사항: ${memo.length > 400 ? memo.slice(0, 400) + '…' : memo}`);
+  head.push('', `[요청 품목] ${items.length}개 품목 · 총 ${totalQty}개`);
+  const tail = ['', '위 품목의 견적과 납기를 회신해 주세요. 감사합니다.', '— 랩프라우드(labproud) · 래빗랩스'];
+  const build = lines => 'mailto:' + QUOTE_CONTACT.email + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(lines.join('\r\n'));
+  const itemLine = (it, i) => `${i+1}. [${it.b}] ${it.n}${it.m ? ' (' + it.m + ')' : ''} × ${it.qty}${it.v ? ' · ' + it.v : ''}${it.f ? ' / ' + it.f : ''}`;
+  const itemLines = items.map(itemLine);
+  let n = itemLines.length;
+  let url = build([...head, ...itemLines, ...tail]);
+  /* 일부 메일 앱의 URI 길이 제한을 넘지 않도록, 길면 뒤쪽 품목 줄을 줄이고 안내 문구로 대체 */
+  while(n > 1 && url.length > 6500){
+    n = Math.max(1, Math.floor(n * 0.8));
+    url = build([...head, ...itemLines.slice(0, n), `… 외 ${itemLines.length - n}개 품목 (접수번호${r.no ? ' ' + r.no : ''}로 확인)`, ...tail]);
+  }
+  return url;
+}
+let quoteSbLibPromise = null;
+function loadQuoteSbLib(){
+  if(window.supabase) return Promise.resolve(true);
+  if(quoteSbLibPromise) return quoteSbLibPromise;
+  quoteSbLibPromise = new Promise(resolve=>{
+    const s = document.createElement('script');
+    s.src = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js';
+    s.async = true;
+    s.onload = ()=>resolve(!!window.supabase);
+    s.onerror = ()=>resolve(false);
+    document.head.appendChild(s);
+  });
+  return quoteSbLibPromise;
+}
+async function sendQuoteToServer(r){
+  if(!QUOTE_SB.enabled) return {ok:false, skipped:true};
+  const libOk = await loadQuoteSbLib();
+  if(!libOk || !window.supabase || typeof window.supabase.createClient !== 'function') return {ok:false};
+  try{
+    const sb = window.supabase.createClient(QUOTE_SB.url, QUOTE_SB.key, {
+      auth:{persistSession:false, autoRefreshToken:false, detectSessionInUrl:false}
+    });
+    const { error } = await sb.from(QUOTE_SB.table).insert({
+      no:r.no,
+      org:r.org,
+      name:r.name || null,
+      contact:r.contact,
+      memo:r.memo || null,
+      items:r.items,
+      item_count:r.items.length,
+      total_qty:r.items.reduce((a,b)=>a+(b.qty||0),0),
+      source:'labproud-web'
+    });
+    if(error){ console.warn('quote_requests insert error', error); return {ok:false, error}; }
+    return {ok:true};
+  }catch(err){
+    console.warn('quote_requests insert exception', err);
+    return {ok:false, error:err};
+  }
+}
+async function syncQuoteToServer(r){
+  const el = $('#qSync');
+  if(!el) return;
+  el.hidden = false; el.className = 'q-sync'; el.textContent = '온라인 접수 저장 중…';
+  const res = await sendQuoteToServer(r);
+  const cur = $('#qSync');
+  if(!cur) return;
+  if(res.ok){ cur.className = 'q-sync ok'; cur.textContent = `온라인 접수도 완료되었습니다 · 접수번호 ${r.no}`; }
+  else if(!res.skipped){ cur.className = 'q-sync'; cur.textContent = '온라인 저장이 지연되었습니다. 위 메일·전화 버튼으로 꼭 전달해 주세요.'; }
+}
+function refreshQuoteMailHref(){
+  const a = $('#qMailDraft');
+  if(a) a.setAttribute('href', quoteMailto(currentQuoteDraft()));
+}
 function renderQuote(){
   const ids = cartIds();
   const count = cartCount();
@@ -5586,10 +5699,15 @@ function renderQuote(){
       <label>연락처(전화·이메일) <span class="req">*</span><input id="qContact" type="text" autocomplete="tel" placeholder="예: 010-0000-0000 / name@org.kr" value="${esc(state.form.contact)}"></label>
       <label>요청사항 <textarea id="qMemo" placeholder="수량·납기·규격 옵션 등 요청사항을 적어 주세요.">${esc(state.form.memo)}</textarea></label>
       <div class="q-err" id="qErr" role="alert"></div>
-      <p class="q-hint">입력한 기관명·연락처는 이 화면에만 저장되며, 접수 후 담당자가 영업일 기준 1일 이내에 회신드립니다.</p>
+      <p class="q-hint">입력한 기관명·연락처는 견적 요청 접수에만 사용되며, 담당자가 영업일 기준 1일 이내에 회신드립니다.</p>
     </div>`;
+  const draftMail = quoteMailto(currentQuoteDraft());
   foot.innerHTML = `<button class="btn btn-primary" type="button" id="qSubmit">견적 요청 접수 (${count}개)</button>
-    <a class="btn btn-ghost" href="prompt:랩프라우드 견적함에 담은 제품으로 견적 문의하고 싶어요. 저장된 견적함과 요청사항을 확인해서 견적 요청서를 정리해 주세요.">채팅으로 견적 문의 전달</a>`;
+    <div class="q-foot-links">
+      <a class="btn btn-ghost" id="qMailDraft" href="${esc(draftMail)}"><svg class="ico" aria-hidden="true"><use href="#ic-mail"/></svg>메일로 견적 문의</a>
+      <a class="btn btn-ghost" href="tel:${QUOTE_CONTACT.phone}"><svg class="ico" aria-hidden="true"><use href="#ic-phone"/></svg>전화 문의</a>
+    </div>
+    <p class="q-hint" style="text-align:center">접수 후 <b>‘이 내용으로 메일 바로 보내기’</b>로 요청서를 전송하거나 ${QUOTE_CONTACT.phoneLabel}로 전화 주시면 바로 접수됩니다.</p>`;
 }
 function openQuote(){
   captureForm();
@@ -5632,12 +5750,13 @@ function submitQuote(){
   renderReceipt({no, org, name:state.form.name.trim(), contact, memo:state.form.memo.trim(), items:lines});
 }
 function renderReceipt(r){
+  const mailHref = quoteMailto(r);
   $('#qSub').textContent = '견적 요청 접수 완료 · ' + r.no;
   $('#qBody').innerHTML = `<div class="receipt">
     <div class="rc-top">
       <div class="ic"><svg class="ico" style="width:22px;height:22px" aria-hidden="true"><use href="#ic-check"/></svg></div>
-      <h3>견적 요청이 접수되었습니다</h3>
-      <p>담당자가 영업일 기준 1일 이내에 회신드립니다.</p>
+      <h3>견적 요청서가 준비되었습니다</h3>
+      <p>아래 <b>‘이 내용으로 메일 바로 보내기’</b>를 누르면 요청 내용이 채워진 메일이 열립니다.<br>전화 문의 <b>${QUOTE_CONTACT.phoneLabel}</b></p>
       <div class="rc-no">${esc(r.no)}</div>
     </div>
     <div class="rc-list">
@@ -5648,9 +5767,15 @@ function renderReceipt(r){
     </div>
     <div class="rc-list">${r.items.map(it=>`<div><span>[${esc(it.b)}] ${esc(it.n)} × ${it.qty}</span><span>${esc(it.m)}</span></div>`).join('')}</div>
     ${r.memo ? `<div class="q-hint">요청사항: ${esc(r.memo)}</div>` : ''}
+    <p class="q-hint">메일 앱이 열리지 않으면 <b>${QUOTE_CONTACT.email}</b> 으로 위 접수 내용을 보내 주세요.</p>
+    <p class="q-sync" id="qSync" hidden></p>
   </div>`;
-  $('#qFoot').innerHTML = `<a class="btn btn-primary" href="prompt:랩프라우드 견적 요청(${esc(r.no)})을 채팅으로 전달할게요. 견적함과 요청사항을 확인해서 견적 요청서를 정리해 주세요.">채팅으로 견적 요청 전달</a>
+  $('#qFoot').innerHTML = `<div class="q-send">
+      <a class="btn btn-primary" id="qMail" href="${esc(mailHref)}"><svg class="ico" aria-hidden="true"><use href="#ic-mail"/></svg>이 내용으로 메일 바로 보내기</a>
+      <a class="btn btn-accent" id="qTel" href="tel:${QUOTE_CONTACT.phone}"><svg class="ico" aria-hidden="true"><use href="#ic-phone"/></svg>전화 문의 ${QUOTE_CONTACT.phoneLabel}</a>
+    </div>
     <button class="btn btn-ghost" type="button" id="qDone">닫기</button>`;
+  if(QUOTE_SB.enabled) syncQuoteToServer(r);
 }
 function changeCartQty(id, delta){
   const it = state.cart[id];
@@ -5822,10 +5947,10 @@ document.addEventListener('input', (e)=>{
     const has = t.value.trim().length > 0;
     $('#searchClear').classList.toggle('show', has);
     showSearchResults(t.value);
-  } else if(t.id === 'qOrg'){ state.form.org = t.value; }
-  else if(t.id === 'qName'){ state.form.name = t.value; }
-  else if(t.id === 'qContact'){ state.form.contact = t.value; }
-  else if(t.id === 'qMemo'){ state.form.memo = t.value; }
+  } else if(t.id === 'qOrg'){ state.form.org = t.value; refreshQuoteMailHref(); }
+  else if(t.id === 'qName'){ state.form.name = t.value; refreshQuoteMailHref(); }
+  else if(t.id === 'qContact'){ state.form.contact = t.value; refreshQuoteMailHref(); }
+  else if(t.id === 'qMemo'){ state.form.memo = t.value; refreshQuoteMailHref(); }
 });
 
 document.addEventListener('keydown', (e)=>{
