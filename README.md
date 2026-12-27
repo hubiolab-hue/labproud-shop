@@ -20,7 +20,7 @@
 
 - **가격·할인·적립·마일리지 표기 없음**: 모든 품목은 규격·용량·포장단위와 상세 사양만 표시하고 `견적함 담기 → 견적 요청 접수 → 이 내용으로 메일 바로 보내기(mailto:rabbitlabs808@gmail.com, 제목·요청 품목·내용 자동 채움) / 전화 문의(tel:010-6610-2589)` 흐름으로 안내합니다. 견적함 드로어 아래에도 `메일로 견적 문의`·`전화 문의` 링크가 항상 있습니다.
 - **페이지네이션**: 카탈로그는 한 번에 24개 카드만 렌더링하며 `더 보기 (24 / 1,000) ↓` 버튼과 페이지 이동(이전/번호/다음)을 제공합니다. 검색·카테고리·브랜드 필터를 바꾸면 1페이지부터 즉시 다시 필터링됩니다. 1,000개 품목의 상세 모달은 170개 정적 `DETAIL` + 830개 동적 생성(`genDetail`)으로 모든 품목이 주요 특징 4개·적용 분야 3~4개·제출서류/공급안내·연관 품목 3개를 표시합니다.
-- **저장 값**: 견적함(`lpq_<제품ID>`)과 최근 입력한 견적 요청 정보·접수 내역(`lpreq_*`, 접수번호 `LP-YYYYMMDD-XXXX`)은 브라우저 `localStorage`에 저장됩니다. `QUOTE_SB.enabled`를 `true`로 켜면 접수 시 Supabase `quote_requests` 테이블에도 INSERT로 저장합니다(공개 publishable 키, anon INSERT만 허용 · 조회/수정은 관리자 RLS). 이 경우에만 접수 순간 `@supabase/supabase-js@2` CDN을 1회 불러옵니다. SQL은 `projects/labproud-shop-supabase/quote_requests.sql`.
+- **저장 값**: 견적함(`lpq_<제품ID>`)과 최근 입력한 견적 요청 정보·접수 내역(`lpreq_*`, 접수번호 `LP-YYYYMMDD-XXXX`)은 브라우저 `localStorage`에 저장되고, 접수 시 Supabase `quote_requests` 테이블에도 INSERT로 저장합니다(공개 publishable 키, anon INSERT만 허용 · 조회/수정은 관리자 RLS · `QUOTE_SB.enabled=true`). `@supabase/supabase-js@2` CDN은 접수 순간에만 1회 불러옵니다. SQL은 `projects/labproud-shop-supabase/quote_requests.sql`.
 - **외부 요청 0건**: 폰트는 Pretendard를 이름으로만 지정하고, 아이콘은 인라인 SVG, 이미지는 로컬 `img/`만 사용합니다(Vercel Web Analytics 스크립트 제외).
 - **안내 콘텐츠**: 상단 내비·푸터의 고객센터 / A/S / 입점문의 / 회사소개 링크와 공지사항·랩스토리 카드 4종이 상세 안내 모달을 열며, 자주 묻는 질문(FAQ)은 아코디언으로 펼쳐집니다.
 - **운영사 정보**: 상호 `래빗랩스`, 주소 `경기도 성남시 고등동 603 B156`, 연락처 `010-6610-2589`, 이메일 `rabbitlabs808@gmail.com`을 푸터 정적 HTML과 회사소개·고객센터·A/S·입점 모달에 반영했습니다. 푸터에는 5대 카테고리와 취급 브랜드 42개 이름이 정적 HTML로 들어 있습니다.
