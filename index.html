@@ -626,7 +626,7 @@ footer{background:#0A2038; color:#C7D8EA; margin-top:30px; padding:26px 0 24px}
 .sites-head h2 .en{font-size:12px; font-weight:800; letter-spacing:.05em; color:var(--brand-2); text-transform:uppercase}
 .sites-head p{margin-top:5px; font-size:13px; color:var(--quiet); max-width:760px}
 .sites-grid{display:grid; grid-template-columns:1fr; gap:10px}
-@media (min-width:760px){ .sites-grid{grid-template-columns:repeat(2, minmax(0,1fr))} }
+@media (min-width:760px){ .sites-grid{grid-template-columns:repeat(3, minmax(0,1fr))} }
 .site-card{display:flex; align-items:center; gap:12px; background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px 15px; text-decoration:none; color:var(--text); box-shadow:var(--shadow-card); min-width:0; transition:transform .12s ease-out, box-shadow .14s ease-out}
 .site-card:hover{box-shadow:0 0 0 1.5px var(--brand-2)}
 .site-card .sc-ico{flex:0 0 42px; width:42px; height:42px; border-radius:12px; display:inline-flex; align-items:center; justify-content:center; background:var(--brand-soft); color:var(--brand-2)}
@@ -732,6 +732,7 @@ footer{background:#0A2038; color:#C7D8EA; margin-top:30px; padding:26px 0 24px}
       <button class="nav-link" type="button" data-info="about" data-nav="about">회사소개</button>
       <a class="nav-ext" href="https://biohub-three.vercel.app/" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#ic-dna"/></svg>바이오허브</a>
       <a class="nav-ext calc" href="https://biohub-three.vercel.app/calc.html" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#ic-flask"/></svg>실험실 계산기</a>
+      <a class="nav-ext" href="https://labused-kr.vercel.app/" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#ic-microscope"/></svg>연구장비 중고장터</a>
       <span class="nav-spacer"></span>
       <span class="nav-note">A~V · ㄱ 42개 브랜드 · 5대 카테고리</span>
     </div>
@@ -924,7 +925,7 @@ footer{background:#0A2038; color:#C7D8EA; margin-top:30px; padding:26px 0 24px}
       <div class="sites-band">
         <div class="sites-head">
           <h2>함께 쓰는 래빗랩스 실험실 서비스 <span class="en">More from RabbitLabs</span></h2>
-          <p>생명과학 뉴스·실험Q&amp;A·Bio마켓 포털과 무료 실험실 계산기를 랩프라우드와 함께 운영합니다.</p>
+          <p>생명과학 뉴스·실험Q&amp;A·Bio마켓 포털, 무료 실험실 계산기, 연구장비 중고장터를 랩프라우드와 함께 운영합니다.</p>
         </div>
         <div class="sites-grid">
           <a class="site-card" href="https://biohub-three.vercel.app/" target="_blank" rel="noopener">
@@ -936,6 +937,11 @@ footer{background:#0A2038; color:#C7D8EA; margin-top:30px; padding:26px 0 24px}
             <span class="sc-ico teal"><svg class="ico" aria-hidden="true"><use href="#ic-flask"/></svg></span>
             <span class="sc-body"><b>실험실 계산기 5종</b><span>희석 · 몰농도 · RPM↔RCF · PCR 마스터믹스 · OD260</span></span>
             <span class="sc-go">무료 계산기 →</span>
+          </a>
+          <a class="site-card" href="https://labused-kr.vercel.app/" target="_blank" rel="noopener">
+            <span class="sc-ico"><svg class="ico" aria-hidden="true"><use href="#ic-microscope"/></svg></span>
+            <span class="sc-body"><b>랩리유즈 · 연구장비 중고장터</b><span>연구장비 중고 매물·매입 요청 · 예시 매물 42건 · 초성 검색·검교정 필터</span></span>
+            <span class="sc-go">labused-kr.vercel.app →</span>
           </a>
         </div>
       </div>
@@ -985,6 +991,7 @@ footer{background:#0A2038; color:#C7D8EA; margin-top:30px; padding:26px 0 24px}
         <button type="button" data-info="as">A/S 안내</button>
         <a href="https://biohub-three.vercel.app/" target="_blank" rel="noopener">바이오허브 (BioHub) — 뉴스·실험Q&amp;A·Bio마켓</a>
         <a href="https://biohub-three.vercel.app/calc.html" target="_blank" rel="noopener">실험실 계산기 5종 (무료)</a>
+        <a href="https://labused-kr.vercel.app/" target="_blank" rel="noopener">랩리유즈 — 연구장비 중고장터</a>
         <button type="button" id="footQuote">견적함 열기</button>
       </div>
     </div>
