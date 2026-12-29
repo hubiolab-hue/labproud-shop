@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>랩프라우드 · 실험실 소모품·장비 가이드</title>
+    <link>https://labproud-shop.vercel.app/</link>
+    <description>실험실 소모품·장비 선택과 관리에 관한 랩프라우드 가이드 6편 — 피펫팁·원심분리 튜브·장갑·주사기 필터·유리기구 세척·소모품 재고</description>
+    <language>ko</language>
+    <lastBuildDate>Tue, 29 Dec 2026 16:00:00 +0900</lastBuildDate>
+    <atom:link href="https://labproud-shop.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
+    <generator>LabProud static site</generator>
+    <item>
+      <title>피펫팁 선택 가이드: 용량·멸균·필터·재질 한 번에 고르기</title>
+      <link>https://labproud-shop.vercel.app/guide/pipette-tip-selection.html</link>
+      <guid isPermaLink="true">https://labproud-shop.vercel.app/guide/pipette-tip-selection.html</guid>
+      <description>용량 범위부터 재질·저흡착·필터·멸균 표기·랙 포장·피펫 호환성까지, 피펫팁을 고르는 기준을 표로 정리했습니다. 피펫팁 용량 범위(0.1–10µL~5–10mL)와 재질, 멸균·RNase/DNase-free, 필터 유무, 랙·벌크 포장, 피펫 호환성, 저흡착 팁까지 실험 목적에 맞는 피펫팁 선택 기준을 표로 정리합니다.</description>
+      <pubDate>Tue, 29 Dec 2026 16:00:00 +0900</pubDate>
+      <category>가이드</category>
+    </item>
+    <item>
+      <title>원심분리 튜브 가이드: 종류·재질·내전압·용도별 고르는 법</title>
+      <link>https://labproud-shop.vercel.app/guide/centrifuge-tube-guide.html</link>
+      <guid isPermaLink="true">https://labproud-shop.vercel.app/guide/centrifuge-tube-guide.html</guid>
+      <description>마이크로튜브·15·50mL·크라이오바이알의 재질, 최대 RCF와 충전량, 마개, 화학 호환성, 재사용 주의점을 표로 정리했습니다. 15mL·50mL 원심분리 튜브와 마이크로튜브, 크라이오바이알의 재질(PP·PC·PS·유리), 최대 RCF·충전량, 마개 형태, 화학 호환성, 세척·재사용 주의점을 정리합니다.</description>
+      <pubDate>Tue, 29 Dec 2026 16:00:00 +0900</pubDate>
+      <category>가이드</category>
+    </item>
+    <item>
+      <title>실험실 장갑 재질 가이드: 라텍스·니트릴·네오프렌·부틸 어떻게 고를까</title>
+      <link>https://labproud-shop.vercel.app/guide/lab-gloves-material-guide.html</link>
+      <guid isPermaLink="true">https://labproud-shop.vercel.app/guide/lab-gloves-material-guide.html</guid>
+      <description>라텍스·니트릴·네오프렌·부틸·PVC·적층 필름의 강점과 한계, 침투 시간 읽는 법, 등급 표기와 착용·보관법을 정리했습니다. 라텍스·니트릴·네오프렌·부틸·PVC·폴리에틸렌 등 실험실 장갑 재질별 특성과 화학물질별 선택 기준, 무분말·멸균·AQL 표기, 착용·탈의와 보관 방법을 정리합니다.</description>
+      <pubDate>Tue, 29 Dec 2026 16:00:00 +0900</pubDate>
+      <category>가이드</category>
+    </item>
+    <item>
+      <title>주사기 필터·멸균 여과 가이드: 멤브레인 재질과 기공 크기 고르기</title>
+      <link>https://labproud-shop.vercel.app/guide/sterile-filter-syringe-guide.html</link>
+      <guid isPermaLink="true">https://labproud-shop.vercel.app/guide/sterile-filter-syringe-guide.html</guid>
+      <description>0.22·0.45µm 기공의 차이부터 PES·CA·PVDF·나일론·PTFE 멤브레인 선택, 지름·홀드업·압력·프리필터까지 여과의 기본을 정리했습니다. PES·CA·PVDF·나일론·PTFE·MCE 멤브레인의 특징과 0.22µm·0.45µm 기공 크기, 주사기 필터 크기·홀드업, 압력·프리필터 사용법, 진공 여과와의 차이를 정리합니다.</description>
+      <pubDate>Tue, 29 Dec 2026 16:00:00 +0900</pubDate>
+      <category>가이드</category>
+    </item>
+    <item>
+      <title>실험실 유리기구 세척 가이드: 세척제부터 건조·보관·검사까지</title>
+      <link>https://labproud-shop.vercel.app/guide/lab-glassware-cleaning.html</link>
+      <guid isPermaLink="true">https://labproud-shop.vercel.app/guide/lab-glassware-cleaning.html</guid>
+      <description>오염 유형별 세척제 선택, 부피 측정 기구 주의점, 3단 헹굼, 건조·건열 멸균, 물막 검사, 보관·안전까지 순서대로 정리했습니다. 실험실 유리기구를 오염 유형별로 세척하는 방법과 중성·알칼리·산 세척제, 부피 측정 기구 주의점, 3단 헹굼, 건조·건열 멸균, 세척 상태 검사, 보관·안전 수칙을 정리합니다.</description>
+      <pubDate>Tue, 29 Dec 2026 16:00:00 +0900</pubDate>
+      <category>가이드</category>
+    </item>
+    <item>
+      <title>실험실 소모품 재고 관리 가이드: 품절·과다 구매를 줄이는 법</title>
+      <link>https://labproud-shop.vercel.app/guide/lab-consumables-inventory.html</link>
+      <guid isPermaLink="true">https://labproud-shop.vercel.app/guide/lab-consumables-inventory.html</guid>
+      <description>ABC 분류와 재주문점(ROP) 계산, 유효기간·로트·개봉일 관리, 보관 조건, 카탈로그 정리와 월간 점검 체크리스트를 정리했습니다. 피펫팁·튜브·장갑 등 실험실 소모품을 ABC 분류로 나누고 재주문점(ROP) 계산, 유효기간·로트(FEFO), 보관 조건, 카탈로그 정리, 월간 재고 점검 체크리스트를 정리합니다.</description>
+      <pubDate>Tue, 29 Dec 2026 16:00:00 +0900</pubDate>
+      <category>가이드</category>
+    </item>
+  </channel>
+</rss>

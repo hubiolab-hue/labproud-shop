@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F4F7FB" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#08111C" media="(prefers-color-scheme: dark)">
+<title>실험실 소모품 재고 관리 가이드 | 적정 재고·유효기간·로트·발주</title>
+<meta name="description" content="피펫팁·튜브·장갑 등 실험실 소모품을 ABC 분류로 나누고 재주문점(ROP) 계산, 유효기간·로트(FEFO), 보관 조건, 카탈로그 정리, 월간 재고 점검 체크리스트를 정리합니다.">
+<meta name="keywords" content="실험실 소모품 재고 관리 가이드: 품절·과다 구매를 줄이는 법, 실험실 관리 가이드, 피펫팁, 원심분리 튜브, 실험실 장갑, 주사기 필터, 유리기구 세척, 실험실 소모품 재고, 랩프라우드">
+<meta name="author" content="랩프라우드">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="google-site-verification" content="Jb3v6Ms37-rl0pfiyZFiq8zWE1jOR-OjkKrclGq-mjI" />
+<meta name="naver-site-verification" content="ca8b4aca4f77bf0e0f9085d5c4beb4c4aded3258" />
+<!-- Google AdSense -->
+<meta name="google-adsense-account" content="ca-pub-8579220439104541">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8579220439104541" crossorigin="anonymous"></script>
+<link rel="canonical" href="https://labproud-shop.vercel.app/guide/lab-consumables-inventory.html">
+<link rel="alternate" type="application/rss+xml" title="랩프라우드 · 실험실 소모품·장비 가이드 RSS" href="https://labproud-shop.vercel.app/rss.xml" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<meta name="apple-mobile-web-app-title" content="랩프라우드">
+<!-- Open Graph -->
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="랩프라우드 labproud">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="실험실 소모품 재고 관리 가이드 | 적정 재고·유효기간·로트·발주">
+<meta property="og:description" content="피펫팁·튜브·장갑 등 실험실 소모품을 ABC 분류로 나누고 재주문점(ROP) 계산, 유효기간·로트(FEFO), 보관 조건, 카탈로그 정리, 월간 재고 점검 체크리스트를 정리합니다.">
+<meta property="og:url" content="https://labproud-shop.vercel.app/guide/lab-consumables-inventory.html">
+<meta property="og:image" content="https://labproud-shop.vercel.app/img/hero-autoclave.jpg">
+<meta property="og:image:alt" content="랩프라우드">
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="실험실 소모품 재고 관리 가이드 | 적정 재고·유효기간·로트·발주">
+<meta name="twitter:description" content="피펫팁·튜브·장갑 등 실험실 소모품을 ABC 분류로 나누고 재주문점(ROP) 계산, 유효기간·로트(FEFO), 보관 조건, 카탈로그 정리, 월간 재고 점검 체크리스트를 정리합니다.">
+<meta name="twitter:image" content="https://labproud-shop.vercel.app/img/hero-autoclave.jpg">
+<!-- 웹폰트 (실패해도 시스템 폰트로 그대로 표시) -->
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="/guide/guide.css">
+<script defer src="/_vercel/insights/script.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "홈",
+      "item": "https://labproud-shop.vercel.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "가이드",
+      "item": "https://labproud-shop.vercel.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "실험실 소모품 재고 관리 가이드",
+      "item": "https://labproud-shop.vercel.app/guide/lab-consumables-inventory.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "소모품 안전재고는 얼마나 잡아야 하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "일평균 사용량과 발주 리드타임을 기준으로 정합니다. 예를 들어 하루 2랙을 쓰고 리드타임이 5일이면, 안전재고 3일분을 포함해 재주문점 16랙으로 잡는 식입니다. 수입·계절 품목은 리드타임을 더 길게 보세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "유효기간이 지난 멸균 팁이나 장갑은 써도 되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "유효기간이 지난 멸균 제품은 무균성이 보장되지 않으므로 일반 실험에도 쓰지 않는 것이 원칙입니다. 폐기하거나, 무균이 필요 없는 용도로 쓸 수 있는지는 기관 규정을 확인하세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "FEFO와 FIFO는 무엇이 다른가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "FIFO는 먼저 들어온 제품을 먼저 쓰는 방식이고, FEFO는 유효기간이 먼저 끝나는 제품을 먼저 쓰는 방식입니다. 유효기간이 있는 소모품·시약은 FEFO로 관리하는 것이 안전합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "개봉한 배양·멸균 제품은 어떻게 보관하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "멸균 팁 랙은 뚜껑을 닫아 먼지와 습기를 막고, 장갑·튜브는 포장을 밀봉해 보관합니다. 개봉일을 라벨에 적고, 제품에 표시된 보관 조건과 사용 기한을 지키세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "재고표에 어떤 항목을 적어야 하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "품목명, 브랜드, 규격, 품번, 멸균 여부, 포장 단위(랙·벌크·박스), 로트, 입고일·개봉일, 유효기간, 현재 수량, 재주문점, 대체 품목을 적으면 발주와 추적에 도움이 됩니다."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "실험실 소모품 재고 관리 가이드: 품절·과다 구매를 줄이는 법",
+  "description": "피펫팁·튜브·장갑 등 실험실 소모품을 ABC 분류로 나누고 재주문점(ROP) 계산, 유효기간·로트(FEFO), 보관 조건, 카탈로그 정리, 월간 재고 점검 체크리스트를 정리합니다.",
+  "inLanguage": "ko-KR",
+  "datePublished": "2026-12-29",
+  "dateModified": "2026-12-29",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://labproud-shop.vercel.app/guide/lab-consumables-inventory.html"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "랩프라우드",
+    "url": "https://labproud-shop.vercel.app/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "랩프라우드",
+    "url": "https://labproud-shop.vercel.app/"
+  },
+  "image": "https://labproud-shop.vercel.app/og-image.png",
+  "articleSection": "실험실 관리 가이드"
+}
+</script>
+</head>
+<body>
+<header class="gh">
+  <div class="wrap gh-in">
+    <a class="gh-brand" href="/"><span class="gh-mark" aria-hidden="true">LP</span><span>랩프라우드</span></a>
+    <nav class="gh-nav" aria-label="사이트 메뉴">
+      <a href="/">홈</a>
+      <a href="/guide/" aria-current="page">가이드</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="crumbs" aria-label="현재 위치">
+    <ol>
+      <li><a href="/">홈</a></li>
+      <li><a href="/guide/">가이드</a></li>
+      <li aria-current="page">실험실 소모품 재고 관리 가이드</li>
+    </ol>
+  </nav>
+
+  <article>
+    <header class="hero">
+      <p class="kicker">실험실 관리 가이드</p>
+      <h1>실험실 소모품 재고 관리 가이드: 품절·과다 구매를 줄이는 법</h1>
+      <p class="lead">소모품은 <strong>품절되면 실험이 멈추고, 남으면 유효기간과 함께 버려집니다</strong>. ABC 분류, 재주문점 계산, 유효기간·로트 관리, 월간 점검으로 재고를 관리하는 방법을 정리했습니다.</p>
+      <p class="meta">최종 점검 2026-12-29 · 읽는 시간 약 6분 · <a href="/guide/">가이드 전체 보기</a></p>
+    </header>
+
+    <section class="summary" aria-labelledby="sumTitle">
+      <h2 id="sumTitle">핵심 요약</h2>
+      <ul>
+      <li>모든 품목을 똑같이 관리하지 말고 <strong>ABC 분류</strong>로 나눠 자주 쓰는 품목에 안전재고를 둡니다.</li>
+      <li>재주문점(ROP)은 <strong>일평균 사용량 × (발주 리드타임 + 안전재고 일수)</strong>로 계산합니다.</li>
+      <li>멸균 팁·필터·장갑·시약은 <strong>유효기간과 로트</strong>를 기록하고, 먼저 들어온 제품을 먼저 쓰는 FEFO/FIFO로 관리합니다.</li>
+      <li>보관 조건(온도·습도·차광)을 지키고, <strong>월 1회 재고표·유효기간·개봉일</strong>을 점검합니다.</li>
+      </ul>
+    </section>
+
+
+<section>
+  <h2><span class="sec-num">01</span>재고 관리는 '품절'과 '폐기' 사이 줄타기</h2>
+  <p>실험실 소모품 재고 문제는 크게 두 가지로 나타납니다. 자주 쓰는 피펫팁·튜브·장갑이 떨어져 실험이 멈추는 <strong>품절</strong>, 그리고 유효기간이 지나거나 개봉 후 오래 방치되어 버리는 <strong>과다 재고·폐기</strong>입니다. 둘 다 막으려면 품목별로 '얼마나 자주 쓰는지'와 '얼마나 오래 보관할 수 있는지'를 알아야 합니다.</p>
+  <p>재고 관리는 '물건을 많이 사는 일'이 아니라 <strong>실험이 필요한 순간에 쓸 수 있게, 낭비 없이 준비해 두는 일</strong>입니다. 그래서 먼저 최근 2~3개월의 사용량을 세어 보는 것에서 시작합니다. 주문서·출고 기록·버린 빈 상자 수를 보면 품목별 대략적인 사용 속도를 알 수 있고, 이 숫자를 기준으로 안전재고와 발주 시점을 잡습니다.</p>
+</section>
+
+<section>
+  <h2><span class="sec-num">02</span>ABC 분류와 재주문점(ROP)</h2>
+  <div class="tbl-wrap">
+    <table>
+      <caption>ABC 분류 예시 — 우리 실험실 사용량에 맞게 기준을 조정</caption>
+      <thead><tr><th>등급</th><th>예시 품목</th><th>관리 방식</th></tr></thead>
+      <tbody>
+        <tr><td>A — 매일 사용</td><td>피펫팁, 마이크로튜브, 15·50mL 튜브, 니트릴 장갑, 주사기 필터</td><td>안전재고 상시 유지, 재고표 매주 확인, 대체 품번 준비</td></tr>
+        <tr><td>B — 주 1~2회</td><td>세포배양 배지 부속품, 크라이오바이알, 일부 유리기구</td><td>월간 확인, 리드타임 고려해 1~2개월분</td></tr>
+        <tr><td>C — 드물게 사용</td><td>특수 필터, 특수 재질 장갑, 희귀 규격 튜브</td><td>발주 시점에 확인, 최소 수량만 보유</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>재주문점은 다음처럼 계산할 수 있습니다.</p>
+  <div class="callout">
+    <strong>재주문점(ROP) = 일평균 사용량 × (발주 리드타임 + 안전재고 일수)</strong>
+    <p>예시: 피펫팁을 하루 평균 2랙 쓰고, 발주 후 도착까지 5일, 안전재고를 3일분으로 잡으면 ROP = 2 × (5 + 3) = <strong>16랙</strong>. 재고가 16랙 아래로 내려가면 발주합니다. 리드타임이 계절·수입 품목에 따라 길어지면 안전재고 일수를 늘리세요.</p>
+  </div>
+</section>
+
+<section>
+  <h2><span class="sec-num">03</span>유효기간·로트·개봉일</h2>
+  <ul>
+    <li><strong>유효기간 확인</strong> — 멸균 팁·필터·장갑·크라이오바이알·시약은 포장에 적힌 유효기간을 확인하고, 유효기간이 가까운 제품을 먼저 씁니다(FEFO: First Expired, First Out).</li>
+    <li><strong>로트(lot) 기록</strong> — 같은 품목이라도 로트가 바뀌면 품질 편차·문제 추적이 필요할 수 있습니다. 품목명·로트·입고일·개봉일을 상자에 라벨로 적습니다.</li>
+    <li><strong>개봉 후 보관</strong> — 멸균 팁 랙은 뚜껑을 닫아 먼지·습기를 막고, 개봉한 장갑·튜브는 포장을 밀봉해 보관합니다. 개봉일을 기록하면 오래된 것부터 쓰기 쉬워집니다.</li>
+    <li><strong>보관 조건</strong> — 상온 보관 품목은 직사광선·습기·열원을 피하고, 냉장(2~8°C)·냉동(−20°C 등) 표시 품목은 온도 기록을 확인합니다. 냉동 제품은 해동·재냉동 가능 여부를 제품 표기대로 지킵니다.</li>
+  </ul>
+</section>
+
+<section>
+  <h2><span class="sec-num">04</span>카탈로그 정리와 발주 습관</h2>
+  <p>재고표에는 <strong>품목명만 적지 말고 브랜드·규격·품번·멸균 여부·포장 단위</strong>를 함께 적습니다. 예를 들어 '피펫팁 200 µL'만 적어 두면 멸균·필터·랙/벌크 여부가 빠져 다른 제품을 주문하기 쉽습니다.</p>
+  <ul>
+    <li><strong>품번·대체품 정리</strong> — 주력 품목마다 품번과 대체 가능한 품목을 적어 두면 품절 시 빠르게 대응할 수 있습니다.</li>
+    <li><strong>견적함 활용</strong> — 랩프라우드 카탈로그에서 품목을 검색해 견적함에 담아 두면, 필요한 수량·규격을 정리해 한 번에 견적을 문의할 수 있습니다. (랩프라우드는 규격·사양만 표시하고 금액은 견적으로 안내합니다.)</li>
+    <li><strong>발주 묶음</strong> — 정기 발주일을 정해 A·B 등급 품목을 함께 주문하면 발주 횟수와 배송 비용을 줄일 수 있습니다.</li>
+    <li><strong>공용 소모품 표시</strong> — 공용 장갑·팁·튜브가 바닥나면 서로 알 수 있게 '마지막 상자' 표시나 공용 재고판을 둡니다.</li>
+  </ul>
+  <h3>디지털 재고표로 쉽게 관리하기</h3>
+  <p>스프레드시트나 공유 문서로 재고표를 만들면 계산과 공유가 쉬워집니다. 열 이름은 <strong>품목명 / 브랜드 / 규격 / 품번 / 멸균 여부 / 포장 단위 / 현재 수량 / 일평균 사용량 / 리드타임(일) / 안전재고(일) / 재주문점 / 유효기간 / 로트 / 입고일·개봉일</strong> 정도를 두면 좋습니다. 수식으로 재주문점을 자동 계산해 두고 조건부 서식으로 재고가 부족한 품목을 빨간색으로 표시하면, 매주 재고표만 열어도 발주 대상을 바로 알 수 있습니다.</p>
+  <p>공유 문서에 '필요 품목 요청'란을 만들어두면 실험실 구성원이 떨어진 품목을 바로 적을 수 있어, 한 사람이 모든 재고를 외우고 있을 필요가 없습니다. 랩프라우드 카탈로그의 품목·규격을 재고표의 품번 란에 그대로 옮겨 적으면 발주 시 혼동을 줄일 수 있습니다.</p>
+  <h3>든든한 발주를 위한 마지막 점검</h3>
+  <ul>
+    <li><strong>품목·규격 확인</strong> — 품목명만이 아니라 규격·멸균·필터·랙/벌크를 주문서에 명시했는가</li>
+    <li><strong>수량·납기 확인</strong> — 필요한 날짜에서 리드타임을 빼 발주 시점을 정했는가</li>
+    <li><strong>공급사·견적 확인</strong> — 같은 규격이라도 공급 가능 여부·납기·대체품을 확인했는가</li>
+    <li><strong>입고 확인</strong> — 입고 시 품명·수량·유효기간·로트를 확인하고 재고표에 반영했는가</li>
+  </ul>
+  <h3>월간 재고 점검 체크리스트</h3>
+  <ul class="checklist">
+    <li><strong>수량</strong> — A등급 품목 재고가 재주문점(ROP) 아래로 내려가지 않았는가</li>
+    <li><strong>유효기간</strong> — 3~6개월 내 만료 품목을 확인하고 먼저 쓰도록 표시했는가</li>
+    <li><strong>개봉일·로트</strong> — 개봉한 팁·장갑·튜브·시약에 날짜와 로트를 적었는가</li>
+    <li><strong>보관 상태</strong> — 냉장·냉동 온도와 상온 보관(차광·습도)이 기준을 지키는가</li>
+    <li><strong>카탈로그</strong> — 품번·규격·멸균 여부·대체품이 재고표에 적혀 있는가</li>
+    <li><strong>발주 계획</strong> — 다음 달 발주일·수량을 정하고 견적 요청 목록을 만들어 두었는가</li>
+  </ul>
+</section>
+
+
+    <section class="faq" aria-labelledby="faqTitle">
+      <h2 id="faqTitle">자주 묻는 질문</h2>
+    <details>
+      <summary>소모품 안전재고는 얼마나 잡아야 하나요?</summary>
+      <div class="ans"><p>일평균 사용량과 발주 리드타임을 기준으로 정합니다. 예를 들어 하루 2랙을 쓰고 리드타임이 5일이면, 안전재고 3일분을 포함해 재주문점 16랙으로 잡는 식입니다. 수입·계절 품목은 리드타임을 더 길게 보세요.</p></div>
+    </details>
+    <details>
+      <summary>유효기간이 지난 멸균 팁이나 장갑은 써도 되나요?</summary>
+      <div class="ans"><p>유효기간이 지난 멸균 제품은 무균성이 보장되지 않으므로 일반 실험에도 쓰지 않는 것이 원칙입니다. 폐기하거나, 무균이 필요 없는 용도로 쓸 수 있는지는 기관 규정을 확인하세요.</p></div>
+    </details>
+    <details>
+      <summary>FEFO와 FIFO는 무엇이 다른가요?</summary>
+      <div class="ans"><p>FIFO는 먼저 들어온 제품을 먼저 쓰는 방식이고, FEFO는 유효기간이 먼저 끝나는 제품을 먼저 쓰는 방식입니다. 유효기간이 있는 소모품·시약은 FEFO로 관리하는 것이 안전합니다.</p></div>
+    </details>
+    <details>
+      <summary>개봉한 배양·멸균 제품은 어떻게 보관하나요?</summary>
+      <div class="ans"><p>멸균 팁 랙은 뚜껑을 닫아 먼지와 습기를 막고, 장갑·튜브는 포장을 밀봉해 보관합니다. 개봉일을 라벨에 적고, 제품에 표시된 보관 조건과 사용 기한을 지키세요.</p></div>
+    </details>
+    <details>
+      <summary>재고표에 어떤 항목을 적어야 하나요?</summary>
+      <div class="ans"><p>품목명, 브랜드, 규격, 품번, 멸균 여부, 포장 단위(랙·벌크·박스), 로트, 입고일·개봉일, 유효기간, 현재 수량, 재주문점, 대체 품목을 적으면 발주와 추적에 도움이 됩니다.</p></div>
+    </details>
+    </section>
+
+    <section class="cta" aria-labelledby="ctaTitle">
+      <div>
+        <p class="cta-kicker">랩프라우드 바로 쓰기</p>
+        <h2 id="ctaTitle">실험실 소모품 규격과 견적을 확인해 보세요</h2>
+        <p>랩프라우드는 42개 브랜드 1,000여 품목의 실험·연구 소모품과 장비를 규격·사양 기준으로 정리한 견적 카탈로그입니다. 품목명과 규격을 검색해 견적함에 담고 기관·대량 구매 견적을 문의할 수 있어요. 화면에는 금액을 표시하지 않습니다.</p>
+      </div>
+      <a class="btn" href="/">랩프라우드 카탈로그 열기 →</a>
+    </section>
+
+    <section class="related" aria-labelledby="relTitle">
+      <h2 id="relTitle">함께 보면 좋은 가이드</h2>
+      <ul class="cards">
+      <li><a href="/guide/pipette-tip-selection.html"><b>피펫팁 선택 가이드</b><span>용량 범위부터 재질·저흡착·필터·멸균 표기·랙 포장·피펫 호환성까지, 피펫팁을 고르는 기준을 표로 정리했습니다.</span></a></li>
+      <li><a href="/guide/lab-gloves-material-guide.html"><b>실험실 장갑 재질 가이드</b><span>라텍스·니트릴·네오프렌·부틸·PVC·적층 필름의 강점과 한계, 침투 시간 읽는 법, 등급 표기와 착용·보관법을 정리했습니다.</span></a></li>
+      <li><a href="/guide/lab-glassware-cleaning.html"><b>실험실 유리기구 세척 가이드</b><span>오염 유형별 세척제 선택, 부피 측정 기구 주의점, 3단 헹굼, 건조·건열 멸균, 물막 검사, 보관·안전까지 순서대로 정리했습니다.</span></a></li>
+      </ul>
+    </section>
+
+<section class="tools" aria-labelledby="toolsTitle">
+  <h2 id="toolsTitle">함께 쓰면 좋은 도구</h2>
+  <p class="tools-sub">랩프라우드와 함께 쓰면 좋은 공개 사이트입니다. 외부 사이트는 새 창에서 열립니다.</p>
+  <ul class="tool-grid">
+    <li><a href="https://labused-kr.vercel.app/" target="_blank" rel="noopener"><strong>랩리유즈</strong><span>연구장비 중고 매물·매입 요청·온비드 공공 공매를 찾는 B2B 중고장터</span></a></li>
+    <li><a href="https://biojob-kr.vercel.app/" target="_blank" rel="noopener"><strong>바이오잡</strong><span>알리오·고용24 공공 바이오·연구직 채용공고 655건 채용 허브</span></a></li>
+    <li><a href="https://biohub-three.vercel.app/" target="_blank" rel="noopener"><strong>바이오허브</strong><span>생명과학 동향·실험Q&amp;A·Bio물품 20,000개를 모은 생명과학 포털</span></a></li>
+    <li><a href="https://biohub-three.vercel.app/calc.html" target="_blank" rel="noopener"><strong>실험실 계산기 5종</strong><span>희석·몰농도·RPM↔RCF·PCR 마스터믹스·OD260 무료 계산기</span></a></li>
+  </ul>
+</section>
+
+    <footer class="note" role="contentinfo">
+      <p><strong>참고 안내</strong> — 랩프라우드에 표시된 브랜드·품목·규격은 참고 정보이며, 실제 공급 가능 여부·규격·납기·견적은 문의 후 안내됩니다. 이 가이드는 일반 정보 제공 목적의 참고 콘텐츠로, 특정 제품의 성능이나 실험 결과를 보장하지 않습니다.</p>
+      <p>이 페이지는 검색 유입을 위해 정리한 랩프라우드의 공개 가이드입니다. 방문 통계에는 쿠키를 사용하지 않는 Vercel Web Analytics를 사용하며, Google AdSense 광고 표시를 위해 제3자 쿠키가 사용될 수 있습니다. 입력값 등 개인정보를 수집하지 않습니다.</p>
+      <p class="back"><a href="/guide/">← 가이드 모음</a> <a href="/">랩프라우드 홈으로 →</a></p>
+    </footer>
+  </article>
+</main>
+</body>
+</html>
