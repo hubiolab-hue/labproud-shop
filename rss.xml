@@ -2,80 +2,80 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>랩프라우드 · 실험실 소모품·장비 가이드</title>
-    <link>https://hubiolab-hue.github.io/labproud-shop/</link>
+    <link>https://labproud-kr.vercel.app/</link>
     <description>실험실 소모품·장비 선택과 관리에 관한 랩프라우드 가이드 9편 — 피펫팁·원심분리 튜브·장갑·주사기 필터·유리기구 세척·소모품 재고·pH 미터·CO₂ 인큐베이터·마이크로피펫</description>
     <language>ko</language>
     <lastBuildDate>Wed, 30 Dec 2026 09:00:00 +0900</lastBuildDate>
-    <atom:link href="https://hubiolab-hue.github.io/labproud-shop/rss.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://labproud-kr.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <generator>LabProud static site</generator>
     <item>
       <title>피펫팁 선택 가이드: 용량·멸균·필터·재질 한 번에 고르기</title>
-      <link>https://hubiolab-hue.github.io/labproud-shop/guide/pipette-tip-selection.html</link>
-      <guid isPermaLink="true">https://hubiolab-hue.github.io/labproud-shop/guide/pipette-tip-selection.html</guid>
+      <link>https://labproud-kr.vercel.app/guide/pipette-tip-selection.html</link>
+      <guid isPermaLink="true">https://labproud-kr.vercel.app/guide/pipette-tip-selection.html</guid>
       <description>용량 범위부터 재질·저흡착·필터·멸균 표기·랙 포장·피펫 호환성까지, 피펫팁을 고르는 기준을 표로 정리했습니다. 피펫팁 용량 범위(0.1–10µL~5–10mL)와 재질, 멸균·RNase/DNase-free, 필터 유무, 랙·벌크 포장, 피펫 호환성, 저흡착 팁까지 실험 목적에 맞는 피펫팁 선택 기준을 표로 정리합니다.</description>
       <pubDate>Tue, 29 Dec 2026 16:00:00 +0900</pubDate>
       <category>가이드</category>
     </item>
     <item>
       <title>원심분리 튜브 가이드: 종류·재질·내전압·용도별 고르는 법</title>
-      <link>https://hubiolab-hue.github.io/labproud-shop/guide/centrifuge-tube-guide.html</link>
-      <guid isPermaLink="true">https://hubiolab-hue.github.io/labproud-shop/guide/centrifuge-tube-guide.html</guid>
+      <link>https://labproud-kr.vercel.app/guide/centrifuge-tube-guide.html</link>
+      <guid isPermaLink="true">https://labproud-kr.vercel.app/guide/centrifuge-tube-guide.html</guid>
       <description>마이크로튜브·15·50mL·크라이오바이알의 재질, 최대 RCF와 충전량, 마개, 화학 호환성, 재사용 주의점을 표로 정리했습니다. 15mL·50mL 원심분리 튜브와 마이크로튜브, 크라이오바이알의 재질(PP·PC·PS·유리), 최대 RCF·충전량, 마개 형태, 화학 호환성, 세척·재사용 주의점을 정리합니다.</description>
       <pubDate>Tue, 29 Dec 2026 16:00:00 +0900</pubDate>
       <category>가이드</category>
     </item>
     <item>
       <title>실험실 장갑 재질 가이드: 라텍스·니트릴·네오프렌·부틸 어떻게 고를까</title>
-      <link>https://hubiolab-hue.github.io/labproud-shop/guide/lab-gloves-material-guide.html</link>
-      <guid isPermaLink="true">https://hubiolab-hue.github.io/labproud-shop/guide/lab-gloves-material-guide.html</guid>
+      <link>https://labproud-kr.vercel.app/guide/lab-gloves-material-guide.html</link>
+      <guid isPermaLink="true">https://labproud-kr.vercel.app/guide/lab-gloves-material-guide.html</guid>
       <description>라텍스·니트릴·네오프렌·부틸·PVC·적층 필름의 강점과 한계, 침투 시간 읽는 법, 등급 표기와 착용·보관법을 정리했습니다. 라텍스·니트릴·네오프렌·부틸·PVC·폴리에틸렌 등 실험실 장갑 재질별 특성과 화학물질별 선택 기준, 무분말·멸균·AQL 표기, 착용·탈의와 보관 방법을 정리합니다.</description>
       <pubDate>Tue, 29 Dec 2026 16:00:00 +0900</pubDate>
       <category>가이드</category>
     </item>
     <item>
       <title>주사기 필터·멸균 여과 가이드: 멤브레인 재질과 기공 크기 고르기</title>
-      <link>https://hubiolab-hue.github.io/labproud-shop/guide/sterile-filter-syringe-guide.html</link>
-      <guid isPermaLink="true">https://hubiolab-hue.github.io/labproud-shop/guide/sterile-filter-syringe-guide.html</guid>
+      <link>https://labproud-kr.vercel.app/guide/sterile-filter-syringe-guide.html</link>
+      <guid isPermaLink="true">https://labproud-kr.vercel.app/guide/sterile-filter-syringe-guide.html</guid>
       <description>0.22·0.45µm 기공의 차이부터 PES·CA·PVDF·나일론·PTFE 멤브레인 선택, 지름·홀드업·압력·프리필터까지 여과의 기본을 정리했습니다. PES·CA·PVDF·나일론·PTFE·MCE 멤브레인의 특징과 0.22µm·0.45µm 기공 크기, 주사기 필터 크기·홀드업, 압력·프리필터 사용법, 진공 여과와의 차이를 정리합니다.</description>
       <pubDate>Tue, 29 Dec 2026 16:00:00 +0900</pubDate>
       <category>가이드</category>
     </item>
     <item>
       <title>실험실 유리기구 세척 가이드: 세척제부터 건조·보관·검사까지</title>
-      <link>https://hubiolab-hue.github.io/labproud-shop/guide/lab-glassware-cleaning.html</link>
-      <guid isPermaLink="true">https://hubiolab-hue.github.io/labproud-shop/guide/lab-glassware-cleaning.html</guid>
+      <link>https://labproud-kr.vercel.app/guide/lab-glassware-cleaning.html</link>
+      <guid isPermaLink="true">https://labproud-kr.vercel.app/guide/lab-glassware-cleaning.html</guid>
       <description>오염 유형별 세척제 선택, 부피 측정 기구 주의점, 3단 헹굼, 건조·건열 멸균, 물막 검사, 보관·안전까지 순서대로 정리했습니다. 실험실 유리기구를 오염 유형별로 세척하는 방법과 중성·알칼리·산 세척제, 부피 측정 기구 주의점, 3단 헹굼, 건조·건열 멸균, 세척 상태 검사, 보관·안전 수칙을 정리합니다.</description>
       <pubDate>Tue, 29 Dec 2026 16:00:00 +0900</pubDate>
       <category>가이드</category>
     </item>
     <item>
       <title>실험실 소모품 재고 관리 가이드: 품절·과다 구매를 줄이는 법</title>
-      <link>https://hubiolab-hue.github.io/labproud-shop/guide/lab-consumables-inventory.html</link>
-      <guid isPermaLink="true">https://hubiolab-hue.github.io/labproud-shop/guide/lab-consumables-inventory.html</guid>
+      <link>https://labproud-kr.vercel.app/guide/lab-consumables-inventory.html</link>
+      <guid isPermaLink="true">https://labproud-kr.vercel.app/guide/lab-consumables-inventory.html</guid>
       <description>ABC 분류와 재주문점(ROP) 계산, 유효기간·로트·개봉일 관리, 보관 조건, 카탈로그 정리와 월간 점검 체크리스트를 정리했습니다. 피펫팁·튜브·장갑 등 실험실 소모품을 ABC 분류로 나누고 재주문점(ROP) 계산, 유효기간·로트(FEFO), 보관 조건, 카탈로그 정리, 월간 재고 점검 체크리스트를 정리합니다.</description>
       <pubDate>Tue, 29 Dec 2026 16:00:00 +0900</pubDate>
       <category>가이드</category>
     </item>
     <item>
       <title>pH 미터 교정·전극 관리 가이드: 완충액 교정부터 전극 세척·보관까지</title>
-      <link>https://hubiolab-hue.github.io/labproud-shop/guide/ph-meter-calibration-guide.html</link>
-      <guid isPermaLink="true">https://hubiolab-hue.github.io/labproud-shop/guide/ph-meter-calibration-guide.html</guid>
+      <link>https://labproud-kr.vercel.app/guide/ph-meter-calibration-guide.html</link>
+      <guid isPermaLink="true">https://labproud-kr.vercel.app/guide/ph-meter-calibration-guide.html</guid>
       <description>완충액 교정 순서와 온도 보상, 유리 전극 세척·보관, 기울기·드리프트 증상별 점검을 정리했습니다. pH 미터의 2점·3점 교정 절차와 완충액 선택, 자동온도보상(ATC)의 의미, 유리 전극 세척·보관·충전액, 기울기·드리프트 등 증상별 점검과 교체 기준을 정리합니다.</description>
       <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
       <category>가이드</category>
     </item>
     <item>
       <title>CO₂ 인큐베이터 선택·관리 가이드: 용량·CO₂ 제어·습도·청소까지</title>
-      <link>https://hubiolab-hue.github.io/labproud-shop/guide/co2-incubator-guide.html</link>
-      <guid isPermaLink="true">https://hubiolab-hue.github.io/labproud-shop/guide/co2-incubator-guide.html</guid>
+      <link>https://labproud-kr.vercel.app/guide/co2-incubator-guide.html</link>
+      <guid isPermaLink="true">https://labproud-kr.vercel.app/guide/co2-incubator-guide.html</guid>
       <description>용량·챔버 재질·CO₂ 센서 방식·온습도 제어·HEPA 필터까지 고르는 기준과 설치 후 교정·청소 주기를 정리했습니다. CO₂ 인큐베이터를 고를 때 확인할 용량·챔버 재질·CO₂ 센서(적외선·열전도)·온도·습도 제어·HEPA 필터와 설치 후 교정, 오염 예방·청소 주기·도입 체크리스트를 정리합니다.</description>
       <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
       <category>가이드</category>
     </item>
     <item>
       <title>마이크로피펫 교정·정비 가이드: 정확도·재현성 확인과 분해 세척</title>
-      <link>https://hubiolab-hue.github.io/labproud-shop/guide/micropipette-calibration-guide.html</link>
-      <guid isPermaLink="true">https://hubiolab-hue.github.io/labproud-shop/guide/micropipette-calibration-guide.html</guid>
+      <link>https://labproud-kr.vercel.app/guide/micropipette-calibration-guide.html</link>
+      <guid isPermaLink="true">https://labproud-kr.vercel.app/guide/micropipette-calibration-guide.html</guid>
       <description>중량법으로 정확도·재현성을 확인하는 절차, 오차 계산, 씰·O링 정비와 교정 주기를 정리했습니다. 마이크로피펫의 정확도(accuracy)·재현성(precision)을 중량법으로 확인하는 절차와 오차 계산, ISO 8655 허용 오차 읽기, 씰·O링·노즐 정비와 일상 점검·교정 주기를 정리합니다.</description>
       <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
       <category>가이드</category>

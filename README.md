@@ -1,8 +1,8 @@
-# 랩프라우드 labproud — 정적 카탈로그 (GitHub Pages 배포)
+# 랩프라우드 labproud — 정적 카탈로그 (Vercel 배포)
 
-- 라이브: https://hubiolab-hue.github.io/labproud-shop/ (GitHub Pages · `main` 브랜치 루트 · 서브패스 `/labproud-shop/`)
-- 가이드: https://hubiolab-hue.github.io/labproud-shop/guide/
-- 이전 Vercel 배포(`labproud-shop.vercel.app`)는 2026-12-30 `hubiolab` 팀 정지(HTTP 402)로 내려가 GitHub Pages로 이전했습니다. 내부 링크는 상대경로로 바꿨고 canonical·og:url·sitemap·rss·JSON-LD 주소는 새 도메인 기준입니다.
+- 라이브: https://labproud-kr.vercel.app/ (Vercel `rabbitlabs808-9453's projects` · 프로젝트 `labproud-kr` · 100% 정적 HTML, 빌드 없음)
+- 가이드: https://labproud-kr.vercel.app/guide/
+- 이전 Vercel 배포(`labproud-shop.vercel.app`)는 2026-12-30 `hubiolab` 팀 정지(HTTP 402)로 내려갔습니다. 내부 링크는 상대경로(루트·서브패스 모두 동작)로 바꿨고 canonical·og:url·sitemap·rss·JSON-LD는 새 도메인 기준입니다. GitHub Pages 설정은 남아 있으나 GitHub Actions 빌드가 queued로 게시되지 않아 `rabbitlabs808` Vercel에 재배포했습니다.
 
 실험실 소모품·장비·병리·진단·안전·보호용품·바이오 품목을 **42개 브랜드**(브랜드별 20~34종, 총 **1,000개 품목**)와 **5대 카테고리·32개 세부분류**로 구분한 견적 전용 정적 카탈로그입니다.  
 외부 CDN·외부 URL·빌드 도구가 전혀 없는 순수 정적 사이트(HTML 1장 + 스튜디오 이미지 20장 + 제품 사진 스프라이트 시트 53장)로, Vercel에 그대로 올리면 바로 배포됩니다.
@@ -39,9 +39,9 @@ python3 -m http.server 8000
 # 브라우저에서 http://localhost:8000 접속
 ```
 
-## 배포 (GitHub Pages)
+## 배포 (Vercel)
 
-`main` 브랜치에 push하면 GitHub Pages가 1~2분 안에 자동 반영합니다. 예전 Vercel 배포 안내는 기록으로만 남겨 둡니다.
+현재 라이브는 Vercel `rabbitlabs808-9453's projects`의 `labproud-kr` (Vercel Drop으로 정적 zip 업로드, Git 연동 없음). 아래는 예전 Vercel 배포 안내 기록입니다.
 
 ## Vercel 배포 방법(이전 기록)
 
