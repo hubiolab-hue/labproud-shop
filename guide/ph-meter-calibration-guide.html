@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F4F7FB" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#08111C" media="(prefers-color-scheme: dark)">
+<title>pH 미터 교정·전극 관리 가이드 | 완충액 선택·보관·세척 총정리</title>
+<meta name="description" content="pH 미터의 2점·3점 교정 절차와 완충액 선택, 자동온도보상(ATC)의 의미, 유리 전극 세척·보관·충전액, 기울기·드리프트 등 증상별 점검과 교체 기준을 정리합니다.">
+<meta name="keywords" content="pH 미터 교정·전극 관리 가이드: 완충액 교정부터 전극 세척·보관까지, 장비 관리 가이드, 피펫팁, 원심분리 튜브, 실험실 장갑, 주사기 필터, 유리기구 세척, 실험실 소모품 재고, pH 미터, CO2 인큐베이터, 마이크로피펫 교정, 랩프라우드">
+<meta name="author" content="랩프라우드">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="google-site-verification" content="Jb3v6Ms37-rl0pfiyZFiq8zWE1jOR-OjkKrclGq-mjI" />
+<meta name="naver-site-verification" content="ca8b4aca4f77bf0e0f9085d5c4beb4c4aded3258" />
+<!-- Google AdSense -->
+<meta name="google-adsense-account" content="ca-pub-8579220439104541">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8579220439104541" crossorigin="anonymous"></script>
+<link rel="canonical" href="https://labproud-shop.vercel.app/guide/ph-meter-calibration-guide.html">
+<link rel="alternate" type="application/rss+xml" title="랩프라우드 · 실험실 소모품·장비 가이드 RSS" href="https://labproud-shop.vercel.app/rss.xml" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<meta name="apple-mobile-web-app-title" content="랩프라우드">
+<!-- Open Graph -->
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="랩프라우드 labproud">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="pH 미터 교정·전극 관리 가이드 | 완충액 선택·보관·세척 총정리">
+<meta property="og:description" content="pH 미터의 2점·3점 교정 절차와 완충액 선택, 자동온도보상(ATC)의 의미, 유리 전극 세척·보관·충전액, 기울기·드리프트 등 증상별 점검과 교체 기준을 정리합니다.">
+<meta property="og:url" content="https://labproud-shop.vercel.app/guide/ph-meter-calibration-guide.html">
+<meta property="og:image" content="https://labproud-shop.vercel.app/img/hero-autoclave.jpg">
+<meta property="og:image:alt" content="랩프라우드">
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="pH 미터 교정·전극 관리 가이드 | 완충액 선택·보관·세척 총정리">
+<meta name="twitter:description" content="pH 미터의 2점·3점 교정 절차와 완충액 선택, 자동온도보상(ATC)의 의미, 유리 전극 세척·보관·충전액, 기울기·드리프트 등 증상별 점검과 교체 기준을 정리합니다.">
+<meta name="twitter:image" content="https://labproud-shop.vercel.app/img/hero-autoclave.jpg">
+<!-- 웹폰트 (실패해도 시스템 폰트로 그대로 표시) -->
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="/guide/guide.css">
+<script defer src="/_vercel/insights/script.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "홈",
+      "item": "https://labproud-shop.vercel.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "가이드",
+      "item": "https://labproud-shop.vercel.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "pH 미터 교정·전극 관리 가이드",
+      "item": "https://labproud-shop.vercel.app/guide/ph-meter-calibration-guide.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "pH 완충액은 얼마나 자주 새로 만들어야 하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "완충액은 가능하면 신선하게 쓰는 것이 좋습니다. 개봉 후에는 오염·증발을 막도록 바로 닫아 보관하고, 혼탁·침전·변색 등 이상이 보이면 버립니다. 분말 완충액은 제조사 지침대로 순수(증류수)에 녹이고 라벨에 제조일을 적어 둡니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "증류수에 전극을 담가 두면 안 되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네. 증류수·초순수에는 이온이 거의 없어 전극 내부 이온이 빠져나가고 유리막이 탈수되어 응답이 느려지고 수명이 줄어듭니다. 전용 보관액(또는 제조사가 지정한 용액)에 담가 두세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "완충액은 어떤 순서로 교정하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "pH 7.00(또는 측정 범위의 중앙)부터 시작해 시료 pH를 경계로 하는 완충액으로 2점을 맞추고, 가능하면 세 번째 완충액으로 확인합니다. 산성 시료는 7.00·4.01, 염기성 시료는 7.00·10.01이 기본 조합입니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "자동온도보상(ATC)이 있으면 완충액 온도는 신경 쓰지 않아도 되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "아닙니다. ATC는 전극 기울기의 온도 보정이며, 완충액 자체의 pH가 온도에 따라 변하는 것까지 보정해 주지는 않습니다. 완충액 라벨의 온도별 pH 표를 확인하고 시료와 온도를 맞춰 주세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "전극은 언제 교체해야 하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "세척·재교정 후에도 기울기가 제조사 허용 범위를 벗어나거나 응답이 느리고 값이 흔들리면 교체를 검토합니다. 판독이 의심될 때는 새 전극이나 표준 용액과 비교 측정해 확인하는 것이 빠릅니다."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "pH 미터 교정·전극 관리 가이드: 완충액 교정부터 전극 세척·보관까지",
+  "description": "pH 미터의 2점·3점 교정 절차와 완충액 선택, 자동온도보상(ATC)의 의미, 유리 전극 세척·보관·충전액, 기울기·드리프트 등 증상별 점검과 교체 기준을 정리합니다.",
+  "inLanguage": "ko-KR",
+  "datePublished": "2026-12-30",
+  "dateModified": "2026-12-30",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://labproud-shop.vercel.app/guide/ph-meter-calibration-guide.html"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "랩프라우드",
+    "url": "https://labproud-shop.vercel.app/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "랩프라우드",
+    "url": "https://labproud-shop.vercel.app/"
+  },
+  "image": "https://labproud-shop.vercel.app/og-image.png",
+  "articleSection": "장비 관리 가이드"
+}
+</script>
+</head>
+<body>
+<header class="gh">
+  <div class="wrap gh-in">
+    <a class="gh-brand" href="/"><span class="gh-mark" aria-hidden="true">LP</span><span>랩프라우드</span></a>
+    <nav class="gh-nav" aria-label="사이트 메뉴">
+      <a href="/">홈</a>
+      <a href="/guide/" aria-current="page">가이드</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="crumbs" aria-label="현재 위치">
+    <ol>
+      <li><a href="/">홈</a></li>
+      <li><a href="/guide/">가이드</a></li>
+      <li aria-current="page">pH 미터 교정·전극 관리 가이드</li>
+    </ol>
+  </nav>
+
+  <article>
+    <header class="hero">
+      <p class="kicker">장비 관리 가이드</p>
+      <h1>pH 미터 교정·전극 관리 가이드: 완충액 교정부터 전극 세척·보관까지</h1>
+      <p class="lead">pH 측정값은 <strong>교정 상태와 전극 관리</strong>에 따라 크게 달라집니다. 완충액 교정 절차부터 전극 세척·보관, 이상 증상별 점검까지 정리했습니다.</p>
+      <p class="meta">최종 점검 2026-12-30 · 읽는 시간 약 6분 · <a href="/guide/">가이드 전체 보기</a></p>
+    </header>
+
+    <section class="summary" aria-labelledby="sumTitle">
+      <h2 id="sumTitle">핵심 요약</h2>
+      <ul>
+      <li>pH 미터는 측정 전 <strong>시료 pH를 사이에 두는 두 가지 완충액</strong>(예: pH 7.00과 4.01 또는 10.01)으로 교정하고, 가능하면 세 번째 완충액으로 확인합니다.</li>
+      <li>교정 후 <strong>기울기(slope)와 영점(offset)</strong>을 확인합니다. 제조사 허용 범위를 벗어나면 전극 세척·교체를 검토합니다.</li>
+      <li>유리 전극은 <strong>증류수에 담가 두지 말고</strong> 전용 보관액(또는 전극 충전액)에 보관합니다.</li>
+      <li>오염 유형에 맞는 <strong>세척액</strong>으로 세척하고, 헹군 뒤 반드시 보관액에 넣어 습윤 상태를 유지합니다.</li>
+      </ul>
+    </section>
+
+
+<section>
+  <h2><span class="sec-num">01</span>pH 미터는 왜 자주 교정해야 하나</h2>
+  <p>pH 전극은 유리막 표면에서 생기는 전위를 읽어 pH로 바꿔 보여 주는 센서입니다. 이 전위는 이론적으로 <strong>25℃에서 pH 1 차이당 약 59.2 mV</strong>(네른스트 기울기)씩 변하지만, 실제 전극은 사용하면서 유리막이 노화되고 접합부가 막혀 기울기와 기준점이 조금씩 달라집니다. 교정은 <strong>지금 이 전극의 기울기와 영점을 미터에 알려 주는 과정</strong>입니다.</p>
+  <div class="tbl-wrap">
+    <table>
+      <caption>교정 상태에서 확인하는 값 — 허용 기준은 제조사 매뉴얼을 우선으로 확인</caption>
+      <thead><tr><th>항목</th><th>의미</th><th>확인 포인트</th></tr></thead>
+      <tbody>
+        <tr><td>영점(offset)</td><td>pH 7(또는 중성 완충액)에서의 전위 편차</td><td>일반적으로 ±30 mV 이내를 권장. 벗어나면 전극 오염·노후를 의심</td></tr>
+        <tr><td>기울기(slope)</td><td>pH 1당 전위 변화(이론값 대비 %)</td><td>일반적으로 95~105%를 권장. 그 밖이면 세척 후 재교정, 안 되면 교체 검토</td></tr>
+        <tr><td>응답 시간</td><td>완충액에 담근 뒤 값이 안정될 때까지 걸리는 시간</td><td>평소보다 오래 걸리면 유리막·접합부 오염 또는 건조</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="tbl-note">기울기·영점의 허용 범위는 미터·전극 제조사와 사용 규정(예: 품질관리 기준)마다 다를 수 있습니다. 기관의 SOP가 있으면 그 기준을 따릅니다.</p>
+</section>
+
+<section>
+  <h2><span class="sec-num">02</span>완충액 고르기와 교정 순서</h2>
+  <p>교정은 <strong>시료 pH를 사이에 두는 두 가지 완충액</strong>으로 하는 것이 기본입니다. 산성 시료는 pH 7.00과 4.01, 염기성 시료는 pH 7.00과 10.01 조합을 씁니다. 완충액 표준값은 제조사·규격에 따라 표기가 조금씩 다르며(예: 4.01·7.00·10.01 / 4.006·6.865·9.180 등), <strong>사용하는 완충액 라벨의 값</strong>을 미터에 입력해야 합니다.</p>
+  <div class="tbl-wrap">
+    <table>
+      <caption>2점·3점 교정 일반 순서 — 미터 제조사 절차를 우선으로 확인</caption>
+      <thead><tr><th>순서</th><th>할 일</th><th>주의할 점</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>완충액을 실온에 맞추고 라벨의 온도별 pH 표를 확인</td><td>냉장 보관 완충액을 바로 쓰지 않기</td></tr>
+        <tr><td>2</td><td>전극을 증류수(또는 초순수)로 헹구고 부드러운 티슈로 물기만 제거</td><td>유리막을 문지르지 않기</td></tr>
+        <tr><td>3</td><td>pH 7.00 완충액에 담가 안정된 값을 확인하고 교정</td><td>기포가 전극 끝에 붙지 않게</td></tr>
+        <tr><td>4</td><td>시료 기울기에 맞는 완충액(4.01 또는 10.01)으로 2점 교정</td><td>완충액 사이마다 헹굼·물기 제거</td></tr>
+        <tr><td>5</td><td>기울기·영점 확인, 세 번째 완충액으로 검증</td><td>검증값이 허용 오차 안인지 확인</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="callout">
+    <strong>완충액은 신선하게 쓰세요</strong>
+    <p>완충액은 개봉 후 시간이 지나면 공기 중 CO₂ 흡수·증발·오염으로 pH가 변합니다. 사용 후에는 바로 닫아 두고, 혼탁·침전·변색이 보이면 버립니다. 전극을 담갔던 완충액을 원래 병에 되돌려 붓지 말고, 소분해 쓰는 것이 좋습니다.</p>
+  </div>
+  <div class="callout warn">
+    <strong>완충액의 pH는 온도에 따라 변합니다</strong>
+    <p>자동온도보상(ATC)은 전극 기울기의 온도 변화를 보정하는 기능으로, 완충액 자체의 pH가 온도에 따라 달라지는 것까지 보정해 주지는 않습니다. 완충액 라벨에 적힌 온도별 pH 표를 보고, 완충액과 시료의 온도 차이가 크지 않게 맞춰 주세요.</p>
+  </div>
+</section>
+
+<section>
+  <h2><span class="sec-num">03</span>전극 세척 — 오염 유형에 맞게</h2>
+  <p>전극 응답이 느리거나 값이 흔들릴 때는 대부분 유리막이나 접합부(다이어프램)가 오염·건조된 경우입니다. 오염 유형에 맞는 세척액을 쓰고, <strong>세척 후에는 반드시 증류수로 헹군 뒤 보관액</strong>에 담급니다. 세척액의 종류와 노출 시간은 전극 제조사 지침을 우선합니다.</p>
+  <div class="tbl-wrap">
+    <table>
+      <caption>오염 유형별 세척 방법 — 제조사 지침 범위 안에서 짧게</caption>
+      <thead><tr><th>오염 유형</th><th>일반적인 세척 방법</th><th>주의할 점</th></tr></thead>
+      <tbody>
+        <tr><td>염류·완충액 결정</td><td>증류수 또는 순한 중성 세제로 헹굼</td><td>세제는 충분히 헹구기</td></tr>
+        <tr><td>단백질·유기물</td><td>제조사가 허용하는 효소 세척제 또는 펩신-산 세척액</td><td>유리막 손상을 막기 위해 짧게</td></tr>
+        <tr><td>지방·오일</td><td>에탄올 등 유기용매에 짧게 담금 후 헹굼</td><td>플라스틱 몸체 손상 여부 확인</td></tr>
+        <tr><td>무기 침전·스케일</td><td>제조사가 지정한 희석 산 용액</td><td>장시간 담금 금지</td></tr>
+        <tr><td>접합부 막힘</td><td>충전액으로 세척·재충전, 흐름 확인</td><td>재충전형 전극만 해당</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul>
+    <li><strong>보관액</strong> — 전극은 전용 보관액(또는 제조사가 지정한 KCl 용액)에 담가 둡니다. 증류수·초순수에 오래 두면 유리막이 탈수되고 이온이 빠져나가 응답이 느려집니다.</li>
+    <li><strong>충전액</strong> — 재충전형 전극은 내부 충전액(KCl 용액) 수위를 측정액보다 높게 유지합니다. 그래야 전극 내부에서 밖으로 약한 흐름이 생겨 시료가 내부로 들어오는 것을 줄입니다.</li>
+    <li><strong>보관 뚜껑</strong> — 사용하지 않을 때는 보관액을 넣은 뚜껑을 꼭 닫아 유리막이 마르지 않게 합니다.</li>
+  </ul>
+</section>
+
+<section>
+  <h2><span class="sec-num">04</span>증상별 점검과 교체 기준</h2>
+  <div class="tbl-wrap">
+    <table>
+      <caption>pH 측정 이상 증상과 조치</caption>
+      <thead><tr><th>증상</th><th>가능한 원인</th><th>조치</th></tr></thead>
+      <tbody>
+        <tr><td>응답이 느리다</td><td>유리막·접합부 오염, 전극 건조</td><td>세척 후 보관액에 충분히 재수화, 재교정</td></tr>
+        <tr><td>값이 흔들린다(drift)</td><td>접합부 막힘, 기포, 케이블 접촉 불량, 전기 간섭</td><td>기포 제거, 케이블·커넥터 확인, 교반기·모터와 거리 두기</td></tr>
+        <tr><td>기울기가 기준보다 낮다</td><td>유리막 노화·손상, 심한 오염</td><td>세척·재교정 후에도 같으면 전극 교체</td></tr>
+        <tr><td>영점(offset)이 크다</td><td>오염, 기준 전극 노후</td><td>세척·충전액 교체 후 재교정, 안 되면 교체</td></tr>
+        <tr><td>같은 시료를 재도 값이 다르다</td><td>안정화 시간 부족, 온도 차이, 시료 불균일</td><td>안정화 기준 정하기, 온도 맞추기, 시료 혼합 확인</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>전극 수명은 사용 빈도와 시료 특성에 따라 다릅니다. 세척·재교정으로도 기울기·영점·응답이 회복되지 않으면 교체를 검토하고, 의심될 때는 <strong>새 전극이나 표준 용액과 비교 측정</strong>해 확인하는 것이 가장 빠릅니다.</p>
+</section>
+
+<section>
+  <h2><span class="sec-num">05</span>도입·운영 체크리스트</h2>
+  <ul class="checklist">
+    <li><strong>완충액</strong> — 사용 중인 완충액의 규격·pH 값·유효기간과 온도별 pH 표를 확인했는가</li>
+    <li><strong>교정</strong> — 시료 pH를 사이에 두는 두 가지 완충액으로 교정하고 세 번째로 검증했는가</li>
+    <li><strong>기록</strong> — 교정일, 기울기·영점, 완충액 로트를 기록하고 있는가</li>
+    <li><strong>보관</strong> — 사용 후 전극을 전용 보관액에 넣고 뚜껑을 닫았는가</li>
+    <li><strong>세척</strong> — 오염 유형에 맞는 세척액과 시간을 제조사 지침에서 확인했는가</li>
+    <li><strong>충전액</strong> — 재충전형 전극의 충전액 수위가 측정액보다 높은가</li>
+    <li><strong>예비 전극</strong> — 전극을 교체할 여분과 교체 주기를 정해 두었는가</li>
+    <li><strong>온도</strong> — 시료와 완충액의 온도를 맞추고 ATC의 의미를 이해하고 있는가</li>
+  </ul>
+</section>
+
+
+    <section class="faq" aria-labelledby="faqTitle">
+      <h2 id="faqTitle">자주 묻는 질문</h2>
+    <details>
+      <summary>pH 완충액은 얼마나 자주 새로 만들어야 하나요?</summary>
+      <div class="ans"><p>완충액은 가능하면 신선하게 쓰는 것이 좋습니다. 개봉 후에는 오염·증발을 막도록 바로 닫아 보관하고, 혼탁·침전·변색 등 이상이 보이면 버립니다. 분말 완충액은 제조사 지침대로 순수(증류수)에 녹이고 라벨에 제조일을 적어 둡니다.</p></div>
+    </details>
+    <details>
+      <summary>증류수에 전극을 담가 두면 안 되나요?</summary>
+      <div class="ans"><p>네. 증류수·초순수에는 이온이 거의 없어 전극 내부 이온이 빠져나가고 유리막이 탈수되어 응답이 느려지고 수명이 줄어듭니다. 전용 보관액(또는 제조사가 지정한 용액)에 담가 두세요.</p></div>
+    </details>
+    <details>
+      <summary>완충액은 어떤 순서로 교정하나요?</summary>
+      <div class="ans"><p>pH 7.00(또는 측정 범위의 중앙)부터 시작해 시료 pH를 경계로 하는 완충액으로 2점을 맞추고, 가능하면 세 번째 완충액으로 확인합니다. 산성 시료는 7.00·4.01, 염기성 시료는 7.00·10.01이 기본 조합입니다.</p></div>
+    </details>
+    <details>
+      <summary>자동온도보상(ATC)이 있으면 완충액 온도는 신경 쓰지 않아도 되나요?</summary>
+      <div class="ans"><p>아닙니다. ATC는 전극 기울기의 온도 보정이며, 완충액 자체의 pH가 온도에 따라 변하는 것까지 보정해 주지는 않습니다. 완충액 라벨의 온도별 pH 표를 확인하고 시료와 온도를 맞춰 주세요.</p></div>
+    </details>
+    <details>
+      <summary>전극은 언제 교체해야 하나요?</summary>
+      <div class="ans"><p>세척·재교정 후에도 기울기가 제조사 허용 범위를 벗어나거나 응답이 느리고 값이 흔들리면 교체를 검토합니다. 판독이 의심될 때는 새 전극이나 표준 용액과 비교 측정해 확인하는 것이 빠릅니다.</p></div>
+    </details>
+    </section>
+
+    <section class="cta" aria-labelledby="ctaTitle">
+      <div>
+        <p class="cta-kicker">랩프라우드 바로 쓰기</p>
+        <h2 id="ctaTitle">실험실 소모품 규격과 견적을 확인해 보세요</h2>
+        <p>랩프라우드는 42개 브랜드 1,000여 품목의 실험·연구 소모품과 장비를 규격·사양 기준으로 정리한 견적 카탈로그입니다. 품목명과 규격을 검색해 견적함에 담고 기관·대량 구매 견적을 문의할 수 있어요. 화면에는 금액을 표시하지 않습니다.</p>
+      </div>
+      <a class="btn" href="/">랩프라우드 카탈로그 열기 →</a>
+    </section>
+
+    <section class="related" aria-labelledby="relTitle">
+      <h2 id="relTitle">함께 보면 좋은 가이드</h2>
+      <ul class="cards">
+      <li><a href="/guide/lab-glassware-cleaning.html"><b>실험실 유리기구 세척 가이드</b><span>오염 유형별 세척제 선택, 부피 측정 기구 주의점, 3단 헹굼, 건조·건열 멸균, 물막 검사, 보관·안전까지 순서대로 정리했습니다.</span></a></li>
+      <li><a href="/guide/micropipette-calibration-guide.html"><b>마이크로피펫 교정·정비 가이드</b><span>중량법으로 정확도·재현성을 확인하는 절차, 오차 계산, 씰·O링 정비와 교정 주기를 정리했습니다.</span></a></li>
+      <li><a href="/guide/lab-consumables-inventory.html"><b>실험실 소모품 재고 관리 가이드</b><span>ABC 분류와 재주문점(ROP) 계산, 유효기간·로트·개봉일 관리, 보관 조건, 카탈로그 정리와 월간 점검 체크리스트를 정리했습니다.</span></a></li>
+      </ul>
+    </section>
+
+<section class="tools" aria-labelledby="toolsTitle">
+  <h2 id="toolsTitle">함께 쓰면 좋은 도구</h2>
+  <p class="tools-sub">랩프라우드와 함께 쓰면 좋은 공개 사이트입니다. 외부 사이트는 새 창에서 열립니다.</p>
+  <ul class="tool-grid">
+    <li><a href="https://labused-kr.vercel.app/" target="_blank" rel="noopener"><strong>랩리유즈</strong><span>연구장비 중고 매물·매입 요청·온비드 공공 공매를 찾는 B2B 중고장터</span></a></li>
+    <li><a href="https://biojob-kr.vercel.app/" target="_blank" rel="noopener"><strong>바이오잡</strong><span>알리오·고용24 공공 바이오·연구직 채용공고 685건 채용 허브</span></a></li>
+    <li><a href="https://biohub-three.vercel.app/" target="_blank" rel="noopener"><strong>바이오허브</strong><span>생명과학 동향·실험Q&amp;A·Bio물품 20,000개를 모은 생명과학 포털</span></a></li>
+    <li><a href="https://biohub-three.vercel.app/calc.html" target="_blank" rel="noopener"><strong>실험실 계산기 5종</strong><span>희석·몰농도·RPM↔RCF·PCR 마스터믹스·OD260 무료 계산기</span></a></li>
+  </ul>
+</section>
+
+    <footer class="note" role="contentinfo">
+      <p><strong>참고 안내</strong> — 랩프라우드에 표시된 브랜드·품목·규격은 참고 정보이며, 실제 공급 가능 여부·규격·납기·견적은 문의 후 안내됩니다. 이 가이드는 일반 정보 제공 목적의 참고 콘텐츠로, 특정 제품의 성능이나 실험 결과를 보장하지 않습니다.</p>
+      <p>이 페이지는 검색 유입을 위해 정리한 랩프라우드의 공개 가이드입니다. 방문 통계에는 쿠키를 사용하지 않는 Vercel Web Analytics를 사용하며, Google AdSense 광고 표시를 위해 제3자 쿠키가 사용될 수 있습니다. 입력값 등 개인정보를 수집하지 않습니다.</p>
+      <p class="back"><a href="/guide/">← 가이드 모음</a> <a href="/">랩프라우드 홈으로 →</a></p>
+    </footer>
+  </article>
+</main>
+</body>
+</html>

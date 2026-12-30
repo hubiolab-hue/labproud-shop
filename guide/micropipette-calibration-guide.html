@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F4F7FB" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#08111C" media="(prefers-color-scheme: dark)">
+<title>마이크로피펫 교정·정비 가이드 | 정확도·재현성·오차 확인</title>
+<meta name="description" content="마이크로피펫의 정확도(accuracy)·재현성(precision)을 중량법으로 확인하는 절차와 오차 계산, ISO 8655 허용 오차 읽기, 씰·O링·노즐 정비와 일상 점검·교정 주기를 정리합니다.">
+<meta name="keywords" content="마이크로피펫 교정·정비 가이드: 정확도·재현성 확인과 분해 세척, 장비 관리 가이드, 피펫팁, 원심분리 튜브, 실험실 장갑, 주사기 필터, 유리기구 세척, 실험실 소모품 재고, pH 미터, CO2 인큐베이터, 마이크로피펫 교정, 랩프라우드">
+<meta name="author" content="랩프라우드">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="google-site-verification" content="Jb3v6Ms37-rl0pfiyZFiq8zWE1jOR-OjkKrclGq-mjI" />
+<meta name="naver-site-verification" content="ca8b4aca4f77bf0e0f9085d5c4beb4c4aded3258" />
+<!-- Google AdSense -->
+<meta name="google-adsense-account" content="ca-pub-8579220439104541">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8579220439104541" crossorigin="anonymous"></script>
+<link rel="canonical" href="https://labproud-shop.vercel.app/guide/micropipette-calibration-guide.html">
+<link rel="alternate" type="application/rss+xml" title="랩프라우드 · 실험실 소모품·장비 가이드 RSS" href="https://labproud-shop.vercel.app/rss.xml" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<meta name="apple-mobile-web-app-title" content="랩프라우드">
+<!-- Open Graph -->
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="랩프라우드 labproud">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="마이크로피펫 교정·정비 가이드 | 정확도·재현성·오차 확인">
+<meta property="og:description" content="마이크로피펫의 정확도(accuracy)·재현성(precision)을 중량법으로 확인하는 절차와 오차 계산, ISO 8655 허용 오차 읽기, 씰·O링·노즐 정비와 일상 점검·교정 주기를 정리합니다.">
+<meta property="og:url" content="https://labproud-shop.vercel.app/guide/micropipette-calibration-guide.html">
+<meta property="og:image" content="https://labproud-shop.vercel.app/img/hero-autoclave.jpg">
+<meta property="og:image:alt" content="랩프라우드">
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="마이크로피펫 교정·정비 가이드 | 정확도·재현성·오차 확인">
+<meta name="twitter:description" content="마이크로피펫의 정확도(accuracy)·재현성(precision)을 중량법으로 확인하는 절차와 오차 계산, ISO 8655 허용 오차 읽기, 씰·O링·노즐 정비와 일상 점검·교정 주기를 정리합니다.">
+<meta name="twitter:image" content="https://labproud-shop.vercel.app/img/hero-autoclave.jpg">
+<!-- 웹폰트 (실패해도 시스템 폰트로 그대로 표시) -->
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="/guide/guide.css">
+<script defer src="/_vercel/insights/script.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "홈",
+      "item": "https://labproud-shop.vercel.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "가이드",
+      "item": "https://labproud-shop.vercel.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "마이크로피펫 교정·정비 가이드",
+      "item": "https://labproud-shop.vercel.app/guide/micropipette-calibration-guide.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "피펫 교정은 얼마나 자주 해야 하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "기관의 품질 기준과 사용 빈도에 따라 다르지만, 연 1회 이상 공인 교정과 월간·분기 자체 중량법 점검을 병행하는 경우가 많습니다. 품질관리·인증 실험실은 SOP에 정한 주기를 따릅니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "중량법에 어떤 저울이 필요한가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "보정된 분석용 저울이 필요하며, 작은 용량일수록 해상도가 높아야 합니다(예: 10 µL 이하 0.01 mg급). 저울의 최소 측정 범위 안에서 읽히도록 용량대에 맞는 저울을 고르고, 증발을 줄이는 뚜껑 용기를 씁니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "피펫을 오토클레이브해도 되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "모델에 따라 다릅니다. 제조사가 오토클레이브 가능을 표시한 피펫만 지정 온도·시간으로 처리하고, 열에 약한 부품은 분리합니다. 멸균 후에는 냉각·건조와 교정 상태 확인이 필요합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "피펫을 수평으로 눕혀 보관해도 되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "팁을 끼운 채 눕히면 안쪽으로 액체가 흘러 들어가 피스톤·씰을 오염시킬 수 있습니다. 팁을 뺀 상태로 세워 보관하는 것이 기본입니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "새 피펫도 교정이 필요한가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "새 피펫도 출고 사양과 실사용 조건이 다를 수 있어, 도입 직후 한 번 중량법으로 확인하고 교정 기록을 남기는 것이 좋습니다. 이후에는 정해진 주기에 따라 교정합니다."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "마이크로피펫 교정·정비 가이드: 정확도·재현성 확인과 분해 세척",
+  "description": "마이크로피펫의 정확도(accuracy)·재현성(precision)을 중량법으로 확인하는 절차와 오차 계산, ISO 8655 허용 오차 읽기, 씰·O링·노즐 정비와 일상 점검·교정 주기를 정리합니다.",
+  "inLanguage": "ko-KR",
+  "datePublished": "2026-12-30",
+  "dateModified": "2026-12-30",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://labproud-shop.vercel.app/guide/micropipette-calibration-guide.html"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "랩프라우드",
+    "url": "https://labproud-shop.vercel.app/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "랩프라우드",
+    "url": "https://labproud-shop.vercel.app/"
+  },
+  "image": "https://labproud-shop.vercel.app/og-image.png",
+  "articleSection": "장비 관리 가이드"
+}
+</script>
+</head>
+<body>
+<header class="gh">
+  <div class="wrap gh-in">
+    <a class="gh-brand" href="/"><span class="gh-mark" aria-hidden="true">LP</span><span>랩프라우드</span></a>
+    <nav class="gh-nav" aria-label="사이트 메뉴">
+      <a href="/">홈</a>
+      <a href="/guide/" aria-current="page">가이드</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="crumbs" aria-label="현재 위치">
+    <ol>
+      <li><a href="/">홈</a></li>
+      <li><a href="/guide/">가이드</a></li>
+      <li aria-current="page">마이크로피펫 교정·정비 가이드</li>
+    </ol>
+  </nav>
+
+  <article>
+    <header class="hero">
+      <p class="kicker">장비 관리 가이드</p>
+      <h1>마이크로피펫 교정·정비 가이드: 정확도·재현성 확인과 분해 세척</h1>
+      <p class="lead">피펫의 작은 오차도 <strong>정량과 재현성</strong>에 그대로 나타납니다. 정확도·재현성 확인(중량법) 절차와 정비·점검 주기를 정리했습니다.</p>
+      <p class="meta">최종 점검 2026-12-30 · 읽는 시간 약 7분 · <a href="/guide/">가이드 전체 보기</a></p>
+    </header>
+
+    <section class="summary" aria-labelledby="sumTitle">
+      <h2 id="sumTitle">핵심 요약</h2>
+      <ul>
+      <li>피펫 오차는 <strong>정확도(설정 용량과의 차이)</strong>와 <strong>재현성(반복 간 흩어짐)</strong>으로 나눠 확인합니다.</li>
+      <li>가장 기본은 <strong>중량법(gravimetric)</strong>이며, 보정된 저울과 물의 온도로 흡입 부피를 계산합니다.</li>
+      <li>오차가 커지는 흔한 원인은 <strong>느슨한 씰·O링, 마모된 노즐, 거친 흡입·배출 속도</strong>입니다.</li>
+      <li>일상 점검(누액·이물)과 <strong>정기 교정</strong>을 함께 운영하면 피펫 오차를 줄일 수 있습니다.</li>
+      </ul>
+    </section>
+
+
+<section>
+  <h2><span class="sec-num">01</span>피펫 오차가 결과에 미치는 영향</h2>
+  <p>피펫 오차는 보통 두 가지로 나눠 봅니다. <strong>정확도(accuracy)</strong>는 설정한 용량과 실제로 흡입한 평균 용량의 차이고, <strong>재현성(precision)</strong>은 반복 측정값이 서로 얼마나 흩어져 있는지를 뜻합니다. 평균이 맞더라도 흩어짐이 크면 실험의 재현성이 떨어지고, 흩어짐이 작아도 평균이 틀리면 정량 결과가 계통적으로 어긋납니다.</p>
+  <div class="tbl-wrap">
+    <table>
+      <caption>정확도와 재현성 구분</caption>
+      <thead><tr><th>구분</th><th>의미</th><th>계산</th></tr></thead>
+      <tbody>
+        <tr><td>정확도(오차율)</td><td>설정 용량 대비 평균 용량의 차이</td><td>(평균 부피 − 설정 부피) ÷ 설정 부피 × 100(%)</td></tr>
+        <tr><td>재현성(변동계수)</td><td>반복 측정값의 흩어짐</td><td>표준편차 ÷ 평균 부피 × 100(%)</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section>
+  <h2><span class="sec-num">02</span>중량법(gravimetric) 확인 절차</h2>
+  <p>중량법은 피펫으로 물을 흡입해 무게를 재고, <strong>물의 온도·기압에 따른 보정계수(Z factor)</strong>로 부피를 환산하는 방법입니다. 국제 기준 ISO 8655-6의 물 중량법을 따르는 경우가 많습니다.</p>
+  <ul>
+    <li><strong>저울</strong> — 보정된 분석용 저울. 작은 용량일수록 해상도가 높아야 하며(예: 10 µL 이하 0.01 mg급), 저울의 최소 측정 범위 안에서 읽히도록 합니다.</li>
+    <li><strong>물·용기</strong> — 증류수(또는 초순수)와 증발을 줄이는 뚜껑 있는 용기. 피펫·팁·물을 같은 실온에 두어 온도를 맞춥니다.</li>
+    <li><strong>측정점</strong> — 보통 정격 용량(100%), 50%, 10% 등 3개 용량에서 확인합니다. 제조사·기관 절차가 있으면 그에 따릅니다.</li>
+  </ul>
+  <div class="tbl-wrap">
+    <table>
+      <caption>중량법 측정 순서 — 기관 SOP·제조사 절차 우선</caption>
+      <thead><tr><th>순서</th><th>할 일</th><th>체크</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>용량 설정, 팁 장착, 사전 습윤 3~5회</td><td>팁이 단단히 끼워졌는지</td></tr>
+        <tr><td>2</td><td>수직으로 팁을 물에 담그고 부드럽게 흡입</td><td>흡입 속도 일정, 1~2초 멈춤</td></tr>
+        <tr><td>3</td><td>용기 벽면에 45°로 대고 천천히 배출</td><td>팁 끝 잔류 방울 처리법을 매번 동일하게</td></tr>
+        <tr><td>4</td><td>무게를 기록, 같은 조건으로 10회 반복</td><td>증발·기류·손 온도 영향 줄이기</td></tr>
+        <tr><td>5</td><td>평균·표준편차 계산, Z factor로 부피 환산</td><td>정확도·재현성 산출</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="callout">
+    <strong>예시 계산</strong>
+    <p>1,000 µL를 10회 측정한 평균이 998.5 mg이고 Z factor 환산 부피가 998.0 µL라면 정확도는 약 −0.2%입니다. 표준편차가 1.0 µL라면 재현성은 약 0.1%입니다. 이 값들을 허용 기준과 비교합니다.</p>
+  </div>
+</section>
+
+<section>
+  <h2><span class="sec-num">03</span>허용 기준 읽기 — ISO 8655와 제조사 사양</h2>
+  <p><strong>ISO 8655-2</strong>는 공기 치환식 피펫의 용량대별 최대 허용 오차(accuracy·precision)를 정하고 있습니다. 제조사 사양은 이 기준보다 엄격하게 제시하는 경우가 많으므로, <strong>피펫 매뉴얼의 사양표와 ISO 8655 기준을 함께 확인</strong>하고, 기관의 품질 기준(SOP)이 있으면 그 기준을 따릅니다.</p>
+  <div class="tbl-wrap">
+    <table>
+      <caption>용량대별 점검 시 주의점</caption>
+      <thead><tr><th>용량대</th><th>주로 쓰는 곳</th><th>점검 시 주의점</th></tr></thead>
+      <tbody>
+        <tr><td>0.1~10 µL</td><td>프라이머·소량 효소 반응</td><td>저울 해상도, 증발·기류 영향이 크므로 뚜껑 용기와 정전기 관리</td></tr>
+        <tr><td>2~20 · 20~200 µL</td><td>PCR·일반 시약 분주</td><td>사전 습윤과 흡입 속도 유지, 팁 호환성 확인</td></tr>
+        <tr><td>100~1,000 µL</td><td>배지·완충액 분주</td><td>큰 팁의 배출 잔류, 피펫을 세워 두지 않기</td></tr>
+        <tr><td>1~10 mL</td><td>대용량 분주</td><td>무게 범위가 커 저울 용량·해상도 확인</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section>
+  <h2><span class="sec-num">04</span>누액·오염 — 분해 세척과 씰·O링 정비</h2>
+  <p>피펫은 노즐(팁 콘) 안쪽의 <strong>씰·O링·피스톤</strong>이 기밀을 유지합니다. 이 부분이 마모되거나 이물이 끼면 용량이 줄고 누액이 생깁니다. 분해는 반드시 <strong>제조사 매뉴얼 순서</strong>대로 하고, 멸균(오토클레이브) 가능 여부는 모델 표기를 확인합니다.</p>
+  <div class="tbl-wrap">
+    <table>
+      <caption>증상별 원인과 조치</caption>
+      <thead><tr><th>증상</th><th>가능한 원인</th><th>조치</th></tr></thead>
+      <tbody>
+        <tr><td>액체가 피펫 안쪽으로 역류</td><td>빠른 흡입·배출, 부적합한 팁, 과도한 담금</td><td>분해 세척·건조, 씰·피스톤 점검</td></tr>
+        <tr><td>용량이 줄거나 누액</td><td>씰·O링 마모, 노즐 손상</td><td>씰·O링 교체, 노즐 상태 확인</td></tr>
+        <tr><td>버튼이 뻑뻑하다</td><td>피스톤 오염, 윤활 부족</td><td>세척 후 제조사 지정 윤활유 사용</td></tr>
+        <tr><td>피펫팅 중 공기가 섞인다</td><td>팁 밀착 불량, 씰 손상</td><td>팁 교체·노즐 확인, 씰 점검</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="callout warn">
+    <strong>세척 후에는 윤활·조립·확인까지</strong>
+    <p>분해 세척한 피펫은 제조사 지정 윤활유를 사용해 조립하고, 가벼운 누액 시험과 중량법 재확인을 거쳐 사용합니다. 임의의 기름(식용유·실리콘 그리스 등)은 씰을 손상시킬 수 있으니 쓰지 마세요.</p>
+  </div>
+</section>
+
+<section>
+  <h2><span class="sec-num">05</span>관리·교정 주기와 체크리스트</h2>
+  <div class="tbl-wrap">
+    <table>
+      <caption>피펫 관리 주기 예시 — 기관 규정·제조사 지침에 맞게 조정</caption>
+      <thead><tr><th>주기</th><th>항목</th></tr></thead>
+      <tbody>
+        <tr><td>매일 사용 전</td><td>외관·이물, 버튼·스프링 감각, 팁 밀착, 누액 여부</td></tr>
+        <tr><td>매일 사용 후</td><td>팁 분리, 오염 시 닦기, 세워서 보관</td></tr>
+        <tr><td>월간·분기</td><td>중량법 자체 점검(정격·중간·최소 용량), 씰·O링 상태 확인</td></tr>
+        <tr><td>연간 또는 기관 주기</td><td>공인 교정기관 교정 또는 내부 교정 프로그램에 따른 교정·정비</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="checklist">
+    <li><strong>팁</strong> — 피펫의 용량 범위에 맞는 팁을 쓰고, 끼움이 견고한가</li>
+    <li><strong>사용 자세</strong> — 수직 흡입·45° 배출·일정한 속도를 지키는가</li>
+    <li><strong>보관</strong> — 팁을 끼운 채 수평으로 눕히지 않고 세워 보관하는가</li>
+    <li><strong>기록</strong> — 피펫별 중량법 결과·교정일·담당자를 기록하는가</li>
+    <li><strong>오염</strong> — 시료가 스며들었을 때 분해 세척·씰 교체 절차를 따르는가</li>
+    <li><strong>교정</strong> — 각 피펫의 교정 주기와 예비 피펫을 정해 두었는가</li>
+    <li><strong>온도</strong> — 중량법 때 물 온도와 Z factor를 적용했는가</li>
+    <li><strong>교육</strong> — 새로 합류한 인원에게 피펫 사용법을 교육했는가</li>
+  </ul>
+</section>
+
+
+    <section class="faq" aria-labelledby="faqTitle">
+      <h2 id="faqTitle">자주 묻는 질문</h2>
+    <details>
+      <summary>피펫 교정은 얼마나 자주 해야 하나요?</summary>
+      <div class="ans"><p>기관의 품질 기준과 사용 빈도에 따라 다르지만, 연 1회 이상 공인 교정과 월간·분기 자체 중량법 점검을 병행하는 경우가 많습니다. 품질관리·인증 실험실은 SOP에 정한 주기를 따릅니다.</p></div>
+    </details>
+    <details>
+      <summary>중량법에 어떤 저울이 필요한가요?</summary>
+      <div class="ans"><p>보정된 분석용 저울이 필요하며, 작은 용량일수록 해상도가 높아야 합니다(예: 10 µL 이하 0.01 mg급). 저울의 최소 측정 범위 안에서 읽히도록 용량대에 맞는 저울을 고르고, 증발을 줄이는 뚜껑 용기를 씁니다.</p></div>
+    </details>
+    <details>
+      <summary>피펫을 오토클레이브해도 되나요?</summary>
+      <div class="ans"><p>모델에 따라 다릅니다. 제조사가 오토클레이브 가능을 표시한 피펫만 지정 온도·시간으로 처리하고, 열에 약한 부품은 분리합니다. 멸균 후에는 냉각·건조와 교정 상태 확인이 필요합니다.</p></div>
+    </details>
+    <details>
+      <summary>피펫을 수평으로 눕혀 보관해도 되나요?</summary>
+      <div class="ans"><p>팁을 끼운 채 눕히면 안쪽으로 액체가 흘러 들어가 피스톤·씰을 오염시킬 수 있습니다. 팁을 뺀 상태로 세워 보관하는 것이 기본입니다.</p></div>
+    </details>
+    <details>
+      <summary>새 피펫도 교정이 필요한가요?</summary>
+      <div class="ans"><p>새 피펫도 출고 사양과 실사용 조건이 다를 수 있어, 도입 직후 한 번 중량법으로 확인하고 교정 기록을 남기는 것이 좋습니다. 이후에는 정해진 주기에 따라 교정합니다.</p></div>
+    </details>
+    </section>
+
+    <section class="cta" aria-labelledby="ctaTitle">
+      <div>
+        <p class="cta-kicker">랩프라우드 바로 쓰기</p>
+        <h2 id="ctaTitle">실험실 소모품 규격과 견적을 확인해 보세요</h2>
+        <p>랩프라우드는 42개 브랜드 1,000여 품목의 실험·연구 소모품과 장비를 규격·사양 기준으로 정리한 견적 카탈로그입니다. 품목명과 규격을 검색해 견적함에 담고 기관·대량 구매 견적을 문의할 수 있어요. 화면에는 금액을 표시하지 않습니다.</p>
+      </div>
+      <a class="btn" href="/">랩프라우드 카탈로그 열기 →</a>
+    </section>
+
+    <section class="related" aria-labelledby="relTitle">
+      <h2 id="relTitle">함께 보면 좋은 가이드</h2>
+      <ul class="cards">
+      <li><a href="/guide/pipette-tip-selection.html"><b>피펫팁 선택 가이드</b><span>용량 범위부터 재질·저흡착·필터·멸균 표기·랙 포장·피펫 호환성까지, 피펫팁을 고르는 기준을 표로 정리했습니다.</span></a></li>
+      <li><a href="/guide/ph-meter-calibration-guide.html"><b>pH 미터 교정·전극 관리 가이드</b><span>완충액 교정 순서와 온도 보상, 유리 전극 세척·보관, 기울기·드리프트 증상별 점검을 정리했습니다.</span></a></li>
+      <li><a href="/guide/centrifuge-tube-guide.html"><b>원심분리 튜브 가이드</b><span>마이크로튜브·15·50mL·크라이오바이알의 재질, 최대 RCF와 충전량, 마개, 화학 호환성, 재사용 주의점을 표로 정리했습니다.</span></a></li>
+      </ul>
+    </section>
+
+<section class="tools" aria-labelledby="toolsTitle">
+  <h2 id="toolsTitle">함께 쓰면 좋은 도구</h2>
+  <p class="tools-sub">랩프라우드와 함께 쓰면 좋은 공개 사이트입니다. 외부 사이트는 새 창에서 열립니다.</p>
+  <ul class="tool-grid">
+    <li><a href="https://labused-kr.vercel.app/" target="_blank" rel="noopener"><strong>랩리유즈</strong><span>연구장비 중고 매물·매입 요청·온비드 공공 공매를 찾는 B2B 중고장터</span></a></li>
+    <li><a href="https://biojob-kr.vercel.app/" target="_blank" rel="noopener"><strong>바이오잡</strong><span>알리오·고용24 공공 바이오·연구직 채용공고 685건 채용 허브</span></a></li>
+    <li><a href="https://biohub-three.vercel.app/" target="_blank" rel="noopener"><strong>바이오허브</strong><span>생명과학 동향·실험Q&amp;A·Bio물품 20,000개를 모은 생명과학 포털</span></a></li>
+    <li><a href="https://biohub-three.vercel.app/calc.html" target="_blank" rel="noopener"><strong>실험실 계산기 5종</strong><span>희석·몰농도·RPM↔RCF·PCR 마스터믹스·OD260 무료 계산기</span></a></li>
+  </ul>
+</section>
+
+    <footer class="note" role="contentinfo">
+      <p><strong>참고 안내</strong> — 랩프라우드에 표시된 브랜드·품목·규격은 참고 정보이며, 실제 공급 가능 여부·규격·납기·견적은 문의 후 안내됩니다. 이 가이드는 일반 정보 제공 목적의 참고 콘텐츠로, 특정 제품의 성능이나 실험 결과를 보장하지 않습니다.</p>
+      <p>이 페이지는 검색 유입을 위해 정리한 랩프라우드의 공개 가이드입니다. 방문 통계에는 쿠키를 사용하지 않는 Vercel Web Analytics를 사용하며, Google AdSense 광고 표시를 위해 제3자 쿠키가 사용될 수 있습니다. 입력값 등 개인정보를 수집하지 않습니다.</p>
+      <p class="back"><a href="/guide/">← 가이드 모음</a> <a href="/">랩프라우드 홈으로 →</a></p>
+    </footer>
+  </article>
+</main>
+</body>
+</html>

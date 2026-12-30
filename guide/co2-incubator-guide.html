@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F4F7FB" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#08111C" media="(prefers-color-scheme: dark)">
+<title>CO₂ 인큐베이터 선택·관리 가이드 | CO₂ 농도·온도·오염 점검</title>
+<meta name="description" content="CO₂ 인큐베이터를 고를 때 확인할 용량·챔버 재질·CO₂ 센서(적외선·열전도)·온도·습도 제어·HEPA 필터와 설치 후 교정, 오염 예방·청소 주기·도입 체크리스트를 정리합니다.">
+<meta name="keywords" content="CO₂ 인큐베이터 선택·관리 가이드: 용량·CO₂ 제어·습도·청소까지, 장비 관리 가이드, 피펫팁, 원심분리 튜브, 실험실 장갑, 주사기 필터, 유리기구 세척, 실험실 소모품 재고, pH 미터, CO2 인큐베이터, 마이크로피펫 교정, 랩프라우드">
+<meta name="author" content="랩프라우드">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="google-site-verification" content="Jb3v6Ms37-rl0pfiyZFiq8zWE1jOR-OjkKrclGq-mjI" />
+<meta name="naver-site-verification" content="ca8b4aca4f77bf0e0f9085d5c4beb4c4aded3258" />
+<!-- Google AdSense -->
+<meta name="google-adsense-account" content="ca-pub-8579220439104541">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8579220439104541" crossorigin="anonymous"></script>
+<link rel="canonical" href="https://labproud-shop.vercel.app/guide/co2-incubator-guide.html">
+<link rel="alternate" type="application/rss+xml" title="랩프라우드 · 실험실 소모품·장비 가이드 RSS" href="https://labproud-shop.vercel.app/rss.xml" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<meta name="apple-mobile-web-app-title" content="랩프라우드">
+<!-- Open Graph -->
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="랩프라우드 labproud">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="CO₂ 인큐베이터 선택·관리 가이드 | CO₂ 농도·온도·오염 점검">
+<meta property="og:description" content="CO₂ 인큐베이터를 고를 때 확인할 용량·챔버 재질·CO₂ 센서(적외선·열전도)·온도·습도 제어·HEPA 필터와 설치 후 교정, 오염 예방·청소 주기·도입 체크리스트를 정리합니다.">
+<meta property="og:url" content="https://labproud-shop.vercel.app/guide/co2-incubator-guide.html">
+<meta property="og:image" content="https://labproud-shop.vercel.app/img/hero-autoclave.jpg">
+<meta property="og:image:alt" content="랩프라우드">
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CO₂ 인큐베이터 선택·관리 가이드 | CO₂ 농도·온도·오염 점검">
+<meta name="twitter:description" content="CO₂ 인큐베이터를 고를 때 확인할 용량·챔버 재질·CO₂ 센서(적외선·열전도)·온도·습도 제어·HEPA 필터와 설치 후 교정, 오염 예방·청소 주기·도입 체크리스트를 정리합니다.">
+<meta name="twitter:image" content="https://labproud-shop.vercel.app/img/hero-autoclave.jpg">
+<!-- 웹폰트 (실패해도 시스템 폰트로 그대로 표시) -->
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="/guide/guide.css">
+<script defer src="/_vercel/insights/script.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "홈",
+      "item": "https://labproud-shop.vercel.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "가이드",
+      "item": "https://labproud-shop.vercel.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "CO₂ 인큐베이터 선택·관리 가이드",
+      "item": "https://labproud-shop.vercel.app/guide/co2-incubator-guide.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "CO₂ 센서는 적외선(IR)과 열전도(TC) 중 어떤 게 좋나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "적외선(IR)은 CO₂ 선택성이 높고 온도·습도 영향을 덜 받는 편이며, 열전도(TC)는 구조가 단순하고 가격이 낮은 대신 주기적 교정과 센서 교체가 필요할 수 있습니다. 어느 방식이든 설치 후 외부 측정기로 실제 농도를 확인하는 것이 중요합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "CO₂ 인큐베이터 문을 자주 열면 어떻게 되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "문을 열면 온도가 떨어지고 CO₂가 빠져나가 배지 pH가 흔들립니다. 필요한 용기만 빠르게 꺼내고, 한 번에 여러 용기를 꺼내는 일정(예: 같은 시간대 일괄 처리)을 정하면 회복 부담을 줄일 수 있습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "수분팬에는 어떤 물을 넣어야 하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "증류수 또는 정제수를 사용합니다. 수돗물은 미네랄 침전으로 챔버를 더럽히고 오염원이 될 수 있습니다. 수위가 마르지 않게 규칙적으로 채우고, 팬은 정기적으로 세척합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "배지 색이 분홍색에서 노란색으로 변하면 무엇을 의심하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "페놀레드를 넣은 배지가 노랗게 변하면 대체로 산성화(세포 대사물 축적이나 오염)를, 보라·진한 분홍으로 변하면 CO₂ 농도가 낮아 알칼리화된 경우를 의심합니다. 배지 교체와 CO₂ 농도·오염 여부를 함께 확인하세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "CO₂ 인큐베이터는 얼마나 자주 청소해야 하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "사용 빈도와 오염 발생에 따라 다르지만, 매일 표시값·수분팬을 확인하고 주간·월간 단위로 내부를 청소하는 주기를 정해 두는 것이 좋습니다. 오염이 생기면 즉시 격리·청소 후 제조사 지침에 따라 소독합니다."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "CO₂ 인큐베이터 선택·관리 가이드: 용량·CO₂ 제어·습도·청소까지",
+  "description": "CO₂ 인큐베이터를 고를 때 확인할 용량·챔버 재질·CO₂ 센서(적외선·열전도)·온도·습도 제어·HEPA 필터와 설치 후 교정, 오염 예방·청소 주기·도입 체크리스트를 정리합니다.",
+  "inLanguage": "ko-KR",
+  "datePublished": "2026-12-30",
+  "dateModified": "2026-12-30",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://labproud-shop.vercel.app/guide/co2-incubator-guide.html"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "랩프라우드",
+    "url": "https://labproud-shop.vercel.app/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "랩프라우드",
+    "url": "https://labproud-shop.vercel.app/"
+  },
+  "image": "https://labproud-shop.vercel.app/og-image.png",
+  "articleSection": "장비 관리 가이드"
+}
+</script>
+</head>
+<body>
+<header class="gh">
+  <div class="wrap gh-in">
+    <a class="gh-brand" href="/"><span class="gh-mark" aria-hidden="true">LP</span><span>랩프라우드</span></a>
+    <nav class="gh-nav" aria-label="사이트 메뉴">
+      <a href="/">홈</a>
+      <a href="/guide/" aria-current="page">가이드</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="crumbs" aria-label="현재 위치">
+    <ol>
+      <li><a href="/">홈</a></li>
+      <li><a href="/guide/">가이드</a></li>
+      <li aria-current="page">CO₂ 인큐베이터 선택·관리 가이드</li>
+    </ol>
+  </nav>
+
+  <article>
+    <header class="hero">
+      <p class="kicker">장비 관리 가이드</p>
+      <h1>CO₂ 인큐베이터 선택·관리 가이드: 용량·CO₂ 제어·습도·청소까지</h1>
+      <p class="lead">CO₂ 인큐베이터는 <strong>온도·CO₂ 농도·습도</strong>를 일정하게 유지해 세포를 배양하는 장비입니다. 선택 기준과 설치 후 점검·오염 관리 방법을 정리했습니다.</p>
+      <p class="meta">최종 점검 2026-12-30 · 읽는 시간 약 7분 · <a href="/guide/">가이드 전체 보기</a></p>
+    </header>
+
+    <section class="summary" aria-labelledby="sumTitle">
+      <h2 id="sumTitle">핵심 요약</h2>
+      <ul>
+      <li>용량은 <strong>배양 용기와 동시 사용 인원</strong>을 기준으로 고르고, 문을 열 때 온도·CO₂가 빨리 회복되는지도 확인합니다.</li>
+      <li>CO₂ 센서는 <strong>적외선(IR) 방식과 열전도(TC) 방식</strong>이 있으며 선택성·유지보수·수명이 다릅니다.</li>
+      <li>설치 후에는 <strong>외부 계측기로 온도·CO₂ 농도를 확인</strong>하고, 수분팬·HEPA 필터·도어 씰·알람을 정기 점검합니다.</li>
+      <li>오염을 줄이려면 <strong>습도 관리·청소 주기</strong>와 무균 조작 습관을 함께 갖춰야 합니다.</li>
+      </ul>
+    </section>
+
+
+<section>
+  <h2><span class="sec-num">01</span>고를 때 먼저 볼 것 — 용량·챔버·선반</h2>
+  <p>CO₂ 인큐베이터는 37℃ 부근에서 CO₂ 농도를 5% 안팎으로 유지해, 배지의 중탄산염 완충계가 세포에 맞는 pH를 유지하도록 돕는 장비입니다. 용도가 정해져 있으니 <strong>배양 용기와 인원</strong>부터 정하고 장비를 고릅니다.</p>
+  <div class="tbl-wrap">
+    <table>
+      <caption>CO₂ 인큐베이터 선택 항목 — 상세 사양은 제조사 자료 확인</caption>
+      <thead><tr><th>항목</th><th>확인할 점</th></tr></thead>
+      <tbody>
+        <tr><td>용량</td><td>사용할 플라스크·플레이트·T-플라스크 수와 인원을 기준으로 여유 있게. 공용 장비는 문 여닫는 빈도도 고려</td></tr>
+        <tr><td>챔버 재질</td><td>스테인리스(304 등) 또는 구리 합금 내벽. 모서리가 둥글어 청소가 쉬운 구조인지</td></tr>
+        <tr><td>선반</td><td>높이 조절·개수, 구멍 뚜껑형(기류 순환) 여부, 부식 상태</td></tr>
+        <tr><td>도어</td><td>외도어 + 내부 유리도어 구조, 도어 프레임 열선(결로 방지) 여부</td></tr>
+        <tr><td>가습</td><td>수분팬(증류수) 방식인지 항습 제어 방식인지</td></tr>
+        <tr><td>가스 연결</td><td>CO₂ 실린더·레귤레이터·배관 연결과 누설 점검 계획</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section>
+  <h2><span class="sec-num">02</span>CO₂ 농도 제어 — 적외선(IR) 센서와 열전도(TC) 센서</h2>
+  <div class="tbl-wrap">
+    <table>
+      <caption>CO₂ 센서 방식 비교 — 장비 사양표의 센서 표기를 확인</caption>
+      <thead><tr><th>구분</th><th>적외선(IR) 센서</th><th>열전도(TC) 센서</th></tr></thead>
+      <tbody>
+        <tr><td>원리</td><td>CO₂ 분자가 흡수하는 적외선 파장의 흡수량 측정</td><td>공기와 CO₂의 열전도 차이 측정</td></tr>
+        <tr><td>특징</td><td>CO₂ 선택성이 높고 온도·습도 영향이 상대적으로 적음</td><td>구조가 단순하고 응답이 빠르나 온도·습도·압력의 영향 가능</td></tr>
+        <tr><td>유지보수</td><td>주기적 교정·센서 수명 관리</td><td>주기적 교정·센서 교체가 필요할 수 있음</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>어느 방식이든 <strong>표시값이 실제 농도와 같은지</strong>가 중요합니다. 설치 후와 정기 점검 때 외부 CO₂ 측정기로 확인하고, 표시값과 차이가 크면 교정 절차를 따릅니다.</p>
+</section>
+
+<section>
+  <h2><span class="sec-num">03</span>온도·습도·기류</h2>
+  <ul>
+    <li><strong>온도</strong> — 보통 37℃로 설정합니다. 직접 가열(에어 재킷) 방식은 회복이 빠르고, 워터 재킷 방식은 온도 안정성이 높은 대신 무겁습니다.</li>
+    <li><strong>습도</strong> — 수분팬에 증류수를 채워 챔버 안을 가습합니다. 습도가 너무 낮으면 배지가 증발해 삼투압이 변하고, 너무 높거나 결로가 생기면 곰팡이·오염 위험이 커집니다.</li>
+    <li><strong>기류</strong> — 선반이 바람을 막으면 위치마다 온도·CO₂가 달라질 수 있습니다. 배지를 선반 앞쪽에 너무 빽빽하게 두지 않습니다.</li>
+  </ul>
+  <div class="callout">
+    <strong>수분팬에는 증류수를</strong>
+    <p>수돗물은 미네랄 침전으로 챔버를 더럽히고 오염원이 될 수 있습니다. 증류수(또는 정제수)를 사용하고, 수위를 규칙적으로 확인해 마르지 않게 합니다.</p>
+  </div>
+</section>
+
+<section>
+  <h2><span class="sec-num">04</span>설치 후 교정과 정기 점검</h2>
+  <ol>
+    <li>설치 위치 — 직사광선·환기구·진동·문 옆을 피하고 수평을 맞춥니다. 전용 전원과 CO₂ 실린더 고정·누설 점검을 먼저 합니다.</li>
+    <li>안정화 — 수분팬에 증류수를 채우고 문을 닫아 온도·CO₂가 설정값에 도달할 때까지 기다립니다.</li>
+    <li>확인 — 교정된 온도계와 외부 CO₂ 측정기로 선반 여러 위치의 값을 확인하고, 표시값과 비교합니다.</li>
+    <li>알람 설정 — 상·하한 온도와 CO₂ 농도, 도어 열림 시간 알람을 업무에 맞게 설정합니다.</li>
+  </ol>
+  <div class="tbl-wrap">
+    <table>
+      <caption>점검 주기 예시 — 기관 규정·제조사 지침에 맞게 조정</caption>
+      <thead><tr><th>주기</th><th>점검 항목</th></tr></thead>
+      <tbody>
+        <tr><td>사용 전·매일</td><td>표시 온도·CO₂ 농도, 수분팬 수위, 도어 씰 밀착, 알람 상태</td></tr>
+        <tr><td>주간</td><td>챔버 내부 오염·결로, 선반·벽면 오염, 도어 닫힘 상태</td></tr>
+        <tr><td>월간</td><td>외부 계측기로 온도·CO₂ 비교, HEPA 필터 상태, 가습부 청소</td></tr>
+        <tr><td>분기·연간</td><td>제조사 권장 교정·부품 점검, 필터 교체, 센서 상태 확인</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section>
+  <h2><span class="sec-num">05</span>오염 예방과 청소</h2>
+  <p>오염은 배지·도구·손에서 들어오므로 <strong>무균 조작</strong>이 먼저입니다. 장갑·소매를 정리하고, 문을 여는 시간을 짧게 하며, 배지를 쏟으면 바로 닦습니다.</p>
+  <ul>
+    <li><strong>청소</strong> — 챔버는 제조사가 허용하는 세척제와 70% 에탄올 등으로 닦은 뒤 마른 천으로 닦습니다. 세제 잔류는 세포에 영향을 줄 수 있으니 물기 있는 천으로 충분히 닦아 냅니다.</li>
+    <li><strong>주의할 세척제</strong> — 염소계·강산·연마제는 스테인리스 부식과 내부 부품 손상 위험이 있습니다. 사용 전 제조사 지침을 확인합니다. UV 램프를 켤 때는 사람이 챔버를 열지 않도록 합니다.</li>
+    <li><strong>오염 징후</strong> — 배지가 탁해지거나 냄새가 나거나, 같은 배양에서 오염이 반복되면 해당 용기를 격리하고 챔버를 청소·소독합니다. 필요하면 내부 부품·필터도 점검합니다.</li>
+    <li><strong>배지 색 변화</strong> — 페놀레드가 든 배지가 노랗게 변하면 산성화(세포 대사물 축적·오염)를, 보라·진한 분홍으로 변하면 CO₂ 부족으로 알칼리화된 경우를 의심합니다. CO₂ 농도·공급과 오염 여부를 확인합니다.</li>
+  </ul>
+</section>
+
+<section>
+  <h2><span class="sec-num">06</span>도입 전 점검 체크리스트</h2>
+  <ul class="checklist">
+    <li><strong>용량·선반</strong> — 사용할 배양 용기와 인원에 맞는가, 선반 높이·개수가 충분한가</li>
+    <li><strong>CO₂ 센서</strong> — 적외선(IR)인지 열전도(TC)인지 확인하고 교정·센서 교체 주기를 파악했는가</li>
+    <li><strong>가습</strong> — 수분팬·항습 방식과 증류수 공급 계획이 있는가</li>
+    <li><strong>도어·씰</strong> — 도어 씰과 도어 프레임 열선이 정상인가</li>
+    <li><strong>알람</strong> — 온도·CO₂ 알람과 원격 알람 필요 여부를 정했는가</li>
+    <li><strong>설치</strong> — 수평·전원·환기·CO₂ 실린더 고정과 누설 점검을 확인했는가</li>
+    <li><strong>청소·소독</strong> — 허용 세척제와 청소 주기를 정하고 담당을 정했는가</li>
+    <li><strong>기록</strong> — 온도·CO₂ 일지, 교정·청소 기록을 남기는가</li>
+  </ul>
+</section>
+
+
+    <section class="faq" aria-labelledby="faqTitle">
+      <h2 id="faqTitle">자주 묻는 질문</h2>
+    <details>
+      <summary>CO₂ 센서는 적외선(IR)과 열전도(TC) 중 어떤 게 좋나요?</summary>
+      <div class="ans"><p>적외선(IR)은 CO₂ 선택성이 높고 온도·습도 영향을 덜 받는 편이며, 열전도(TC)는 구조가 단순하고 가격이 낮은 대신 주기적 교정과 센서 교체가 필요할 수 있습니다. 어느 방식이든 설치 후 외부 측정기로 실제 농도를 확인하는 것이 중요합니다.</p></div>
+    </details>
+    <details>
+      <summary>CO₂ 인큐베이터 문을 자주 열면 어떻게 되나요?</summary>
+      <div class="ans"><p>문을 열면 온도가 떨어지고 CO₂가 빠져나가 배지 pH가 흔들립니다. 필요한 용기만 빠르게 꺼내고, 한 번에 여러 용기를 꺼내는 일정(예: 같은 시간대 일괄 처리)을 정하면 회복 부담을 줄일 수 있습니다.</p></div>
+    </details>
+    <details>
+      <summary>수분팬에는 어떤 물을 넣어야 하나요?</summary>
+      <div class="ans"><p>증류수 또는 정제수를 사용합니다. 수돗물은 미네랄 침전으로 챔버를 더럽히고 오염원이 될 수 있습니다. 수위가 마르지 않게 규칙적으로 채우고, 팬은 정기적으로 세척합니다.</p></div>
+    </details>
+    <details>
+      <summary>배지 색이 분홍색에서 노란색으로 변하면 무엇을 의심하나요?</summary>
+      <div class="ans"><p>페놀레드를 넣은 배지가 노랗게 변하면 대체로 산성화(세포 대사물 축적이나 오염)를, 보라·진한 분홍으로 변하면 CO₂ 농도가 낮아 알칼리화된 경우를 의심합니다. 배지 교체와 CO₂ 농도·오염 여부를 함께 확인하세요.</p></div>
+    </details>
+    <details>
+      <summary>CO₂ 인큐베이터는 얼마나 자주 청소해야 하나요?</summary>
+      <div class="ans"><p>사용 빈도와 오염 발생에 따라 다르지만, 매일 표시값·수분팬을 확인하고 주간·월간 단위로 내부를 청소하는 주기를 정해 두는 것이 좋습니다. 오염이 생기면 즉시 격리·청소 후 제조사 지침에 따라 소독합니다.</p></div>
+    </details>
+    </section>
+
+    <section class="cta" aria-labelledby="ctaTitle">
+      <div>
+        <p class="cta-kicker">랩프라우드 바로 쓰기</p>
+        <h2 id="ctaTitle">실험실 소모품 규격과 견적을 확인해 보세요</h2>
+        <p>랩프라우드는 42개 브랜드 1,000여 품목의 실험·연구 소모품과 장비를 규격·사양 기준으로 정리한 견적 카탈로그입니다. 품목명과 규격을 검색해 견적함에 담고 기관·대량 구매 견적을 문의할 수 있어요. 화면에는 금액을 표시하지 않습니다.</p>
+      </div>
+      <a class="btn" href="/">랩프라우드 카탈로그 열기 →</a>
+    </section>
+
+    <section class="related" aria-labelledby="relTitle">
+      <h2 id="relTitle">함께 보면 좋은 가이드</h2>
+      <ul class="cards">
+      <li><a href="/guide/sterile-filter-syringe-guide.html"><b>주사기 필터·멸균 여과 가이드</b><span>0.22·0.45µm 기공의 차이부터 PES·CA·PVDF·나일론·PTFE 멤브레인 선택, 지름·홀드업·압력·프리필터까지 여과의 기본을 정리했습니다.</span></a></li>
+      <li><a href="/guide/lab-gloves-material-guide.html"><b>실험실 장갑 재질 가이드</b><span>라텍스·니트릴·네오프렌·부틸·PVC·적층 필름의 강점과 한계, 침투 시간 읽는 법, 등급 표기와 착용·보관법을 정리했습니다.</span></a></li>
+      <li><a href="/guide/ph-meter-calibration-guide.html"><b>pH 미터 교정·전극 관리 가이드</b><span>완충액 교정 순서와 온도 보상, 유리 전극 세척·보관, 기울기·드리프트 증상별 점검을 정리했습니다.</span></a></li>
+      </ul>
+    </section>
+
+<section class="tools" aria-labelledby="toolsTitle">
+  <h2 id="toolsTitle">함께 쓰면 좋은 도구</h2>
+  <p class="tools-sub">랩프라우드와 함께 쓰면 좋은 공개 사이트입니다. 외부 사이트는 새 창에서 열립니다.</p>
+  <ul class="tool-grid">
+    <li><a href="https://labused-kr.vercel.app/" target="_blank" rel="noopener"><strong>랩리유즈</strong><span>연구장비 중고 매물·매입 요청·온비드 공공 공매를 찾는 B2B 중고장터</span></a></li>
+    <li><a href="https://biojob-kr.vercel.app/" target="_blank" rel="noopener"><strong>바이오잡</strong><span>알리오·고용24 공공 바이오·연구직 채용공고 685건 채용 허브</span></a></li>
+    <li><a href="https://biohub-three.vercel.app/" target="_blank" rel="noopener"><strong>바이오허브</strong><span>생명과학 동향·실험Q&amp;A·Bio물품 20,000개를 모은 생명과학 포털</span></a></li>
+    <li><a href="https://biohub-three.vercel.app/calc.html" target="_blank" rel="noopener"><strong>실험실 계산기 5종</strong><span>희석·몰농도·RPM↔RCF·PCR 마스터믹스·OD260 무료 계산기</span></a></li>
+  </ul>
+</section>
+
+    <footer class="note" role="contentinfo">
+      <p><strong>참고 안내</strong> — 랩프라우드에 표시된 브랜드·품목·규격은 참고 정보이며, 실제 공급 가능 여부·규격·납기·견적은 문의 후 안내됩니다. 이 가이드는 일반 정보 제공 목적의 참고 콘텐츠로, 특정 제품의 성능이나 실험 결과를 보장하지 않습니다.</p>
+      <p>이 페이지는 검색 유입을 위해 정리한 랩프라우드의 공개 가이드입니다. 방문 통계에는 쿠키를 사용하지 않는 Vercel Web Analytics를 사용하며, Google AdSense 광고 표시를 위해 제3자 쿠키가 사용될 수 있습니다. 입력값 등 개인정보를 수집하지 않습니다.</p>
+      <p class="back"><a href="/guide/">← 가이드 모음</a> <a href="/">랩프라우드 홈으로 →</a></p>
+    </footer>
+  </article>
+</main>
+</body>
+</html>
