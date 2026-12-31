@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F4F7FB" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#08111C" media="(prefers-color-scheme: dark)">
+<title>오토클레이브 사용·관리 가이드 | 멸균 조건·적재·일상 점검 총정리</title>
+<meta name="description" content="오토클레이브(고압증기멸균기)의 멸균 원리와 온도·압력·시간 조건, 적재와 포장 방법, Bowie-Dick 시험·진공 확인·도어 씰·배수 필터 점검, 화학 지시약과 흔한 문제 대응을 정리합니다.">
+<meta name="keywords" content="오토클레이브(고압증기멸균기) 사용·관리 가이드: 멸균 조건부터 적재·일상 점검까지, 장비 관리 가이드, 피펫팁, 원심분리 튜브, 실험실 장갑, 주사기 필터, 유리기구 세척, 실험실 소모품 재고, pH 미터, CO2 인큐베이터, 마이크로피펫 교정, 오토클레이브, 세포배양 플라스크, PCR 튜브, 랩프라우드">
+<meta name="author" content="랩프라우드">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="google-site-verification" content="Jb3v6Ms37-rl0pfiyZFiq8zWE1jOR-OjkKrclGq-mjI" />
+<meta name="naver-site-verification" content="ca8b4aca4f77bf0e0f9085d5c4beb4c4aded3258" />
+<!-- Google AdSense -->
+<meta name="google-adsense-account" content="ca-pub-8579220439104541">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8579220439104541" crossorigin="anonymous"></script>
+<link rel="canonical" href="https://labproud-kr.vercel.app/guide/autoclave-sterilization-guide.html">
+<link rel="alternate" type="application/rss+xml" title="랩프라우드 · 실험실 소모품·장비 가이드 RSS" href="https://labproud-kr.vercel.app/rss.xml" />
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<meta name="apple-mobile-web-app-title" content="랩프라우드">
+<!-- Open Graph -->
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="랩프라우드 labproud">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="오토클레이브 사용·관리 가이드 | 멸균 조건·적재·일상 점검 총정리">
+<meta property="og:description" content="오토클레이브(고압증기멸균기)의 멸균 원리와 온도·압력·시간 조건, 적재와 포장 방법, Bowie-Dick 시험·진공 확인·도어 씰·배수 필터 점검, 화학 지시약과 흔한 문제 대응을 정리합니다.">
+<meta property="og:url" content="https://labproud-kr.vercel.app/guide/autoclave-sterilization-guide.html">
+<meta property="og:image" content="https://labproud-kr.vercel.app/img/hero-autoclave.jpg">
+<meta property="og:image:alt" content="랩프라우드">
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="오토클레이브 사용·관리 가이드 | 멸균 조건·적재·일상 점검 총정리">
+<meta name="twitter:description" content="오토클레이브(고압증기멸균기)의 멸균 원리와 온도·압력·시간 조건, 적재와 포장 방법, Bowie-Dick 시험·진공 확인·도어 씰·배수 필터 점검, 화학 지시약과 흔한 문제 대응을 정리합니다.">
+<meta name="twitter:image" content="https://labproud-kr.vercel.app/img/hero-autoclave.jpg">
+<!-- 웹폰트 (실패해도 시스템 폰트로 그대로 표시) -->
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="guide.css">
+<script defer src="/_vercel/insights/script.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "홈",
+      "item": "https://labproud-kr.vercel.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "가이드",
+      "item": "https://labproud-kr.vercel.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "오토클레이브(고압증기멸균기) 사용·관리 가이드",
+      "item": "https://labproud-kr.vercel.app/guide/autoclave-sterilization-guide.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "121℃와 134℃ 중 어떤 조건을 쓰면 되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "열에 민감한 액체·플라스틱·필터는 121℃ 15~30분 내외가 일반적이고, 포장된 금속·유리 기구는 134℃ 3~4분 내외로 짧게 돌리기도 합니다. 다만 포장재·장비 제조사 허용 조건과 기관 SOP가 우선이므로 SOP가 정한 조건을 따르세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "액체 배지는 어떻게 멸균하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "용기 부피의 일부만 채우고 마개를 느슨하게 하거나 통기 마개를 쓴 뒤, 느린 배기·액체 모드로 121℃에서 멸균합니다. 사이클 후 충분히 식힌 다음 마개를 조이고, 끓어 넘침과 급격한 감압으로 용기가 깨지지 않게 합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "알루미늄 호일로 감싸면 안 되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "호일은 증기를 막아 멸균이 되지 않을 수 있어 멸균 포장재로는 쓰지 않습니다. 일부 기관은 건열 멸균이나 특정 용도의 덮개로 호일을 쓰지만, 고압증기멸균에서는 증기 투과가 가능한 멸균 백·포장지를 사용하세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Bowie-Dick 시험은 언제 하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "진공형 오토클레이브에서 공기 제거 성능을 확인하는 시험으로, 보통 매일 첫 사이클 전(또는 기관 SOP가 정한 주기)에 실시하고 결과를 기록합니다. 변색이 균일하지 않으면 적재·누설·진공 시스템을 점검합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "오토클레이브에 수돗물을 넣어도 되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "장비 매뉴얼에 따라 다릅니다. 증류수·정제수를 권장하는 장비가 많고, 수돗물은 물때·부식·배수 필터 막힘의 원인이 될 수 있습니다. 허용 여부와 세척 주기를 매뉴얼에서 확인하세요."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "오토클레이브(고압증기멸균기) 사용·관리 가이드: 멸균 조건부터 적재·일상 점검까지",
+  "description": "오토클레이브(고압증기멸균기)의 멸균 원리와 온도·압력·시간 조건, 적재와 포장 방법, Bowie-Dick 시험·진공 확인·도어 씰·배수 필터 점검, 화학 지시약과 흔한 문제 대응을 정리합니다.",
+  "inLanguage": "ko-KR",
+  "datePublished": "2026-12-31",
+  "dateModified": "2026-12-31",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://labproud-kr.vercel.app/guide/autoclave-sterilization-guide.html"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "랩프라우드",
+    "url": "https://labproud-kr.vercel.app/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "랩프라우드",
+    "url": "https://labproud-kr.vercel.app/"
+  },
+  "image": "https://labproud-kr.vercel.app/og-image.png",
+  "articleSection": "장비 관리 가이드"
+}
+</script>
+</head>
+<body>
+<header class="gh">
+  <div class="wrap gh-in">
+    <a class="gh-brand" href="../"><span class="gh-mark" aria-hidden="true">LP</span><span>랩프라우드</span></a>
+    <nav class="gh-nav" aria-label="사이트 메뉴">
+      <a href="../">홈</a>
+      <a href="./" aria-current="page">가이드</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="crumbs" aria-label="현재 위치">
+    <ol>
+      <li><a href="../">홈</a></li>
+      <li><a href="./">가이드</a></li>
+      <li aria-current="page">오토클레이브(고압증기멸균기) 사용·관리 가이드</li>
+    </ol>
+  </nav>
+
+  <article>
+    <header class="hero">
+      <p class="kicker">장비 관리 가이드</p>
+      <h1>오토클레이브(고압증기멸균기) 사용·관리 가이드: 멸균 조건부터 적재·일상 점검까지</h1>
+      <p class="lead">고압증기멸균은 <strong>포화증기·온도·압력·시간</strong>이 함께 맞아야 효과가 있습니다. 멸균 조건과 적재 방법, 일상 점검·기록까지 정리했습니다.</p>
+      <p class="meta">최종 점검 2026-12-31 · 읽는 시간 약 7분 · <a href="./">가이드 전체 보기</a></p>
+    </header>
+
+    <section class="summary" aria-labelledby="sumTitle">
+      <h2 id="sumTitle">핵심 요약</h2>
+      <ul>
+      <li>멸균 조건은 <strong>온도·압력·시간</strong>을 함께 보고, 장비·포장재 제조사와 기관 SOP가 제시한 조건을 우선합니다(예: 121℃ 15분 내외, 134℃ 3~4분 내외).</li>
+      <li>적재는 <strong>챔버를 꽉 채우지 말고 증기가 통하도록</strong> 세우며, 포장끼리 겹치거나 챔버 벽에 붙이지 않습니다.</li>
+      <li>진공형은 <strong>Bowie-Dick 시험·공기 제거 확인</strong>을, 모든 장비는 <strong>온도·압력·시간 기록</strong>과 <strong>화학 지시약</strong>으로 멸균을 확인합니다.</li>
+      <li>도어 씰·배수 필터·챔버 청소·물때 제거를 정기적으로 하고, 진공 누설 시험 결과를 남깁니다.</li>
+      </ul>
+    </section>
+
+
+<section>
+  <h2><span class="sec-num">01</span>고압증기멸균은 왜 효과가 있을까</h2>
+  <p>오토클레이브는 밀폐된 챔버에 포화증기를 넣어 압력과 온도를 올리는 장비입니다. 고온의 증기가 미생물에 닿으면 단백질이 변성되고, <strong>응결하면서 방출하는 잠열</strong>이 열을 빠르게 전달해 건열보다 짧은 시간에 멸균이 이뤄집니다.</p>
+  <p>핵심은 <strong>챔버 안의 공기를 얼마나 잘 빼내느냐</strong>입니다. 공기가 남아 있으면 부분압 때문에 같은 온도에서 증기의 온도가 낮아지고, 공기 주머니 안의 물건에는 증기가 닿지 않아 멸균이 실패할 수 있습니다. 그래서 진공형 오토클레이브는 멸균 전에 진공을 걸어 공기를 빼고, 하향 배기형은 증기가 아래로 밀어내는 방식으로 공기를 뺍니다.</p>
+  <div class="tbl-wrap">
+    <table>
+      <caption>멸균에 필요한 네 가지 — 하나라도 부족하면 멸균 실패로 이어집니다</caption>
+      <thead><tr><th>요소</th><th>무엇을 확인하나</th></tr></thead>
+      <tbody>
+        <tr><td>증기(포화도)</td><td>챔버 안에 공기가 적게 남았는지, 과열증기가 아닌 포화증기인지</td></tr>
+        <tr><td>온도</td><td>표시 온도와 실제 챔버 온도가 기준에 들어오는지</td></tr>
+        <tr><td>압력</td><td>온도에 상응하는 압력이 유지되는지, 누설이 없는지</td></tr>
+        <tr><td>시간</td><td>멸균 유지 시간이 제조사·SOP 기준을 채우는지</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section>
+  <h2><span class="sec-num">02</span>멸균 조건 — 온도·압력·시간</h2>
+  <p>가장 널리 쓰는 조건은 <strong>121℃·약 1기압(게이지)·15분 내외</strong>와 <strong>134℃·약 2기압·3~4분 내외</strong>입니다. 134℃는 사이클이 짧아 빠르지만, 열에 민감한 액체·일부 플라스틱·폴리머 필터에는 121℃가 적합한 경우가 많습니다. 아래 값은 일반적인 예시이며, <strong>실제 설정은 장비 매뉴얼과 기관 SOP, 포장재 제조사 지침을 우선</strong>하세요.</p>
+  <div class="tbl-wrap">
+    <table>
+      <caption>대표 멸균 조건 예시 — 장비·포장재·기관 SOP 우선</caption>
+      <thead><tr><th>구분</th><th>온도</th><th>압력(게이지)</th><th>유지 시간 예시</th><th>주로 쓰는 대상</th></tr></thead>
+      <tbody>
+        <tr><td>일반(중력/하향 배기)</td><td>121℃</td><td>약 1.0~1.1 kgf/cm²</td><td>15~30분</td><td>유리·금속 기구, 내열 플라스틱, 액체</td></tr>
+        <tr><td>진공형·다공성</td><td>121~134℃</td><td>1.0~2.0 kgf/cm²</td><td>15~30분 / 3~4분</td><td>포장된 기구, 필터, 팁·튜브 등</td></tr>
+        <tr><td>액체(배지)</td><td>121℃</td><td>약 1.0~1.1 kgf/cm²</td><td>15~20분 내외</td><td>배지·완충액(느린 배기·액체 모드)</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="tbl-note">멸균 시간은 보통 '승온 후 유지 시간'이며, 전체 사이클(가열·멸균·배기·건조)은 더 깁니다. 제조사 표기를 확인하세요.</p>
+  <div class="callout">
+    <strong>사이클 표시를 그대로 믿기 전에</strong>
+    <p>오토클레이브 자체 표시는 챔버 온도·압력 기준입니다. 포장재 제조사가 제시한 조건과 기관 SOP가 다르면 SOP를 따르고, 장비 제조사가 허용하지 않는 조합은 쓰지 않습니다.</p>
+  </div>
+</section>
+
+<section>
+  <h2><span class="sec-num">03</span>적재와 포장 — 증기가 닿게</h2>
+  <ul>
+    <li><strong>과적 금지</strong> — 챔버 용량의 일부(일반적으로 2/3 안팎)만 적재하고, 포장끼리 겹치지 않게 세웁니다. 빽빽하게 쌓으면 증기가 통로를 못 찾아 부분 멸균이 됩니다.</li>
+    <li><strong>세워서 적재</strong> — 트레이·용기는 눕히지 말고 세워 증기가 안쪽까지 들어가게 합니다. 챔버 벽·도어에 닿지 않게 합니다.</li>
+    <li><strong>멸균 포장재</strong> — 멸균 백·포장지는 증기가 통할 수 있는 재질이어야 합니다. 알루미늄 호일·비닐·밀봉 캡처럼 증기를 막는 포장은 금지입니다.</li>
+    <li><strong>액체</strong> — 배지·용액은 용기 부피의 일부만 채우고(끓어 넘침 방지), 느린 배기·액체 모드를 씁니다. 멸균 후에는 충분히 식힌 뒤 마개를 조입니다.</li>
+    <li><strong>건조</strong> — 사이클이 끝나면 건조 시간을 충분히 두고, 뜨거운 상태로 꺼내면 포장 내부에 결로가 생겨 오염 위험이 커집니다.</li>
+  </ul>
+  <div class="callout warn">
+    <strong>이런 재질은 오토클레이브에 넣지 마세요</strong>
+    <p>내열 온도를 넘는 플라스틱(예: PS·PE 일부), 종이·천이 아닌 밀봉 호일·비닐, 증기를 막는 밀폐 용기, 세척하지 않은 염류·부식성 잔류물은 손상·오염·폭발 위험이 있습니다. 품목별로 내열 온도와 제조사 지침을 먼저 확인하세요.</p>
+  </div>
+</section>
+
+<section>
+  <h2><span class="sec-num">04</span>일상 점검과 검증</h2>
+  <p>멸균은 보이지 않기 때문에 <strong>기록과 지시약</strong>으로 확인합니다. 장비별 점검 항목과 주기는 기관 SOP·제조사 매뉴얼을 기준으로 정하고, 아래는 일반적인 항목입니다.</p>
+  <div class="tbl-wrap">
+    <table>
+      <caption>일상·주기 점검 항목 예시 — 주기는 기관 SOP·제조사 지침 우선</caption>
+      <thead><tr><th>주기(예)</th><th>점검 항목</th><th>확인 방법</th></tr></thead>
+      <tbody>
+        <tr><td>매 사용 전</td><td>도어 씰·챔버 내부 이물·배수 필터·물 수위</td><td>육안 확인, 씰 손상 시 교체</td></tr>
+        <tr><td>매일</td><td>Bowie-Dick 시험(진공형), 진공 누설 시험</td><td>시험지 변색 균일도·누설 기준 확인 후 기록</td></tr>
+        <tr><td>매 사이클</td><td>화학 지시약(포장 내부·외부), 온도·압력·시간 기록</td><td>지시약 기준색 도달 여부와 사이클 로그 저장</td></tr>
+        <tr><td>주간~월간</td><td>도어 씰 청소·상태, 챔버·트레이 청소, 물때 제거</td><td>세척제·제거제는 제조사 허용 제품 사용</td></tr>
+        <tr><td>정기(연 1회 등)</td><td>온도·압력 센서 검교정, 안전밸브 점검</td><td>제조사·검교정 업체 의뢰, 성적서 보관</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul>
+    <li><strong>Bowie-Dick 시험</strong> — 진공형 오토클레이브에서 공기 제거 성능을 확인하는 시험입니다. 시험지가 균일하게 변색되면 공기 제거가 잘 된 것이고, 얼룩·미변색 부위가 있으면 공기 주머니나 누설을 의심합니다.</li>
+    <li><strong>진공 누설 시험</strong> — 진공을 건 뒤 일정 시간 동안 압력 상승이 허용 범위 안에 있는지 보는 시험입니다. 누설이 있으면 공기 제거가 나빠지고 멸균이 불균일해집니다.</li>
+    <li><strong>물의 종류</strong> — 증류수·정제수를 쓰는지, 수돗물 사용이 허용되는 장비인지 매뉴얼로 확인합니다. 미네랄이 많으면 챔버·히터에 물때가 끼고 배수 필터가 막힙니다.</li>
+    <li><strong>기록</strong> — 사이클 번호, 온도·압력·시간, 시험 결과, 지시약 로트, 담당자를 남깁니다. 문제가 생겼을 때 원인을 추적할 수 있습니다.</li>
+  </ul>
+</section>
+
+<section>
+  <h2><span class="sec-num">05</span>흔한 문제와 대응</h2>
+  <div class="tbl-wrap">
+    <table>
+      <caption>오토클레이브 사용 중 흔한 증상과 조치</caption>
+      <thead><tr><th>증상</th><th>가능한 원인</th><th>조치</th></tr></thead>
+      <tbody>
+        <tr><td>포장이 젖어 나온다</td><td>과적, 건조 시간 부족, 배수 필터 막힘, 도어 씰 손상</td><td>적재량 줄이기, 건조 시간 늘리기, 필터·씰 점검</td></tr>
+        <tr><td>지시약이 기준색에 못 미친다</td><td>공기 제거 불량, 과적, 멸균 조건 미달</td><td>Bowie-Dick·누설 시험, 적재 방법·조건 재확인</td></tr>
+        <tr><td>사이클 중단·오류</td><td>도어 잠금 이상, 압력·온도 센서 이상, 배수 불량</td><td>오류 코드 확인, 전원·도어·배수 점검, 필요 시 서비스</td></tr>
+        <tr><td>문이 열리지 않는다</td><td>챔버 압력 미해제, 도어 씰 흡착</td><td>압력 0 확인 후 조작, 무리하게 열지 말고 매뉴얼 따르기</td></tr>
+        <tr><td>챔버에 물때·변색</td><td>수돗물 사용, 잔류물, 부식성 물질</td><td>제조사 허용 세척제로 세척, 물 종류 확인</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="callout">
+    <strong>지시약과 포장재도 함께 골라야</strong>
+    <p>오토클레이브 테이프·화학 지시약·멸균 백은 멸균 조건(121℃·134℃)과 사이클 유형에 맞는 제품을 고릅니다. 지시약의 변색 기준은 제조사 색견본표(로트별)와 함께 보관하면 판독 착오를 줄일 수 있습니다.</p>
+  </div>
+</section>
+
+<section>
+  <h2><span class="sec-num">06</span>도입·운영 체크리스트</h2>
+  <ul class="checklist">
+    <li><strong>조건</strong> — 장비 매뉴얼·기관 SOP·포장재 지침의 멸균 조건을 확인했는가</li>
+    <li><strong>적재</strong> — 과적하지 않고 세워서, 챔버 벽·도어에 닿지 않게 적재하는가</li>
+    <li><strong>포장</strong> — 증기를 막는 호일·비닐·밀폐 용기를 넣지 않는가</li>
+    <li><strong>시험</strong> — Bowie-Dick 시험과 진공 누설 시험 결과를 기록하는가</li>
+    <li><strong>지시약</strong> — 화학 지시약을 매 사이클 사용하고 판독 기준을 알고 있는가</li>
+    <li><strong>물</strong> — 증류수·정제수 사용 여부와 배수 필터 청소 주기를 지키는가</li>
+    <li><strong>씰·청소</strong> — 도어 씰 손상과 챔버 물때를 주기적으로 점검·세척하는가</li>
+    <li><strong>검교정</strong> — 온도·압력 센서 검교정과 안전밸브 점검 일정을 관리하는가</li>
+  </ul>
+</section>
+
+
+    <section class="faq" aria-labelledby="faqTitle">
+      <h2 id="faqTitle">자주 묻는 질문</h2>
+    <details>
+      <summary>121℃와 134℃ 중 어떤 조건을 쓰면 되나요?</summary>
+      <div class="ans"><p>열에 민감한 액체·플라스틱·필터는 121℃ 15~30분 내외가 일반적이고, 포장된 금속·유리 기구는 134℃ 3~4분 내외로 짧게 돌리기도 합니다. 다만 포장재·장비 제조사 허용 조건과 기관 SOP가 우선이므로 SOP가 정한 조건을 따르세요.</p></div>
+    </details>
+    <details>
+      <summary>액체 배지는 어떻게 멸균하나요?</summary>
+      <div class="ans"><p>용기 부피의 일부만 채우고 마개를 느슨하게 하거나 통기 마개를 쓴 뒤, 느린 배기·액체 모드로 121℃에서 멸균합니다. 사이클 후 충분히 식힌 다음 마개를 조이고, 끓어 넘침과 급격한 감압으로 용기가 깨지지 않게 합니다.</p></div>
+    </details>
+    <details>
+      <summary>알루미늄 호일로 감싸면 안 되나요?</summary>
+      <div class="ans"><p>호일은 증기를 막아 멸균이 되지 않을 수 있어 멸균 포장재로는 쓰지 않습니다. 일부 기관은 건열 멸균이나 특정 용도의 덮개로 호일을 쓰지만, 고압증기멸균에서는 증기 투과가 가능한 멸균 백·포장지를 사용하세요.</p></div>
+    </details>
+    <details>
+      <summary>Bowie-Dick 시험은 언제 하나요?</summary>
+      <div class="ans"><p>진공형 오토클레이브에서 공기 제거 성능을 확인하는 시험으로, 보통 매일 첫 사이클 전(또는 기관 SOP가 정한 주기)에 실시하고 결과를 기록합니다. 변색이 균일하지 않으면 적재·누설·진공 시스템을 점검합니다.</p></div>
+    </details>
+    <details>
+      <summary>오토클레이브에 수돗물을 넣어도 되나요?</summary>
+      <div class="ans"><p>장비 매뉴얼에 따라 다릅니다. 증류수·정제수를 권장하는 장비가 많고, 수돗물은 물때·부식·배수 필터 막힘의 원인이 될 수 있습니다. 허용 여부와 세척 주기를 매뉴얼에서 확인하세요.</p></div>
+    </details>
+    </section>
+
+    <section class="cta" aria-labelledby="ctaTitle">
+      <div>
+        <p class="cta-kicker">랩프라우드 바로 쓰기</p>
+        <h2 id="ctaTitle">실험실 소모품 규격과 견적을 확인해 보세요</h2>
+        <p>랩프라우드는 42개 브랜드 1,000여 품목의 실험·연구 소모품과 장비를 규격·사양 기준으로 정리한 견적 카탈로그입니다. 품목명과 규격을 검색해 견적함에 담고 기관·대량 구매 견적을 문의할 수 있어요. 화면에는 금액을 표시하지 않습니다.</p>
+      </div>
+      <a class="btn" href="../">랩프라우드 카탈로그 열기 →</a>
+    </section>
+
+    <section class="related" aria-labelledby="relTitle">
+      <h2 id="relTitle">함께 보면 좋은 가이드</h2>
+      <ul class="cards">
+      <li><a href="lab-consumables-inventory.html"><b>실험실 소모품 재고 관리 가이드</b><span>ABC 분류와 재주문점(ROP) 계산, 유효기간·로트·개봉일 관리, 보관 조건, 카탈로그 정리와 월간 점검 체크리스트를 정리했습니다.</span></a></li>
+      <li><a href="lab-glassware-cleaning.html"><b>실험실 유리기구 세척 가이드</b><span>오염 유형별 세척제 선택, 부피 측정 기구 주의점, 3단 헹굼, 건조·건열 멸균, 물막 검사, 보관·안전까지 순서대로 정리했습니다.</span></a></li>
+      <li><a href="co2-incubator-guide.html"><b>CO₂ 인큐베이터 선택·관리 가이드</b><span>용량·챔버 재질·CO₂ 센서 방식·온습도 제어·HEPA 필터까지 고르는 기준과 설치 후 교정·청소 주기를 정리했습니다.</span></a></li>
+      </ul>
+    </section>
+
+<section class="tools" aria-labelledby="toolsTitle">
+  <h2 id="toolsTitle">함께 쓰면 좋은 도구</h2>
+  <p class="tools-sub">랩프라우드와 함께 쓰면 좋은 공개 사이트입니다. 외부 사이트는 새 창에서 열립니다.</p>
+  <ul class="tool-grid">
+    <li><a href="https://labused-kr.vercel.app/" target="_blank" rel="noopener"><strong>랩리유즈</strong><span>연구장비 중고 매물·매입 요청·온비드 공공 공매를 찾는 B2B 중고장터</span></a></li>
+    <li><a href="https://biojob-kr.vercel.app/" target="_blank" rel="noopener"><strong>바이오잡</strong><span>알리오·고용24 공공 바이오·연구직 채용공고 730건 채용 허브</span></a></li>
+    <li><a href="https://biohub-kr.vercel.app/" target="_blank" rel="noopener"><strong>바이오허브</strong><span>생명과학 동향·실험Q&amp;A·Bio물품 20,000개를 모은 생명과학 포털</span></a></li>
+    <li><a href="https://biohub-kr.vercel.app/calc.html" target="_blank" rel="noopener"><strong>실험실 계산기 5종</strong><span>희석·몰농도·RPM↔RCF·PCR 마스터믹스·OD260 무료 계산기</span></a></li>
+  </ul>
+</section>
+
+    <footer class="note" role="contentinfo">
+      <p><strong>참고 안내</strong> — 랩프라우드에 표시된 브랜드·품목·규격은 참고 정보이며, 실제 공급 가능 여부·규격·납기·견적은 문의 후 안내됩니다. 이 가이드는 일반 정보 제공 목적의 참고 콘텐츠로, 특정 제품의 성능이나 실험 결과를 보장하지 않습니다.</p>
+      <p>이 페이지는 검색 유입을 위해 정리한 랩프라우드의 공개 가이드입니다. 방문 통계에는 쿠키를 사용하지 않는 Vercel Web Analytics를 사용하며, Google AdSense 광고 표시를 위해 제3자 쿠키가 사용될 수 있습니다. 입력값 등 개인정보를 수집하지 않습니다.</p>
+      <p class="back"><a href="./">← 가이드 모음</a> <a href="../">랩프라우드 홈으로 →</a></p>
+    </footer>
+  </article>
+</main>
+</body>
+</html>

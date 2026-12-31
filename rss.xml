@@ -3,9 +3,9 @@
   <channel>
     <title>랩프라우드 · 실험실 소모품·장비 가이드</title>
     <link>https://labproud-kr.vercel.app/</link>
-    <description>실험실 소모품·장비 선택과 관리에 관한 랩프라우드 가이드 9편 — 피펫팁·원심분리 튜브·장갑·주사기 필터·유리기구 세척·소모품 재고·pH 미터·CO₂ 인큐베이터·마이크로피펫</description>
+    <description>실험실 소모품·장비 선택과 관리에 관한 랩프라우드 가이드 12편 — 피펫팁·원심분리 튜브·장갑·주사기 필터·유리기구 세척·소모품 재고·pH 미터·CO₂ 인큐베이터·마이크로피펫·오토클레이브·세포배양 플라스틱·PCR</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 30 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 09:00:00 +0900</lastBuildDate>
     <atom:link href="https://labproud-kr.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <generator>LabProud static site</generator>
     <item>
@@ -78,6 +78,30 @@
       <guid isPermaLink="true">https://labproud-kr.vercel.app/guide/micropipette-calibration-guide.html</guid>
       <description>중량법으로 정확도·재현성을 확인하는 절차, 오차 계산, 씰·O링 정비와 교정 주기를 정리했습니다. 마이크로피펫의 정확도(accuracy)·재현성(precision)을 중량법으로 확인하는 절차와 오차 계산, ISO 8655 허용 오차 읽기, 씰·O링·노즐 정비와 일상 점검·교정 주기를 정리합니다.</description>
       <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+      <category>가이드</category>
+    </item>
+    <item>
+      <title>오토클레이브(고압증기멸균기) 사용·관리 가이드: 멸균 조건부터 적재·일상 점검까지</title>
+      <link>https://labproud-kr.vercel.app/guide/autoclave-sterilization-guide.html</link>
+      <guid isPermaLink="true">https://labproud-kr.vercel.app/guide/autoclave-sterilization-guide.html</guid>
+      <description>멸균 온도·압력·시간 조건, 적재·포장, Bowie-Dick·진공 시험, 일상 점검과 흔한 문제 대응을 정리했습니다. 오토클레이브(고압증기멸균기)의 멸균 원리와 온도·압력·시간 조건, 적재와 포장 방법, Bowie-Dick 시험·진공 확인·도어 씰·배수 필터 점검, 화학 지시약과 흔한 문제 대응을 정리합니다.</description>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
+      <category>가이드</category>
+    </item>
+    <item>
+      <title>세포배양 플라스크·디시·플레이트 선택 가이드: 표면처리·통기 캡·용량 한 번에 고르기</title>
+      <link>https://labproud-kr.vercel.app/guide/cell-culture-plasticware-guide.html</link>
+      <guid isPermaLink="true">https://labproud-kr.vercel.app/guide/cell-culture-plasticware-guide.html</guid>
+      <description>표면처리(TC-treated·non-treated·코팅), 통기 캡과 밀봉 캡, 표면적별 배지 부피, 재질·멸균 확인을 정리했습니다. 세포배양용 플라스크·디시·멀티웰 플레이트를 고를 때 표면처리(TC-treated), 통기 캡과 밀봉 캡, 재질(폴리스티렌·폴리프로필렌), 표면적·작업 부피, 코팅(콜라겐·폴리-L-라이신), 멸균·무균 확인을 정리합니다.</description>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
+      <category>가이드</category>
+    </item>
+    <item>
+      <title>PCR 튜브·플레이트·실링 필름 가이드: 용량·스커트·밀봉·열전달까지</title>
+      <link>https://labproud-kr.vercel.app/guide/pcr-plastics-sealing-guide.html</link>
+      <guid isPermaLink="true">https://labproud-kr.vercel.app/guide/pcr-plastics-sealing-guide.html</guid>
+      <description>장비 블록에 맞는 용량, 스커트·재질, 캡·실링 필름 밀봉, qPCR 광투과와 자동화 호환을 정리했습니다. PCR·qPCR 튜브와 96·384웰 플레이트, 스트립, 실링 필름·캡을 고를 때 용량(0.2mL·0.1mL), 스커트 유무, 벽 두께와 열전달, 광투과, 무균·RNase-free, 실링 방식과 장비 호환을 정리합니다.</description>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
       <category>가이드</category>
     </item>
   </channel>
