@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F4F7FB" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#08111C" media="(prefers-color-scheme: dark)">
+<title>실험실 초순수·정제수 장치 관리 가이드 | 수질 등급·필터 교체·저장 용기</title>
+<meta name="description" content="실험실 용수 등급(ASTM·ISO 3696 기준 1~3종), 초순수 수질 지표(저항률·TOC·미생물·엔도톡신), RO·이온교환·UV·UF 정제 기술, 카트리지 교체 주기와 저장 용기·배관 관리, 수질 점검을 정리합니다.">
+<meta name="keywords" content="실험실 초순수·정제수 장치 관리 가이드: 수질 등급부터 필터 교체·저장 용기까지, 장비 관리 가이드, 피펫팁, 원심분리 튜브, 실험실 장갑, 주사기 필터, 유리기구 세척, 실험실 소모품 재고, pH 미터, CO2 인큐베이터, 마이크로피펫 교정, 오토클레이브, 세포배양 플라스크, PCR 튜브, 크라이오바이알, 세포 동결보존, 전자저울, 초순수, 정제수, 랩프라우드">
+<meta name="author" content="랩프라우드">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="google-site-verification" content="Jb3v6Ms37-rl0pfiyZFiq8zWE1jOR-OjkKrclGq-mjI" />
+<meta name="naver-site-verification" content="ca8b4aca4f77bf0e0f9085d5c4beb4c4aded3258" />
+<!-- Google AdSense -->
+<meta name="google-adsense-account" content="ca-pub-8579220439104541">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8579220439104541" crossorigin="anonymous"></script>
+<link rel="canonical" href="https://labproud-kr.vercel.app/guide/lab-water-purification-guide.html">
+<link rel="alternate" type="application/rss+xml" title="랩프라우드 · 실험실 소모품·장비 가이드 RSS" href="https://labproud-kr.vercel.app/rss.xml" />
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<meta name="apple-mobile-web-app-title" content="랩프라우드">
+<!-- Open Graph -->
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="랩프라우드 labproud">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="실험실 초순수·정제수 장치 관리 가이드 | 수질 등급·필터 교체·저장 용기">
+<meta property="og:description" content="실험실 용수 등급(ASTM·ISO 3696 기준 1~3종), 초순수 수질 지표(저항률·TOC·미생물·엔도톡신), RO·이온교환·UV·UF 정제 기술, 카트리지 교체 주기와 저장 용기·배관 관리, 수질 점검을 정리합니다.">
+<meta property="og:url" content="https://labproud-kr.vercel.app/guide/lab-water-purification-guide.html">
+<meta property="og:image" content="https://labproud-kr.vercel.app/img/hero-autoclave.jpg">
+<meta property="og:image:alt" content="랩프라우드">
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="실험실 초순수·정제수 장치 관리 가이드 | 수질 등급·필터 교체·저장 용기">
+<meta name="twitter:description" content="실험실 용수 등급(ASTM·ISO 3696 기준 1~3종), 초순수 수질 지표(저항률·TOC·미생물·엔도톡신), RO·이온교환·UV·UF 정제 기술, 카트리지 교체 주기와 저장 용기·배관 관리, 수질 점검을 정리합니다.">
+<meta name="twitter:image" content="https://labproud-kr.vercel.app/img/hero-autoclave.jpg">
+<!-- 웹폰트 (실패해도 시스템 폰트로 그대로 표시) -->
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="guide.css">
+<script defer src="/_vercel/insights/script.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "홈",
+      "item": "https://labproud-kr.vercel.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "가이드",
+      "item": "https://labproud-kr.vercel.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "실험실 초순수·정제수 장치 관리 가이드",
+      "item": "https://labproud-kr.vercel.app/guide/lab-water-purification-guide.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "실험실 물 등급은 어떻게 나뉘나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ASTM D1193·ISO 3696 같은 기준이 있고, 보통 1종·2종·3종(또는 Type I~IV)으로 나눕니다. 세척·헹굼은 3종, 일반 시약·완충액은 2종, HPLC·분광·분자생물학은 1종·초순수, 세포배양은 엔도톡신까지 관리한 물을 씁니다. 정확한 한도는 기관 SOP를 확인하세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "초순수를 받아서 저장해 두고 써도 되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "받은 직후가 가장 깨끗하므로 가능하면 사용 직전 받아 당일 쓰는 것이 좋습니다. 저장해야 한다면 붕규산 유리나 저용출 플라스틱 용기에 뚜껑을 닫아 두고, 날짜를 적어 오래 두지 말고 정기적으로 새로 받으세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "필터·카트리지는 얼마나 자주 교체하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "제조사 권장 기간·처리량과 실제 수질·차압을 함께 보고 정합니다. 설치일·사용량·교체일을 기록하고, 저항률 하락·TOC 상승·유량 감소·램프 가동 시간 초과 같은 신호가 보이면 교체 시점입니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "저항률이 18.2 MΩ·cm가 바로 안 나오면 어떻게 하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "카트리지 소진, 사용점 정체, CO₂ 용해가 흔한 원인입니다. 먼저 일정량을 흘려보내고(flush) 사용점에서 다시 측정하고, 그래도 낮으면 이온교환·폴리싱 카트리지 교체와 CO₂ 유입 여부를 점검하세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "세포배양용 물은 무엇이 다른가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "미생물과 엔도톡신 관리가 추가됩니다. UF 모듈·UV·0.22 µm 무균 필터를 갖춘 장치로 받고, 무균 용기·클린벤치에서 다루며, 저장보다는 사용 직전 받아 쓰는 것이 안전합니다."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "실험실 초순수·정제수 장치 관리 가이드: 수질 등급부터 필터 교체·저장 용기까지",
+  "description": "실험실 용수 등급(ASTM·ISO 3696 기준 1~3종), 초순수 수질 지표(저항률·TOC·미생물·엔도톡신), RO·이온교환·UV·UF 정제 기술, 카트리지 교체 주기와 저장 용기·배관 관리, 수질 점검을 정리합니다.",
+  "inLanguage": "ko-KR",
+  "datePublished": "2027-01-01",
+  "dateModified": "2027-01-01",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://labproud-kr.vercel.app/guide/lab-water-purification-guide.html"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "랩프라우드",
+    "url": "https://labproud-kr.vercel.app/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "랩프라우드",
+    "url": "https://labproud-kr.vercel.app/"
+  },
+  "image": "https://labproud-kr.vercel.app/og-image.png",
+  "articleSection": "장비 관리 가이드"
+}
+</script>
+</head>
+<body>
+<header class="gh">
+  <div class="wrap gh-in">
+    <a class="gh-brand" href="../"><span class="gh-mark" aria-hidden="true">LP</span><span>랩프라우드</span></a>
+    <nav class="gh-nav" aria-label="사이트 메뉴">
+      <a href="../">홈</a>
+      <a href="./" aria-current="page">가이드</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="crumbs" aria-label="현재 위치">
+    <ol>
+      <li><a href="../">홈</a></li>
+      <li><a href="./">가이드</a></li>
+      <li aria-current="page">실험실 초순수·정제수 장치 관리 가이드</li>
+    </ol>
+  </nav>
+
+  <article>
+    <header class="hero">
+      <p class="kicker">장비 관리 가이드</p>
+      <h1>실험실 초순수·정제수 장치 관리 가이드: 수질 등급부터 필터 교체·저장 용기까지</h1>
+      <p class="lead">실험 결과는 <strong>물의 순도</strong>에 좌우되기도 합니다. 용도에 맞는 수질 등급과 정제 기술, 소모품 교체·저장 관리를 정리했습니다.</p>
+      <p class="meta">최종 점검 2027-01-01 · 읽는 시간 약 8분 · <a href="./">가이드 전체 보기</a></p>
+    </header>
+
+    <section class="summary" aria-labelledby="sumTitle">
+      <h2 id="sumTitle">핵심 요약</h2>
+      <ul>
+      <li>실험실 물은 <strong>용도별 등급</strong>이 있습니다 — 세척·헹굼(3종), 일반 시약·완충액(2종), 분석·분자생물학(1종·초순수).</li>
+      <li>초순수는 <strong>저항률(18.2 MΩ·cm)·TOC·미생물·엔도톡신</strong> 같은 지표를 보고, 응용에 중요한 지표가 다릅니다.</li>
+      <li>장치 성능은 <strong>프리필터·RO·이온교환·UV·UF·최종 필터</strong>의 상태에 달려 있어, 교체 주기와 이력을 기록합니다.</li>
+      <li>받은 물은 <strong>용기·배관 정체</strong>에서 다시 오염되므로, 사용 직전 받아 당일 쓰고 저장 용기·루프를 관리합니다.</li>
+      </ul>
+    </section>
+
+
+<section>
+  <h2><span class="sec-num">01</span>실험 용수 등급 — 용도가 먼저</h2>
+  <p>실험실 물은 "무조건 초순수"가 아니라 <strong>용도에 맞는 등급</strong>이 정답입니다. 등급 체계는 ASTM D1193(Type I~IV), ISO 3696(1~3급) 등 국제 기준과 기관 SOP가 있습니다. 아래는 일반적인 정리이며, 정확한 한도는 소속 기관 SOP와 최신 기준을 확인하세요.</p>
+  <div class="tbl-wrap">
+    <table>
+      <caption>실험 용도별 권장 수질 — 일반적 정리, 기관 SOP 우선</caption>
+      <thead><tr><th>용도</th><th>보통 쓰는 등급</th><th>중요한 지표</th></tr></thead>
+      <tbody>
+        <tr><td>유리기구 세척·헹굼, 장치 냉각</td><td>3종(일반 정제수)</td><td>입자·염류 잔류</td></tr>
+        <tr><td>일반 시약·완충액 조제</td><td>2종</td><td>전도도·미생물</td></tr>
+        <tr><td>HPLC·LC-MS 이동상, 분광 분석</td><td>1종·초순수</td><td>저항률·TOC·입자</td></tr>
+        <tr><td>분자생물학(PCR·핵산)</td><td>1종·초순수</td><td>핵산분해효소 free·미생물</td></tr>
+        <tr><td>세포배양·주사용 완충액</td><td>1종·초순수(+UF)</td><td>엔도톡신·미생물</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="tbl-note">"초순수"는 보통 비저항 18.2 MΩ·cm(25℃) 부근의 물을 말합니다. 다만 비저항이 높아도 TOC·미생물·엔도톡신은 별개로 관리해야 합니다.</p>
+</section>
+
+<section>
+  <h2><span class="sec-num">02</span>정제 기술 — 무엇을 걸러내나</h2>
+  <div class="tbl-wrap">
+    <table>
+      <caption>정제 기술별 제거 대상과 관리 포인트</caption>
+      <thead><tr><th>단계</th><th>주로 제거하는 것</th><th>관리 포인트</th></tr></thead>
+      <tbody>
+        <tr><td>전처리(미디어 필터·활성탄)</td><td>부유물·염소·유기물</td><td>교체 주기, 수돗물 수질 변화</td></tr>
+        <tr><td>역삼투(RO)</td><td>이온·유기물·미생물 대부분</td><td>멤브레인 상태·차압·회수율</td></tr>
+        <tr><td>이온교환(DI)·EDI</td><td>잔류 이온</td><td>수지·카트리지 소모, 저항률</td></tr>
+        <tr><td>UV 185·254nm</td><td>유기물 산화(TOC), 미생물</td><td>램프 수명(가동 시간)</td></tr>
+        <tr><td>한외여과(UF)</td><td>엔도톡신·핵산분해효소 등 큰 분자</td><td>모듈 수명·유량·살균</td></tr>
+        <tr><td>최종 필터(0.22 µm 등)</td><td>입자·미생물</td><td>교체 시기·사용 직전 세척</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>장치 구성은 목적에 따라 다릅니다 — 일반 실험실은 <strong>전처리 → RO → 이온교환 → UV → 최종 필터</strong>가 흔하고, 세포배양·분자생물학용은 <strong>UF·UV·무균 필터</strong>를 더합니다. 정제 기술이 많아도 <strong>소모품이 수명을 넘기면 수질은 떨어집니다</strong>.</p>
+</section>
+
+<section>
+  <h2><span class="sec-num">03</span>수질 지표 읽기</h2>
+  <ul>
+    <li><strong>비저항(저항률, MΩ·cm)·전도도(µS/cm)</strong> — 이온을 얼마나 잘 제거했는지를 보여줍니다. <strong>25℃ 기준</strong>으로 보정해 읽습니다. 18.2 MΩ·cm는 이온이 거의 없는 상태입니다.</li>
+    <li><strong>TOC(총유기탄소, ppb)</strong> — 유기물 오염의 지표입니다. LC-MS·분광·세포배양에 중요합니다.</li>
+    <li><strong>미생물(CFU/mL)</strong> — 배양 시험 또는 기관 시험 방법으로 확인합니다. 배관·저장 탱크에서 늘기 쉽습니다.</li>
+    <li><strong>엔도톡신(EU/mL)</strong> — 세포배양·주사용에 중요하며, UF·무균 관리와 함께 봅니다.</li>
+    <li><strong>실리카·입자·흡광도</strong> — 분석 등급(1종)에서 추가로 확인하는 항목입니다.</li>
+  </ul>
+  <div class="callout">
+    <strong>장치 표시값과 사용점 물은 다를 수 있습니다</strong>
+    <p>장치가 표시하는 비저항·TOC는 대개 <strong>장치 내부·순환 루프</strong> 기준입니다. 저장 탱크·배관·꼭지가 오래되고 정체 구간(dead leg)이 있으면 사용점 물의 수질이 떨어집니다. 표시값만 믿지 말고 사용점에서도 주기적으로 확인하세요.</p>
+  </div>
+</section>
+
+<section>
+  <h2><span class="sec-num">04</span>카트리지·소모품 관리</h2>
+  <p>정수 장치는 <strong>소모품 소모품</strong>이 성능을 좌우합니다. 교체 주기는 제조사 권장 기간·처리량과 실제 수질·차압을 함께 보고 정하며, <strong>설치일·사용량·교체일·담당자</strong>를 기록합니다.</p>
+  <div class="tbl-wrap">
+    <table>
+      <caption>소모품별 교체 신호 예시 — 제조사·기관 SOP 우선</caption>
+      <thead><tr><th>소모품</th><th>교체가 필요할 수 있는 신호</th><th>확인 방법</th></tr></thead>
+      <tbody>
+        <tr><td>프리필터·활성탄</td><td>차압 상승, 유량 감소, 염소 냄새</td><td>차압계·교체 주기</td></tr>
+        <tr><td>RO 멤브레인</td><td>생산 수량 감소, 전도도 상승</td><td>회수율·전도도 추이</td></tr>
+        <tr><td>이온교환·폴리싱 팩</td><td>저항률 하락, 수명 표시 소진</td><td>저항률 추이, 카트리지 표시</td></tr>
+        <tr><td>UV 램프</td><td>가동 시간 초과, TOC 상승</td><td>가동 시간 기록</td></tr>
+        <tr><td>UF 모듈·최종 필터</td><td>유량 감소, 엔도톡신·미생물 상승</td><td>유량·수질 시험</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul>
+    <li><strong>기록</strong> — 카트리지 교체 일지에 <strong>설치일·사용량(또는 가동 시간)·교체일·로트·담당자</strong>를 적으면, 수질 이상 때 원인을 찾기 쉽습니다.</li>
+    <li><strong>주문·재고</strong> — 장치 모델별 카트리지는 호환이 다르므로, 모델명·규격을 적어 두고 예비 소모품을 확보합니다. 교체 시 냉각·세척·초기 버림(flush) 절차는 매뉴얼을 따릅니다.</li>
+  </ul>
+</section>
+
+<section>
+  <h2><span class="sec-num">05</span>저장·분배·위생</h2>
+  <ul>
+    <li><strong>용기 재질</strong> — 고순도 물 저장에는 <strong>붕규산 유리(1종) 또는 저용출 폴리에틸렌·폴리프로필렌·PTFE</strong> 용기를 씁니다. 일반 폴리카보네이트 등은 장기 보관 시 용출에 주의합니다.</li>
+    <li><strong>세척·건조</strong> — 용기는 정제수로 깨끗이 헹구고 뚜껑과 함께 건조합니다. 세제 잔류가 없게 합니다.</li>
+    <li><strong>받자마자, 당일 사용</strong> — 초순수는 <strong>받은 직후가 가장 깨끗</strong>합니다. 오래 방치하면 공기·용기에서 미생물·유기물·CO₂가 녹아 들어가 수질이 떨어집니다. 날짜·내용을 라벨에 적습니다.</li>
+    <li><strong>정체 구간(dead leg)</strong> — 루프 배관에 물이 고이지 않게 순환을 유지하고, 사용 전 일정량을 버려(flush) 낡은 물을 빼냅니다.</li>
+    <li><strong>살균·소독</strong> — 저장 탱크·루프는 제조사가 허용한 방법으로 주기적으로 살균합니다. 필터·UV 램프 교체 후에는 초기 버림을 충분히 합니다.</li>
+    <li><strong>분배</strong> — 꼭지 손잡이·노즐을 만지지 않고, 용기를 바꿀 때 차이를 적게 합니다. 세포배양용은 무균 조작(클린벤치)을 함께 씁니다.</li>
+  </ul>
+</section>
+
+<section>
+  <h2><span class="sec-num">06</span>흔한 문제와 체크리스트</h2>
+  <div class="tbl-wrap">
+    <table>
+      <caption>정수 장치의 흔한 증상과 조치</caption>
+      <thead><tr><th>증상</th><th>가능한 원인</th><th>조치</th></tr></thead>
+      <tbody>
+        <tr><td>저항률이 18.2에 못 미친다</td><td>이온교환 카트리지 소진, CO₂ 용해, 사용점 정체</td><td>카트리지 교체, flush, 사용점 측정</td></tr>
+        <tr><td>TOC 상승</td><td>UV 램프 수명, 활성탄·폴리싱 팩 소모, 저장 탱크 오염</td><td>램프 시간·카트리지 점검, 탱크 세척</td></tr>
+        <tr><td>미생물 검출·바이오필름</td><td>저장 탱크·배관 정체, 살균 부족, 필터 노후</td><td>살균·배수, 필터 교체, 루프 순환</td></tr>
+        <tr><td>엔도톡신 검출</td><td>UF 모듈 노후, 오염된 용기</td><td>UF·필터 교체, 무균 용기 사용</td></tr>
+        <tr><td>유량 저하·누수</td><td>프리필터 막힘, 씰·호스 노후</td><td>필터 교체, 씰·호스 점검</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="checklist">
+    <li><strong>용도</strong> — 실험에 맞는 수질 등급(3종·2종·1종·초순수)인지 확인했는가</li>
+    <li><strong>지표</strong> — 저항률·TOC·미생물·엔도톡신 중 무엇을 관리해야 하는지 알고 있는가</li>
+    <li><strong>소모품</strong> — 프리필터·RO·이온교환·UV·UF·최종 필터의 교체 일정과 이력을 기록하는가</li>
+    <li><strong>저장</strong> — 용기 재질·세척·뚜껑 관리가 적절한가</li>
+    <li><strong>정체</strong> — 루프 순환·사용 전 flush를 지키는가</li>
+    <li><strong>사용점 측정</strong> — 장치 표시값 외에 사용점에서도 수질을 확인하는가</li>
+    <li><strong>살균</strong> — 탱크·배관 살균 주기와 방법을 지키는가</li>
+    <li><strong>기록</strong> — 교체일·수질 측정값·담당자를 남기는가</li>
+  </ul>
+</section>
+
+
+    <section class="faq" aria-labelledby="faqTitle">
+      <h2 id="faqTitle">자주 묻는 질문</h2>
+    <details>
+      <summary>실험실 물 등급은 어떻게 나뉘나요?</summary>
+      <div class="ans"><p>ASTM D1193·ISO 3696 같은 기준이 있고, 보통 1종·2종·3종(또는 Type I~IV)으로 나눕니다. 세척·헹굼은 3종, 일반 시약·완충액은 2종, HPLC·분광·분자생물학은 1종·초순수, 세포배양은 엔도톡신까지 관리한 물을 씁니다. 정확한 한도는 기관 SOP를 확인하세요.</p></div>
+    </details>
+    <details>
+      <summary>초순수를 받아서 저장해 두고 써도 되나요?</summary>
+      <div class="ans"><p>받은 직후가 가장 깨끗하므로 가능하면 사용 직전 받아 당일 쓰는 것이 좋습니다. 저장해야 한다면 붕규산 유리나 저용출 플라스틱 용기에 뚜껑을 닫아 두고, 날짜를 적어 오래 두지 말고 정기적으로 새로 받으세요.</p></div>
+    </details>
+    <details>
+      <summary>필터·카트리지는 얼마나 자주 교체하나요?</summary>
+      <div class="ans"><p>제조사 권장 기간·처리량과 실제 수질·차압을 함께 보고 정합니다. 설치일·사용량·교체일을 기록하고, 저항률 하락·TOC 상승·유량 감소·램프 가동 시간 초과 같은 신호가 보이면 교체 시점입니다.</p></div>
+    </details>
+    <details>
+      <summary>저항률이 18.2 MΩ·cm가 바로 안 나오면 어떻게 하나요?</summary>
+      <div class="ans"><p>카트리지 소진, 사용점 정체, CO₂ 용해가 흔한 원인입니다. 먼저 일정량을 흘려보내고(flush) 사용점에서 다시 측정하고, 그래도 낮으면 이온교환·폴리싱 카트리지 교체와 CO₂ 유입 여부를 점검하세요.</p></div>
+    </details>
+    <details>
+      <summary>세포배양용 물은 무엇이 다른가요?</summary>
+      <div class="ans"><p>미생물과 엔도톡신 관리가 추가됩니다. UF 모듈·UV·0.22 µm 무균 필터를 갖춘 장치로 받고, 무균 용기·클린벤치에서 다루며, 저장보다는 사용 직전 받아 쓰는 것이 안전합니다.</p></div>
+    </details>
+    </section>
+
+    <section class="cta" aria-labelledby="ctaTitle">
+      <div>
+        <p class="cta-kicker">랩프라우드 바로 쓰기</p>
+        <h2 id="ctaTitle">실험실 소모품 규격과 견적을 확인해 보세요</h2>
+        <p>랩프라우드는 42개 브랜드 1,000여 품목의 실험·연구 소모품과 장비를 규격·사양 기준으로 정리한 견적 카탈로그입니다. 품목명과 규격을 검색해 견적함에 담고 기관·대량 구매 견적을 문의할 수 있어요. 화면에는 금액을 표시하지 않습니다.</p>
+      </div>
+      <a class="btn" href="../">랩프라우드 카탈로그 열기 →</a>
+    </section>
+
+    <section class="related" aria-labelledby="relTitle">
+      <h2 id="relTitle">함께 보면 좋은 가이드</h2>
+      <ul class="cards">
+      <li><a href="ph-meter-calibration-guide.html"><b>pH 미터 교정·전극 관리 가이드</b><span>완충액 교정 순서와 온도 보상, 유리 전극 세척·보관, 기울기·드리프트 증상별 점검을 정리했습니다.</span></a></li>
+      <li><a href="lab-glassware-cleaning.html"><b>실험실 유리기구 세척 가이드</b><span>오염 유형별 세척제 선택, 부피 측정 기구 주의점, 3단 헹굼, 건조·건열 멸균, 물막 검사, 보관·안전까지 순서대로 정리했습니다.</span></a></li>
+      <li><a href="lab-consumables-inventory.html"><b>실험실 소모품 재고 관리 가이드</b><span>ABC 분류와 재주문점(ROP) 계산, 유효기간·로트·개봉일 관리, 보관 조건, 카탈로그 정리와 월간 점검 체크리스트를 정리했습니다.</span></a></li>
+      </ul>
+    </section>
+
+<section class="tools" aria-labelledby="toolsTitle">
+  <h2 id="toolsTitle">함께 쓰면 좋은 도구</h2>
+  <p class="tools-sub">랩프라우드와 함께 쓰면 좋은 공개 사이트입니다. 외부 사이트는 새 창에서 열립니다.</p>
+  <ul class="tool-grid">
+    <li><a href="https://labused-kr.vercel.app/" target="_blank" rel="noopener"><strong>랩리유즈</strong><span>연구장비 중고 매물·매입 요청·온비드 공공 공매를 찾는 B2B 중고장터</span></a></li>
+    <li><a href="https://biojob-kr.vercel.app/" target="_blank" rel="noopener"><strong>바이오잡</strong><span>알리오·고용24 공공 바이오·연구직 채용공고 773건 채용 허브</span></a></li>
+    <li><a href="https://biohub-kr.vercel.app/" target="_blank" rel="noopener"><strong>바이오허브</strong><span>생명과학 동향·실험Q&amp;A·Bio물품 20,000개를 모은 생명과학 포털</span></a></li>
+    <li><a href="https://biohub-kr.vercel.app/calc.html" target="_blank" rel="noopener"><strong>실험실 계산기 5종</strong><span>희석·몰농도·RPM↔RCF·PCR 마스터믹스·OD260 무료 계산기</span></a></li>
+  </ul>
+</section>
+
+    <footer class="note" role="contentinfo">
+      <p><strong>참고 안내</strong> — 랩프라우드에 표시된 브랜드·품목·규격은 참고 정보이며, 실제 공급 가능 여부·규격·납기·견적은 문의 후 안내됩니다. 이 가이드는 일반 정보 제공 목적의 참고 콘텐츠로, 특정 제품의 성능이나 실험 결과를 보장하지 않습니다.</p>
+      <p>이 페이지는 검색 유입을 위해 정리한 랩프라우드의 공개 가이드입니다. 방문 통계에는 쿠키를 사용하지 않는 Vercel Web Analytics를 사용하며, Google AdSense 광고 표시를 위해 제3자 쿠키가 사용될 수 있습니다. 입력값 등 개인정보를 수집하지 않습니다.</p>
+      <p class="back"><a href="./">← 가이드 모음</a> <a href="../">랩프라우드 홈으로 →</a></p>
+    </footer>
+  </article>
+</main>
+</body>
+</html>

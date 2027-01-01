@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F4F7FB" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#08111C" media="(prefers-color-scheme: dark)">
+<title>실험실 전자저울 선택·교정 가이드 | 정밀도·최소검량값·교정 추</title>
+<meta name="description" content="실험실 전자저울의 종류(정밀·분석·반미량)와 정밀도(d), 최소검량값, 반복성·편심 오차, 교정 표준추와 일상 점검(수평·영점·체크 추), 설치 환경·정전기·흔한 문제를 정리합니다.">
+<meta name="keywords" content="실험실 전자저울 선택·교정 가이드: 정밀도·최소검량값부터 교정 추·환경까지, 장비 선택 가이드, 피펫팁, 원심분리 튜브, 실험실 장갑, 주사기 필터, 유리기구 세척, 실험실 소모품 재고, pH 미터, CO2 인큐베이터, 마이크로피펫 교정, 오토클레이브, 세포배양 플라스크, PCR 튜브, 크라이오바이알, 세포 동결보존, 전자저울, 초순수, 정제수, 랩프라우드">
+<meta name="author" content="랩프라우드">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="google-site-verification" content="Jb3v6Ms37-rl0pfiyZFiq8zWE1jOR-OjkKrclGq-mjI" />
+<meta name="naver-site-verification" content="ca8b4aca4f77bf0e0f9085d5c4beb4c4aded3258" />
+<!-- Google AdSense -->
+<meta name="google-adsense-account" content="ca-pub-8579220439104541">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8579220439104541" crossorigin="anonymous"></script>
+<link rel="canonical" href="https://labproud-kr.vercel.app/guide/laboratory-balance-guide.html">
+<link rel="alternate" type="application/rss+xml" title="랩프라우드 · 실험실 소모품·장비 가이드 RSS" href="https://labproud-kr.vercel.app/rss.xml" />
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<meta name="apple-mobile-web-app-title" content="랩프라우드">
+<!-- Open Graph -->
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="랩프라우드 labproud">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="실험실 전자저울 선택·교정 가이드 | 정밀도·최소검량값·교정 추">
+<meta property="og:description" content="실험실 전자저울의 종류(정밀·분석·반미량)와 정밀도(d), 최소검량값, 반복성·편심 오차, 교정 표준추와 일상 점검(수평·영점·체크 추), 설치 환경·정전기·흔한 문제를 정리합니다.">
+<meta property="og:url" content="https://labproud-kr.vercel.app/guide/laboratory-balance-guide.html">
+<meta property="og:image" content="https://labproud-kr.vercel.app/img/hero-autoclave.jpg">
+<meta property="og:image:alt" content="랩프라우드">
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="실험실 전자저울 선택·교정 가이드 | 정밀도·최소검량값·교정 추">
+<meta name="twitter:description" content="실험실 전자저울의 종류(정밀·분석·반미량)와 정밀도(d), 최소검량값, 반복성·편심 오차, 교정 표준추와 일상 점검(수평·영점·체크 추), 설치 환경·정전기·흔한 문제를 정리합니다.">
+<meta name="twitter:image" content="https://labproud-kr.vercel.app/img/hero-autoclave.jpg">
+<!-- 웹폰트 (실패해도 시스템 폰트로 그대로 표시) -->
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="guide.css">
+<script defer src="/_vercel/insights/script.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "홈",
+      "item": "https://labproud-kr.vercel.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "가이드",
+      "item": "https://labproud-kr.vercel.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "실험실 전자저울 선택·교정 가이드",
+      "item": "https://labproud-kr.vercel.app/guide/laboratory-balance-guide.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "최소검량값이 무엇인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "그 저울로 신뢰할 수 있게 잴 수 있는 최소 무게입니다. 제조사 사양서에 표시된 값을 쓰고, 없으면 반복성(표준편차)의 일정 배수로 계산하며, 약전·기관 SOP가 정한 방법을 따릅니다. 재려는 시료 무게가 최소검량값보다 가벼우면 d가 더 작은 저울을 쓰거나 희석 등 다른 방법을 검토하세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "0.1 mg 저울과 1 mg 저울은 어떻게 고르나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "요구 정밀도와 최소검량값으로 정합니다. 표준품·정량 분석처럼 작은 양을 정밀하게 재야 하면 0.1 mg(분석용) 저울이, 완충액·배지 조제처럼 g~mg 단위면 1 mg 이하 정밀 저울이면 충분한 경우가 많습니다. 두 저울 모두 진동·기류·정전기에 민감하므로 설치 환경을 함께 봐야 합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "표준 추 등급은 어떻게 고르나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "저울의 정밀도와 업무 요구에 맞춰 OIML 등급(E2·F1·F2·M1 등)을 고릅니다. 정밀한 분석용 저울일수록 불확도가 작은 등급이 필요하고, 추의 교정 성적서와 소급성을 확인하세요. 추는 핀셋·장갑으로 다루고 전용 케이스에 보관합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "매일 무엇을 확인해야 하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "사용 전에 수평(기포), 영점, 체크 추(용량의 일정 비율 1~3점)를 확인하고 허용범위 판정과 담당자를 기록합니다. 값이 흔들리면 기류·진동·정전기·시료 온도를 먼저 점검하세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "저울을 옮기면 어떻게 해야 하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "이동 후 수평을 다시 맞추고 예열한 뒤 체크 추로 확인합니다. 큰 충격이나 온도 변화가 있었다면 내부 교정을 실행하고, 외부 교정이 필요할 수 있으므로 기록에 남기세요."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "실험실 전자저울 선택·교정 가이드: 정밀도·최소검량값부터 교정 추·환경까지",
+  "description": "실험실 전자저울의 종류(정밀·분석·반미량)와 정밀도(d), 최소검량값, 반복성·편심 오차, 교정 표준추와 일상 점검(수평·영점·체크 추), 설치 환경·정전기·흔한 문제를 정리합니다.",
+  "inLanguage": "ko-KR",
+  "datePublished": "2027-01-01",
+  "dateModified": "2027-01-01",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://labproud-kr.vercel.app/guide/laboratory-balance-guide.html"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "랩프라우드",
+    "url": "https://labproud-kr.vercel.app/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "랩프라우드",
+    "url": "https://labproud-kr.vercel.app/"
+  },
+  "image": "https://labproud-kr.vercel.app/og-image.png",
+  "articleSection": "장비 선택 가이드"
+}
+</script>
+</head>
+<body>
+<header class="gh">
+  <div class="wrap gh-in">
+    <a class="gh-brand" href="../"><span class="gh-mark" aria-hidden="true">LP</span><span>랩프라우드</span></a>
+    <nav class="gh-nav" aria-label="사이트 메뉴">
+      <a href="../">홈</a>
+      <a href="./" aria-current="page">가이드</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="crumbs" aria-label="현재 위치">
+    <ol>
+      <li><a href="../">홈</a></li>
+      <li><a href="./">가이드</a></li>
+      <li aria-current="page">실험실 전자저울 선택·교정 가이드</li>
+    </ol>
+  </nav>
+
+  <article>
+    <header class="hero">
+      <p class="kicker">장비 선택 가이드</p>
+      <h1>실험실 전자저울 선택·교정 가이드: 정밀도·최소검량값부터 교정 추·환경까지</h1>
+      <p class="lead">저울은 <strong>표시 정밀도·최소검량값·설치 환경·교정 상태</strong>가 맞아야 숫자를 믿을 수 있습니다. 고르는 기준과 점검 방법을 정리했습니다.</p>
+      <p class="meta">최종 점검 2027-01-01 · 읽는 시간 약 8분 · <a href="./">가이드 전체 보기</a></p>
+    </header>
+
+    <section class="summary" aria-labelledby="sumTitle">
+      <h2 id="sumTitle">핵심 요약</h2>
+      <ul>
+      <li>저울은 <strong>정밀도(d)와 용량(Max)</strong>으로 구분하며, 재려는 최소 무게가 <strong>최소검량값</strong> 이상이 되도록 등급을 고릅니다.</li>
+      <li>정확도는 <strong>반복성·편심 오차·선형성</strong>으로 확인하며, 큰 용량의 저울로 아주 작은 양을 재면 오차가 커집니다.</li>
+      <li>설치는 <strong>진동·기류·직사광·온도 변화</strong>를 피하고 수평을 맞추며, 드래프트 셔터를 닫고 씁니다.</li>
+      <li>교정은 <strong>표준 추(등급 확인)</strong>와 내부 교정 기능으로 하고, 매일 <strong>수평·영점·체크 추</strong>를 기록합니다.</li>
+      </ul>
+    </section>
+
+
+<section>
+  <h2><span class="sec-num">01</span>전자저울의 종류와 표기 읽기</h2>
+  <p>실험실 저울은 <strong>읽을 수 있는 최소 눈금(정밀도, d)</strong>과 <strong>최대 계량 용량(Max)</strong>으로 나뉩니다. 같은 "mg 저울"이라도 용량과 성능이 크게 다르므로, 카탈로그의 숫자를 함께 봐야 합니다.</p>
+  <div class="tbl-wrap">
+    <table>
+      <caption>실험실 전자저울 등급 예시 — 제조사 사양표 기준</caption>
+      <thead><tr><th>구분</th><th>정밀도(d) 예시</th><th>용량(Max) 예시</th><th>주로 쓰는 일</th></tr></thead>
+      <tbody>
+        <tr><td>정밀(일반) 저울</td><td>1~10 mg (0.001~0.01 g)</td><td>수백 g~수 kg</td><td>완충액·배지 조제, 시약 분주</td></tr>
+        <tr><td>분석용 저울</td><td>0.1 mg (0.0001 g)</td><td>100~300 g</td><td>표준품·정량 분석·정밀 조제</td></tr>
+        <tr><td>반미량(semi-micro)</td><td>0.01 mg (10 µg)</td><td>수십 g</td><td>소량 표준물질, 미량 조제</td></tr>
+        <tr><td>초미량(micro)</td><td>1 µg 이하</td><td>수 g</td><td>특수 분석(환경·정밀 기기 관리 필요)</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="tbl-note">정밀도(d)는 "표시되는 마지막 자리"이고, 실제 정확도는 반복성·선형성·편심 오차 등으로 따로 확인합니다. 사양표의 전체 값을 보세요.</p>
+  <ul>
+    <li><strong>정밀도(d)</strong> — 표시가 바뀌는 최소 단위입니다. d가 작을수록 작은 차이를 읽을 수 있지만, 그만큼 환경(진동·기류·정전기)에 민감해집니다.</li>
+    <li><strong>용량(Max)</strong> — 저울이 감당할 수 있는 최대 무게입니다. 용기·시료를 합친 무게가 Max를 넘지 않게 합니다.</li>
+    <li><strong>최소검량값(Min)</strong> — 이 저울로 신뢰할 수 있게 잴 수 있는 최소 무게입니다. 아래에서 더 자세히 다룹니다.</li>
+    <li><strong>기능</strong> — 내부 교정(내장 추), 자동 영점, 통계·GLP 기록, 사용자 계정, 데이터 출력 등은 업무 요구에 맞춰 고릅니다.</li>
+  </ul>
+</section>
+
+<section>
+  <h2><span class="sec-num">02</span>최소검량값과 계량 불확실성</h2>
+  <p>저울 사양은 네 가지 오차로 표현됩니다. 이 값을 이해하면 "이 저울로 이 시료를 재도 되는가"를 판단할 수 있습니다.</p>
+  <div class="tbl-wrap">
+    <table>
+      <caption>저울 사양에서 확인하는 오차 항목</caption>
+      <thead><tr><th>항목</th><th>무엇을 보나</th><th>확인 방법</th></tr></thead>
+      <tbody>
+        <tr><td>반복성(repeatability)</td><td>같은 추를 여러 번 쟀을 때의 표준편차</td><td>사양표 값, 반복 계량 시험</td></tr>
+        <tr><td>편심 오차(eccentricity)</td><td>팬 중앙과 네 모서리에 올렸을 때의 차이</td><td>추를 위치를 바꿔 가며 측정</td></tr>
+        <tr><td>선형성(linearity)</td><td>용량 범위 내 여러 지점에서의 편차</td><td>여러 무게의 추로 확인</td></tr>
+        <tr><td>감도 오차</td><td>영점과 용량 부근의 기울기 어긋남</td><td>교정·내부 보정으로 관리</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p><strong>최소검량값</strong>은 이 저울로 믿고 잴 수 있는 가장 작은 무게입니다. 제조사 사양서에 명시된 값을 쓰고, 없으면 반복성(표준편차)의 일정 배수로 계산하는데, <strong>약전(예: USP 일반시험법의 최소검량값 개념)이나 기관 SOP가 정한 방법을 따릅니다</strong>. 실무에서는 "최소검량값보다 가벼운 시료를 어느 저울에서 어떻게 잴 것인가"를 먼저 정하는 것이 안전합니다.</p>
+  <div class="callout">
+    <strong>작은 양을 큰 저울로 재지 마세요</strong>
+    <p>용량 1 kg·d=1 mg 저울로 5 mg을 재면 최소검량값에 한참 못 미쳐 오차가 커집니다. 그런 경우 <strong>d가 더 작은 저울</strong>을 쓰거나, <strong>희석·큰 용기</strong> 등 다른 방법을 검토합니다. 시료 무게가 요구 정밀도에 비해 너무 작으면 결과의 불확도가 커집니다.</p>
+  </div>
+</section>
+
+<section>
+  <h2><span class="sec-num">03</span>설치 위치와 환경</h2>
+  <ul>
+    <li><strong>진동</strong> — 대리석 상판이나 방진대 위에 두고, 원심분리기·교반기·에어컨 실외기 옆을 피합니다. 건물 진동이 있는 곳은 방진 테이블을 검토합니다.</li>
+    <li><strong>기류</strong> — 드래프트 셔터를 닫고, 문·창문·에어컨 바람이 저울 팬에 닿지 않게 합니다. 후드 안에서 계량할 때는 바람을 줄이고 짧게 합니다.</li>
+    <li><strong>수평</strong> — 기포 수준기로 맞추고 조절 다리를 조정합니다. 저울을 옮긴 뒤에는 반드시 다시 수평을 맞춥니다.</li>
+    <li><strong>온도·습도</strong> — 직사광을 피하고 온도 변화가 적은 곳에 둡니다. <strong>시료와 용기의 온도가 실내와 평형</strong>을 이뤄야 기류·드리프트가 줄어듭니다(따뜻한 용기는 공기를 밀어 올립니다).</li>
+    <li><strong>정전기</strong> — 플라스틱 용기·약포지·시료가 정전기를 띠면 값이 흔들립니다. 접지, 이오나이저(제전기), 정전기 방지 용기를 검토합니다.</li>
+    <li><strong>전원·예열</strong> — 전원을 켜고 매뉴얼이 정한 예열 시간을 둔 뒤 계량합니다. 내부 교정은 제조사 안내대로 실행합니다.</li>
+  </ul>
+</section>
+
+<section>
+  <h2><span class="sec-num">04</span>교정과 일상 점검</h2>
+  <p><strong>교정</strong>은 저울이 표준 추에 대해 맞는지 확인하고 조정하는 일입니다. <strong>표준 추</strong>는 등급(예: OIML E2·F1·F2·M1)이 있고, 등급이 높을수록 불확도가 작습니다. 내 업무 정밀도에 맞는 등급을 고르고, 추의 교정 성적서·소급성을 확인합니다.</p>
+  <div class="tbl-wrap">
+    <table>
+      <caption>점검 항목과 주기 예시 — 기관 SOP·제조사 지침 우선</caption>
+      <thead><tr><th>주기(예)</th><th>항목</th><th>방법</th></tr></thead>
+      <tbody>
+        <tr><td>매일(사용 전)</td><td>수평·영점·체크 추</td><td>기포 확인, 영점, 용량의 일정 비율(예: 10%·50%·100% 중 1~3점) 측정 후 허용범위 판정·기록</td></tr>
+        <tr><td>매 사용</td><td>안정 표시·드리프트 확인</td><td>값이 안정 신호 후 읽기, 0점 흔들림 없음 확인</td></tr>
+        <tr><td>주간~월간</td><td>편심·선형성 확인</td><td>추를 네 모서리·중앙에 놓고 차이 확인</td></tr>
+        <tr><td>정기(연 1회 등)</td><td>외부 교정·검교정 성적서</td><td>기관 일정에 따라 교정기관 의뢰</td></tr>
+        <tr><td>수시</td><td>재교정</td><td>이전·수리·큰 온도 변화·이상 발생 시</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul>
+    <li><strong>내부 교정</strong> — 내장 모터 추가 있는 모델은 자동·수동으로 내부 교정을 실행합니다. 내부 교정만으로 외부 교정을 대신할 수는 없으므로, 외부 교정 주기와 함께 관리합니다.</li>
+    <li><strong>체크 추 기록</strong> — 날짜, 추 ID·등급, 측정값, 허용범위, 판정, 담당자를 남깁니다. 추는 전용 케이스에 보관하고 맨손으로 잡지 않습니다(핀셋·장갑).</li>
+    <li><strong>청소</strong> — 분동실·팬 주변 먼지와 시료 잔류를 부드러운 브러시로 제거합니다. 세척액은 제조사가 허용한 것만 씁니다.</li>
+  </ul>
+</section>
+
+<section>
+  <h2><span class="sec-num">05</span>계량 실무</h2>
+  <ul>
+    <li><strong>Tare(용기 무게 빼기)</strong> — 빈 용기를 올려 영점을 맞춘 뒤 시료를 넣습니다. 용기를 바꾸면 다시 tare 합니다.</li>
+    <li><strong>분주</strong> — 약포지·유리·플라스틱 용기 중 정전기·흡습 영향을 덜 받는 것을 고릅니다. 흡습성 시료는 뚜껑을 연 채 오래 두지 말고 빠르게 계량합니다.</li>
+    <li><strong>읽는 법</strong> — 안정 표시가 켜진 뒤 숫자를 읽고, 목표값에 가까워지면 시료를 조금씩 넣습니다. 결과는 유효숫자·단위와 함께 기록합니다.</li>
+    <li><strong>기록·데이터</strong> — GLP·데이터 무결성이 요구되는 업무라면 사용자 계정·감사 추적·출력 기능이 있는 모델을 고려하고, 수기 일지에도 남깁니다.</li>
+  </ul>
+</section>
+
+<section>
+  <h2><span class="sec-num">06</span>흔한 문제와 체크리스트</h2>
+  <div class="tbl-wrap">
+    <table>
+      <caption>저울 사용 중 흔한 증상과 조치</caption>
+      <thead><tr><th>증상</th><th>가능한 원인</th><th>조치</th></tr></thead>
+      <tbody>
+        <tr><td>값이 흔들린다·안정이 늦다</td><td>기류·진동, 정전기, 시료 온도 차, 셔터 열림</td><td>셔터 닫기, 바람·진동 차단, 이오나이저, 온도 평형</td></tr>
+        <tr><td>영점이 자꾸 흔들린다(드리프트)</td><td>온도 변화, 전원 불안, 팬 오염</td><td>예열·온도 안정, 팬 청소, 전원 확인</td></tr>
+        <tr><td>반복성이 나쁘다</td><td>작은 양을 큰 저울로, 진동, 정전기</td><td>등급·최소검량값 재검토, 환경 개선</td></tr>
+        <tr><td>모서리에 올리면 값이 다르다</td><td>편심 오차, 수평 불량</td><td>수평 재조정, 교정·서비스 의뢰</td></tr>
+        <tr><td>체크 추가 허용범위를 벗어난다</td><td>교정 필요, 추 오염·손상, 큰 온도 변화</td><td>내부 교정 후 재확인, 추 상태 확인, 외부 교정</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="checklist">
+    <li><strong>등급</strong> — 재려는 최소 양이 최소검량값 이상인지 확인했는가</li>
+    <li><strong>용량</strong> — 용기+시료 무게가 Max를 넘지 않는가</li>
+    <li><strong>설치</strong> — 진동·기류·직사광을 피하고 수평을 맞췄는가</li>
+    <li><strong>예열</strong> — 매뉴얼이 정한 예열 시간을 지켰는가</li>
+    <li><strong>일상 점검</strong> — 매일 수평·영점·체크 추를 확인하고 기록하는가</li>
+    <li><strong>표준 추</strong> — 등급·교정 성적서를 확인하고 전용 케이스에 보관하는가</li>
+    <li><strong>정전기</strong> — 플라스틱 용기·시료의 정전기 대책이 있는가</li>
+    <li><strong>기록</strong> — 측정값·판정·담당자를 남기고 정기 교정 일정을 관리하는가</li>
+  </ul>
+</section>
+
+
+    <section class="faq" aria-labelledby="faqTitle">
+      <h2 id="faqTitle">자주 묻는 질문</h2>
+    <details>
+      <summary>최소검량값이 무엇인가요?</summary>
+      <div class="ans"><p>그 저울로 신뢰할 수 있게 잴 수 있는 최소 무게입니다. 제조사 사양서에 표시된 값을 쓰고, 없으면 반복성(표준편차)의 일정 배수로 계산하며, 약전·기관 SOP가 정한 방법을 따릅니다. 재려는 시료 무게가 최소검량값보다 가벼우면 d가 더 작은 저울을 쓰거나 희석 등 다른 방법을 검토하세요.</p></div>
+    </details>
+    <details>
+      <summary>0.1 mg 저울과 1 mg 저울은 어떻게 고르나요?</summary>
+      <div class="ans"><p>요구 정밀도와 최소검량값으로 정합니다. 표준품·정량 분석처럼 작은 양을 정밀하게 재야 하면 0.1 mg(분석용) 저울이, 완충액·배지 조제처럼 g~mg 단위면 1 mg 이하 정밀 저울이면 충분한 경우가 많습니다. 두 저울 모두 진동·기류·정전기에 민감하므로 설치 환경을 함께 봐야 합니다.</p></div>
+    </details>
+    <details>
+      <summary>표준 추 등급은 어떻게 고르나요?</summary>
+      <div class="ans"><p>저울의 정밀도와 업무 요구에 맞춰 OIML 등급(E2·F1·F2·M1 등)을 고릅니다. 정밀한 분석용 저울일수록 불확도가 작은 등급이 필요하고, 추의 교정 성적서와 소급성을 확인하세요. 추는 핀셋·장갑으로 다루고 전용 케이스에 보관합니다.</p></div>
+    </details>
+    <details>
+      <summary>매일 무엇을 확인해야 하나요?</summary>
+      <div class="ans"><p>사용 전에 수평(기포), 영점, 체크 추(용량의 일정 비율 1~3점)를 확인하고 허용범위 판정과 담당자를 기록합니다. 값이 흔들리면 기류·진동·정전기·시료 온도를 먼저 점검하세요.</p></div>
+    </details>
+    <details>
+      <summary>저울을 옮기면 어떻게 해야 하나요?</summary>
+      <div class="ans"><p>이동 후 수평을 다시 맞추고 예열한 뒤 체크 추로 확인합니다. 큰 충격이나 온도 변화가 있었다면 내부 교정을 실행하고, 외부 교정이 필요할 수 있으므로 기록에 남기세요.</p></div>
+    </details>
+    </section>
+
+    <section class="cta" aria-labelledby="ctaTitle">
+      <div>
+        <p class="cta-kicker">랩프라우드 바로 쓰기</p>
+        <h2 id="ctaTitle">실험실 소모품 규격과 견적을 확인해 보세요</h2>
+        <p>랩프라우드는 42개 브랜드 1,000여 품목의 실험·연구 소모품과 장비를 규격·사양 기준으로 정리한 견적 카탈로그입니다. 품목명과 규격을 검색해 견적함에 담고 기관·대량 구매 견적을 문의할 수 있어요. 화면에는 금액을 표시하지 않습니다.</p>
+      </div>
+      <a class="btn" href="../">랩프라우드 카탈로그 열기 →</a>
+    </section>
+
+    <section class="related" aria-labelledby="relTitle">
+      <h2 id="relTitle">함께 보면 좋은 가이드</h2>
+      <ul class="cards">
+      <li><a href="lab-consumables-inventory.html"><b>실험실 소모품 재고 관리 가이드</b><span>ABC 분류와 재주문점(ROP) 계산, 유효기간·로트·개봉일 관리, 보관 조건, 카탈로그 정리와 월간 점검 체크리스트를 정리했습니다.</span></a></li>
+      <li><a href="ph-meter-calibration-guide.html"><b>pH 미터 교정·전극 관리 가이드</b><span>완충액 교정 순서와 온도 보상, 유리 전극 세척·보관, 기울기·드리프트 증상별 점검을 정리했습니다.</span></a></li>
+      <li><a href="micropipette-calibration-guide.html"><b>마이크로피펫 교정·정비 가이드</b><span>중량법으로 정확도·재현성을 확인하는 절차, 오차 계산, 씰·O링 정비와 교정 주기를 정리했습니다.</span></a></li>
+      </ul>
+    </section>
+
+<section class="tools" aria-labelledby="toolsTitle">
+  <h2 id="toolsTitle">함께 쓰면 좋은 도구</h2>
+  <p class="tools-sub">랩프라우드와 함께 쓰면 좋은 공개 사이트입니다. 외부 사이트는 새 창에서 열립니다.</p>
+  <ul class="tool-grid">
+    <li><a href="https://labused-kr.vercel.app/" target="_blank" rel="noopener"><strong>랩리유즈</strong><span>연구장비 중고 매물·매입 요청·온비드 공공 공매를 찾는 B2B 중고장터</span></a></li>
+    <li><a href="https://biojob-kr.vercel.app/" target="_blank" rel="noopener"><strong>바이오잡</strong><span>알리오·고용24 공공 바이오·연구직 채용공고 773건 채용 허브</span></a></li>
+    <li><a href="https://biohub-kr.vercel.app/" target="_blank" rel="noopener"><strong>바이오허브</strong><span>생명과학 동향·실험Q&amp;A·Bio물품 20,000개를 모은 생명과학 포털</span></a></li>
+    <li><a href="https://biohub-kr.vercel.app/calc.html" target="_blank" rel="noopener"><strong>실험실 계산기 5종</strong><span>희석·몰농도·RPM↔RCF·PCR 마스터믹스·OD260 무료 계산기</span></a></li>
+  </ul>
+</section>
+
+    <footer class="note" role="contentinfo">
+      <p><strong>참고 안내</strong> — 랩프라우드에 표시된 브랜드·품목·규격은 참고 정보이며, 실제 공급 가능 여부·규격·납기·견적은 문의 후 안내됩니다. 이 가이드는 일반 정보 제공 목적의 참고 콘텐츠로, 특정 제품의 성능이나 실험 결과를 보장하지 않습니다.</p>
+      <p>이 페이지는 검색 유입을 위해 정리한 랩프라우드의 공개 가이드입니다. 방문 통계에는 쿠키를 사용하지 않는 Vercel Web Analytics를 사용하며, Google AdSense 광고 표시를 위해 제3자 쿠키가 사용될 수 있습니다. 입력값 등 개인정보를 수집하지 않습니다.</p>
+      <p class="back"><a href="./">← 가이드 모음</a> <a href="../">랩프라우드 홈으로 →</a></p>
+    </footer>
+  </article>
+</main>
+</body>
+</html>

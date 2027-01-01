@@ -3,9 +3,9 @@
   <channel>
     <title>랩프라우드 · 실험실 소모품·장비 가이드</title>
     <link>https://labproud-kr.vercel.app/</link>
-    <description>실험실 소모품·장비 선택과 관리에 관한 랩프라우드 가이드 12편 — 피펫팁·원심분리 튜브·장갑·주사기 필터·유리기구 세척·소모품 재고·pH 미터·CO₂ 인큐베이터·마이크로피펫·오토클레이브·세포배양 플라스틱·PCR</description>
+    <description>실험실 소모품·장비 선택과 관리에 관한 랩프라우드 가이드 15편 — 피펫팁·원심분리 튜브·장갑·주사기 필터·유리기구 세척·소모품 재고·pH 미터·CO₂ 인큐베이터·마이크로피펫·오토클레이브·세포배양 플라스틱·PCR·동결보존 바이알·전자저울·초순수</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 31 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 09:00:00 +0900</lastBuildDate>
     <atom:link href="https://labproud-kr.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <generator>LabProud static site</generator>
     <item>
@@ -102,6 +102,30 @@
       <guid isPermaLink="true">https://labproud-kr.vercel.app/guide/pcr-plastics-sealing-guide.html</guid>
       <description>장비 블록에 맞는 용량, 스커트·재질, 캡·실링 필름 밀봉, qPCR 광투과와 자동화 호환을 정리했습니다. PCR·qPCR 튜브와 96·384웰 플레이트, 스트립, 실링 필름·캡을 고를 때 용량(0.2mL·0.1mL), 스커트 유무, 벽 두께와 열전달, 광투과, 무균·RNase-free, 실링 방식과 장비 호환을 정리합니다.</description>
       <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
+      <category>가이드</category>
+    </item>
+    <item>
+      <title>세포 동결보존 바이알·동결배지 가이드: 바이알 선택부터 프로그램 냉동·해동까지</title>
+      <link>https://labproud-kr.vercel.app/guide/cryovial-cell-freezing-guide.html</link>
+      <guid isPermaLink="true">https://labproud-kr.vercel.app/guide/cryovial-cell-freezing-guide.html</guid>
+      <description>크라이오바이알 재질·나사·용량 선택, 동결배지 조성, 완만 냉동과 질소 보관·해동까지 정리했습니다. 세포 동결보존용 크라이오바이알의 재질·용량·내부/외부 나사·셀프스탠딩 선택, DMSO·FBS 동결배지 조성, 제어 냉동(아이소프로판올 용기·프로그램 냉동), 질소 탱크 보관과 해동·계대까지 정리합니다.</description>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <category>가이드</category>
+    </item>
+    <item>
+      <title>실험실 전자저울 선택·교정 가이드: 정밀도·최소검량값부터 교정 추·환경까지</title>
+      <link>https://labproud-kr.vercel.app/guide/laboratory-balance-guide.html</link>
+      <guid isPermaLink="true">https://labproud-kr.vercel.app/guide/laboratory-balance-guide.html</guid>
+      <description>전자저울 등급·정밀도·최소검량값, 오차 항목, 설치 환경, 표준 추 교정과 일상 점검을 정리했습니다. 실험실 전자저울의 종류(정밀·분석·반미량)와 정밀도(d), 최소검량값, 반복성·편심 오차, 교정 표준추와 일상 점검(수평·영점·체크 추), 설치 환경·정전기·흔한 문제를 정리합니다.</description>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <category>가이드</category>
+    </item>
+    <item>
+      <title>실험실 초순수·정제수 장치 관리 가이드: 수질 등급부터 필터 교체·저장 용기까지</title>
+      <link>https://labproud-kr.vercel.app/guide/lab-water-purification-guide.html</link>
+      <guid isPermaLink="true">https://labproud-kr.vercel.app/guide/lab-water-purification-guide.html</guid>
+      <description>실험 용수 등급과 수질 지표, RO·이온교환·UV·UF 정제 기술, 소모품 교체와 저장 용기 관리를 정리했습니다. 실험실 용수 등급(ASTM·ISO 3696 기준 1~3종), 초순수 수질 지표(저항률·TOC·미생물·엔도톡신), RO·이온교환·UV·UF 정제 기술, 카트리지 교체 주기와 저장 용기·배관 관리, 수질 점검을 정리합니다.</description>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
       <category>가이드</category>
     </item>
   </channel>
