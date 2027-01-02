@@ -3,9 +3,9 @@
   <channel>
     <title>랩프라우드 · 실험실 소모품·장비 가이드</title>
     <link>https://labproud-kr.vercel.app/</link>
-    <description>실험실 소모품·장비 선택과 관리에 관한 랩프라우드 가이드 15편 — 피펫팁·원심분리 튜브·장갑·주사기 필터·유리기구 세척·소모품 재고·pH 미터·CO₂ 인큐베이터·마이크로피펫·오토클레이브·세포배양 플라스틱·PCR·동결보존 바이알·전자저울·초순수</description>
+    <description>실험실 소모품·장비 선택과 관리에 관한 랩프라우드 가이드 18편 — 피펫팁·원심분리 튜브·장갑·주사기 필터·유리기구 세척·소모품 재고·pH 미터·CO₂ 인큐베이터·마이크로피펫·오토클레이브·세포배양 플라스틱·PCR·동결보존 바이알·전자저울·초순수·흄후드·BSC·냉장고·보관·안전용품</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 01 Jan 2027 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 09:00:00 +0900</lastBuildDate>
     <atom:link href="https://labproud-kr.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <generator>LabProud static site</generator>
     <item>
@@ -126,6 +126,30 @@
       <guid isPermaLink="true">https://labproud-kr.vercel.app/guide/lab-water-purification-guide.html</guid>
       <description>실험 용수 등급과 수질 지표, RO·이온교환·UV·UF 정제 기술, 소모품 교체와 저장 용기 관리를 정리했습니다. 실험실 용수 등급(ASTM·ISO 3696 기준 1~3종), 초순수 수질 지표(저항률·TOC·미생물·엔도톡신), RO·이온교환·UV·UF 정제 기술, 카트리지 교체 주기와 저장 용기·배관 관리, 수질 점검을 정리합니다.</description>
       <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <category>가이드</category>
+    </item>
+    <item>
+      <title>흄후드·생물안전작업대(BSC) 소모품·점검 가이드: HEPA 필터부터 기류 경보·데콘탐까지</title>
+      <link>https://labproud-kr.vercel.app/guide/fume-hood-bsc-consumables-guide.html</link>
+      <guid isPermaLink="true">https://labproud-kr.vercel.app/guide/fume-hood-bsc-consumables-guide.html</guid>
+      <description>흄후드와 BSC·클린벤치의 차이, HEPA·프리필터·차압계·UV 램프, 소독·데콘탐 소모품, 일상 점검과 연 1회 검증 주기를 정리했습니다. 흄후드와 생물안전작업대(클린벤치)의 차이, HEPA·프리필터·차압계·기류 경보 같은 소모품과 액세서리, UV 램프·유리 슬라이드, 소독·데콘탐 소모품, 일상·정기 점검과 연 1회 검증(인증) 주기를 정리합니다.</description>
+      <pubDate>Sat, 02 Jan 2027 09:00:00 +0900</pubDate>
+      <category>가이드</category>
+    </item>
+    <item>
+      <title>실험실 냉장고·초저온 냉동고 보관 가이드: 온도대별 보관부터 라벨링·온도 기록까지</title>
+      <link>https://labproud-kr.vercel.app/guide/lab-fridge-freezer-storage-guide.html</link>
+      <guid isPermaLink="true">https://labproud-kr.vercel.app/guide/lab-fridge-freezer-storage-guide.html</guid>
+      <description>온도대별 보관 원칙, 시약·시료 분리와 안전, 라벨링·재고, 온도 모니터링, 냉장고·냉동고 관리와 정전 대비를 정리했습니다. 실험실 냉장고(2~8℃)·냉동고(-20℃)·초저온 냉동고(-80℃)의 온도대별 보관 원칙, 시약·시료 분리와 안전, 라벨링·재고 기록, 온도 모니터링·데이터 로거, 성에 제거·문 씰 점검, 정전 대비를 정리합니다.</description>
+      <pubDate>Sat, 02 Jan 2027 09:00:00 +0900</pubDate>
+      <category>가이드</category>
+    </item>
+    <item>
+      <title>실험실 안전용품·개인보호구 가이드: 실험복·보안경·안면보호구부터 폐액 용기·누출 키트까지</title>
+      <link>https://labproud-kr.vercel.app/guide/lab-safety-ppe-supplies-guide.html</link>
+      <guid isPermaLink="true">https://labproud-kr.vercel.app/guide/lab-safety-ppe-supplies-guide.html</guid>
+      <description>위험별 보호구, 실험복·보안경·안면보호구·호흡기, 폐액 용기와 라벨, 흡착패드·누출 키트·세안기 등 안전용품을 정리했습니다. 실험실 개인보호구(실험복·앞치마·보안경·고글·안면보호구·호흡기)와 안전·정리 용품(흡착패드·중화제·누출 키트·폐액 용기·세안기)의 선택 기준, 소재·규격·교체 주기, 체크리스트를 정리합니다.</description>
+      <pubDate>Sat, 02 Jan 2027 09:00:00 +0900</pubDate>
       <category>가이드</category>
     </item>
   </channel>
